@@ -1,132 +1,5 @@
 [
   {
-    "id": 752,
-    "title": "100 Objects #23: Coin From the Ship of Gold",
-    "title_zh": "100件物品中的美国历史 #23：黄金船上的金币",
-    "title_en": "100 Objects #23: Coin From the Ship of Gold",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/100-objects-023-coin-from-the-ship-of-gold/",
-    "tags": [
-      "inspire",
-      "ai-research",
-      "case-study"
-    ],
-    "tags_zh": [
-      "启发",
-      "AI研究",
-      "案例研究"
-    ],
-    "date": "2026-11-06",
-    "summary_en": "This episode from 99% Invisible's 'A History of the United States in 100 Objects' series examines the sinking of the SS Central America in 1857—a maritime disaster that triggered the Panic of 1857, the first global financial crisis. The ship carried tons of California gold destined for New York banks; its loss shattered confidence in the financial system, causing bank runs and economic contraction that exacerbated sectional tensions preceding the Civil War. The narrative extends to the 1980s recovery by Tommy Thompson, whose discovery of the wreck and its gold led to decades of legal battles, investor lawsuits, and his eventual fugitive status. What makes this object—a single gold coin—profound is how it materializes the fragile trust underpinning financial systems. The gold wasn't just wealth; it was the physical collateral backing paper currency and credit. Its loss revealed that money is fundamentally a shared belief. The episode masterfully connects a single artifact to macro-historical forces: the integration of national markets, the vulnerability of centralized reserves, and the human obsession with buried treasure that can corrupt even the discoverers. It's a reminder that financial panics are not modern inventions but recurring features of systems built on confidence rather than intrinsic value.",
-    "summary_zh": "这枚金币承载的不仅是沉船传奇，更是金融体系脆弱性的具象化见证。1857年‘中美洲号’沉没引发首次全球金融恐慌，揭示了货币本质上是建立在共同信念之上的契约。从加州金矿到纽约金库的物理运输，折射出19世纪国家市场整合的脆弱环节；而汤普森寻获沉船后陷入的法律泥沼与逃亡生涯，更讽刺地印证了‘黄金诅咒’——对财富的执念如何吞噬发现者。单枚硬币串联起宏观历史与微观命运，令人深思：我们引以为傲的现代金融工程，至今仍建立在同一种易碎的信任之上。",
-    "best_quote_en": "The gold wasn't just wealth; it was the physical collateral backing paper currency and credit. Its loss revealed that money is fundamentally a shared belief.",
-    "best_quote_zh": "黄金不仅是财富；它是支撑纸币与信贷的实物抵押。它的消失揭示了货币本质上是一种共同的信念。"
-  },
-  {
-    "id": 753,
-    "title": "Dead Souls: Alex Cox twists Gogol’s classic into a peppery spaghetti western",
-    "title_zh": "Dead Souls: Alex Cox 将高尔基经典改编为辛辣的意大利式西部片",
-    "title_en": "Dead Souls: Alex Cox twists Gogol’s classic into a peppery spaghetti western",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/sight-and-sound/reviews/dead-souls-alex-cox-twists-gogols-classic-into-peppery-spaghetti-western",
-    "tags": [
-      "analyze",
-      "music-arts",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "音乐艺术",
-      "未来预测"
-    ],
-    "date": "2026-11-06",
-    "summary_en": "Alex Cox's final film, Dead Souls, is a daring intertextual mashup that reimagines Gogol's 1842 prose epic as a peppery spaghetti western. Cox filters 19th-century Russian satire through 1960s Italian cinematic tropes, creating a layered narrative that comments on contemporary American politics regarding immigration and the undocumented. By casting the protagonist Strindler as a trickster who collects the names of deceased Mexican workers, the film draws a sharp parallel between Gogol's tax scam and modern demonization of refugees. At 88 minutes, the film remains tight and playful, featuring musical nods to the Coen Brothers, ultimately positioning the 'dishonest' scheme as an honest reflection of a corrupt system.",
-    "summary_zh": "Alex Cox的遗作Dead Souls大胆地将1842年的俄国散文史诗改编为辛辣的意大利式西部片。影片将19世纪的俄国讽刺通过1960年代的意大利电影手法重新包装，构建了层次丰富的叙事，评论了美国当代关于移民和无证人士的政治议题。通过主角Strindler收集已故墨西哥工人姓名的设定，影片将高尔基的税务诈骗与现代对难民的妖魔化划上了等号。尽管时长仅88分钟，影片仍保持紧凑活泼，穿插科恩兄弟的音乐元素，最终将‘不诚实’的诡计定义为对腐败系统的诚实反映。",
-    "best_quote_en": "\"He offers gold coins for something apparently of no value – the names and birthdates of otherwise uncatalogued Mexican workers who have died in America.\"",
-    "best_quote_zh": "\"他为原本无价值的东西提供金币——即在美国死亡的未登记墨西哥工人的姓名和出生日期。\""
-  },
-  {
-    "id": 754,
-    "title": "“God Brought Me to Pittsburgh” by Photographer Jacob Pesci",
-    "title_zh": "《上帝把我带到了匹兹堡》—— 摄影师 Jacob Pesci 的视觉叙事",
-    "title_en": "\"God Brought Me to Pittsburgh\" by Photographer Jacob Pesci",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "BOOOOOOOM",
-    "link": "https://www.booooooom.com/2026/11/06/god-brought-me-to-pittsburgh-by-photographer-jacob-pesci/",
-    "tags": [
-      "analyze",
-      "ai-research"
-    ],
-    "tags_zh": [
-      "分析",
-      "AI研究"
-    ],
-    "date": "2026-11-06",
-    "summary_en": "This piece is a pure visual essay — nineteen photographs without a single word of caption or context, yet they speak volumes about place, presence, and the quiet poetry of the everyday. Pesci’s lens finds the sacred in the mundane: a cracked sidewalk, the geometry of a fire escape, the way winter light slices through a kitchen window. Pittsburgh emerges not as a backdrop but as a character — rusted, resilient, strangely tender. The sequence feels deliberate, almost musical, moving between intimacy and distance, interior and exterior, stillness and implied motion. What strikes me most is the restraint. No dramatic compositions, no forced narratives. Just a photographer walking, watching, waiting. In an era of performative imagery, this work reminds us that photography’s deepest power lies not in spectacle but in attention. It’s a masterclass in seeing — and in trusting the viewer to complete the story.",
-    "summary_zh": "十九张照片，零文字，却写尽一座城市的灵魂。Pesci 不拍地标，只拍裂缝、光影、消防梯的几何、厨房窗外那刀冬日光。匹兹堡不是背景，是有体温的主角。序列像乐章，远近虚实、动静相生，克制得让人心颤。这个算法推流、标题党横行的年代，他用「看」本身做抵抗：摄影最深的力量，从来不是制造奇观，而是献上纯粹的注意力。看完想走出门，也去认真看看自己脚下的路。",
-    "best_quote_en": "Photography's deepest power lies not in spectacle but in attention.",
-    "best_quote_zh": "摄影最深的力量，从来不是制造奇观，而是献上纯粹的注意力。"
-  },
-  {
-    "id": 755,
-    "title": "From the streets of Lagos to the Chanel catwalk: how a creative’s thrift-shop style took her to Paris",
-    "title_zh": "从拉各斯街头到香奈儿T台：一位创意人如何凭旧货风格走向巴黎",
-    "title_en": "From the streets of Lagos to the Chanel catwalk: how a creative's thrift-shop style took her to Paris",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Women | The Guardian",
-    "link": "https://www.theguardian.com/global-development/2026/nov/09/fashion-lagos-chanel-model-rachel-ojuromi-nigeria-thrift-style",
-    "tags": [
-      "analyze",
-      "music-arts",
-      "startup-strategy",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "音乐艺术",
-      "创业策略",
-      "未来预测"
-    ],
-    "date": "2026-11-09",
-    "summary_en": "Rachel Ojuromi's journey from Lagos markets to Chanel's Grand Palais runway is more than a fairy-tale discovery—it's a masterclass in creative resourcefulness and cultural repositioning. At 22, she and stylist Debby Fasingha turned necessity into methodology: reinterpreting luxury collections through thrifted garments shot amid Lagos's chaotic vitality. Their daily video practice wasn't mimicry but dialogue—interrogating what designers communicate, then answering with local materiality. Chanel's creative director Matthieu Blazy didn't just notice; he validated a practice that refuses the 'African fashion' ghetto. Ojuromi's insistence that creativity needs no geographic qualifier—'It is fashion. It is art.'—strikes at the heart of how the Global South's output is framed. Her platform, the Process Africa, extends this logic: building infrastructure so young African creatives access opportunity without performing ethnicity. The banana-tray-on-head runway walk, the passerby's son cast as tea-drinker—these unscripted moments reveal a deeper truth: authenticity isn't curated; it's witnessed. In an industry obsessed with novelty, Ojuromi offers something rarer: a sustainable model of creativity rooted in constraint, community, and unapologetic presence.",
-    "summary_zh": "从拉各斯市集到香奈儿大皇宫，Ojuromi的故事不只是灰姑娘式的被发现，更是一堂关于创意自主权的课。她与造型师用旧货重解高定，拍摄于街头喧嚣中，不是模仿而是对话——用本地材质回应设计师意图。香奈儿创意总监的认可，验证了她拒绝「非洲时尚」标签的立场：创意无需地域修饰。她创立的Process Africa更进一步，为年轻创作者搭建不必表演族群身份的通道。托着香蕉盘走秀、路人儿子客串饮茶者，这些未经排练的瞬间揭示：真实不是策展出来的，而是被见证的。在痴迷新奇的行业里，她提供了一种更稀缺的可持续模式：扎根于约束、社群与不加歉意的在场。",
-    "best_quote_en": "I don't want people to constantly feel the need to introduce their work as African fashion or African art, as though it belongs to a separate category. It is fashion. It is art. It is music. It is creativity.",
-    "best_quote_zh": "我不希望人们总觉得有必要把自己的作品介绍为非洲时尚或非洲艺术，仿佛它们属于一个单独的类别。这就是时尚。这就是艺术。这就是音乐。这就是创意。"
-  },
-  {
-    "id": 756,
-    "title": "Zone Zero",
-    "title_zh": "零区",
-    "title_en": "Zone Zero",
-    "model_used": "dots-studio/dots-3-note-preview:free",
-    "translation_model_used": null,
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/690-zone-zero/",
-    "tags": [
-      "analyze",
-      "society",
-      "design",
-      "controversial"
-    ],
-    "tags_zh": [
-      "分析",
-      "社会议题",
-      "设计创意",
-      "争议观点"
-    ],
-    "date": "2026-11-03",
-    "summary_en": "Zone Zero from 99% Invisible explores the contentious adaptation of homes to wildfire risks, centering on Berkeley, California's restrictive landscaping rules. The episode delves into the emotional debate fueled by the city's unique architectural heritage dating back to the 1890s, highlighting the tension between safety and cultural preservation. This case study reveals broader implications for climate change adaptation, where communities must balance practical measures with historical identity. Critically, it questions whether top-down regulations can respect local nuances or risk alienating residents. Personally, I find this analysis compelling as it mirrors the universal struggle between progress and tradition. The podcast's nuanced approach invites reflection on how built environments shape our response to environmental threats, emphasizing that adaptation is as social as it is technical.",
-    "summary_zh": "《零区》探讨了家庭适应野火风险的争议，聚焦伯克利限制性绿化规定。节目揭示了情感辩论背后的历史根源，凸显安全与文化保存的平衡难题。这一案例强调气候变化适应的广泛挑战，社区需在实用措施与历史身份间权衡。批判性地看，自上而下的规定是否尊重地方细节，抑或疏远居民？个人而言，这反映了进步与传统的普遍斗争。99% Invisible的细腻方式邀请思考建成环境如何塑造环境回应，提醒适应既是技术问题，也是深层社会议题。",
-    "best_quote_en": "Berkeley, California has put itself at the center of this conversation with a new rule on landscaping that tightly restricts the plants you can grow around your house.",
-    "best_quote_zh": "加利福尼亚州伯克利市通过一项严格限制房屋周围可种植植物的新绿化规定，将自己置于这一对话的中心。"
-  },
-  {
     "id": 757,
     "title": "Charisma / Power",
     "title_zh": "魅力与权力",
@@ -2546,5 +2419,128 @@
     "summary_zh": "这篇罗杰埃伯特网的文章将Léa Seydoux的表演与忧郁联系起来，通过对《野兽》《晴朗的一天》以及弗兰西斯·培根绘画的解读，探讨电影如何捕捉表象之下的东西。作者认为，Seydoux看似被动的忧郁实则是一种高度敏感的情感强度，拒绝对悲伤的平淡化和痛苦的抹除。文章提出了关于后人类电影、AI以及特写镜头在数字操纵时代是否仍能揭示真相的深刻问题。这是一部将明星地位作为哲学议题而非单纯八卦的电影评论，引人深思地探讨了肉体、人工与人类存在之间的张力。",
     "best_quote_en": "Melancholia, crucially, is not static but transformative. It’s tied to beauty, but also to a depression that reflects the world’s deeper state. The melancholic is not detached, but painfully present.",
     "best_quote_zh": "关键在于，忧郁并非静止，而是具有变革性的。它与美相关，但也与反映世界更深层状态的抑郁相关。忧郁者并非超然，而是痛苦地在场。"
+  },
+  {
+    "id": 852,
+    "title": "100 Objects #26: Purity Ring",
+    "title_zh": "100件物品 #26：贞洁戒指",
+    "title_en": "100 Objects #26: Purity Ring",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "99% Invisible",
+    "link": "https://99percentinvisible.org/episode/100-objects-026-purity-ring/",
+    "tags": [
+      "analyze",
+      "ai-research",
+      "controversial"
+    ],
+    "tags_zh": [
+      "分析",
+      "AI研究",
+      "争议观点"
+    ],
+    "date": "2026-11-27",
+    "summary_en": "This episode uses a modest silver band as a portal into the architecture of American evangelicalism. What begins as a personal artifact — a teenager's pledge ring from the 1994 True Love Waits rally on the National Mall — unfurls into a genealogy of gender, power, and political mobilization. Historian Kristen Kobes Du Mez reveals how purity culture was never merely about sex; it was a catechism for complementarian hierarchy, a training ground for female submission, and eventually a voting bloc. The ring's circular form mirrors the closed loop of a worldview that equates female virtue with absence — absence of desire, agency, voice. What strikes me is how an object designed to signify separation from 'the world' became the very mechanism by which evangelicalism inserted itself into the nation's legislative bloodstream. The personal is not just political here; the devotional is strategic. One wonders what other small talismans we wear — fitness trackers, wedding bands, protest pins — that similarly encode entire cosmologies we've stopped examining.",
+    "summary_zh": "一枚银戒指，撬开美国福音派的权力解剖。从1994年国家广场的青春誓言，到性别等级的教条化训练，再到选举版图的动员工具。贞洁文化从未只是关于性，而是关于缺席——女性欲望、能动性、声音的系统性缺席。最让我战栗的是：本意要与世界隔绝的虔诚符号，反成渗透立法脉络的特洛伊木马。我们佩戴的每个小小图腾——健康手环、婚戒、抗议徽章——是否都暗藏我们不再审视的宇宙观？",
+    "best_quote_en": "Wearing the ring was a personal and spiritual choice, but it also turned out to be part of something much larger and more political.",
+    "best_quote_zh": "佩戴戒指是个人且属灵的选择，但它最终被证明是某种更大、更政治事物的一部分。"
+  },
+  {
+    "id": 853,
+    "title": "BFI Player’s December 2026 line-up",
+    "title_zh": "BFI Player 的 2026 年 12 月片单",
+    "title_en": "BFI Player’s December 2026 line-up",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/news/bfi-player-december-2026-line-up",
+    "tags": [
+      "update",
+      "lifestyle",
+      "music-arts",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "动态",
+      "生活方式",
+      "音乐艺术",
+      "未来预测"
+    ],
+    "date": "2026-11-27",
+    "summary_en": "BFI Player’s December 2026 lineup is less a dump of titles than a small argument about curation. The month pairs a Bergman retrospective—The Virgin Spring, The Devil’s Eye, Scenes from a Marriage, From the Life of the Marionettes—with Bi Gan’s Resurrection, Peter Brook’s The Mahabharata, Neo Sora’s Happyend, and 4K restorations of Animal Farm and the Madness documentary Take It or Leave It. What interests me is the implicit editorial logic: canon and discovery, arthouse and popular music, ancient epic and near-future surveillance. The Bergman cluster is the headline, but the real value lies in how the lineup makes older films feel like events rather than homework. Restorations and subscription exclusives also show streaming’s role as a de facto archive, though the announcement is promotional rather than critical. It tells you what to watch, not why these works speak to one another. Still, as a seasonal guide, it is rich, accessible, and unusually global in scope—a reminder that programming itself can be a form of criticism.",
+    "summary_zh": "BFI Player 的 2026 年 12 月片单不只是上新，更像一次小型策展：伯格曼回顾展与毕赣《复活》、彼得·布鲁克《摩诃婆罗多》、近未来反乌托邦《Happyend》并置，再加《动物庄园》和 Madness 纪录片的 4K 修复。它把经典、作者电影、流行文化与修复档案放进同一张节目单，让老片重新成为“事件”而非功课。值得玩味的是编排逻辑——正典与发现、古代史诗与监控寓言彼此映照。作为观看指南，它兼顾可看性与全球视野，也提醒我们：排片本身就是一种评论。",
+    "best_quote_en": "Let’s call it Bergmania – a celebration of the Swedish master, with four new titles boosting our special collection.",
+    "best_quote_zh": "不妨称之为“伯格曼狂热”——一场对这位瑞典大师的致敬，四部新片壮大了我们的特别收藏。"
+  },
+  {
+    "id": 854,
+    "title": "Illustrator Spotlight: Henry Boon",
+    "title_zh": "插画师聚焦：亨利·布恩",
+    "title_en": "Illustrator Spotlight: Henry Boon",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "BOOOOOOOM",
+    "link": "https://www.booooooom.com/2026/11/27/illustrator-spotlight-henry-boon/",
+    "tags": [
+      "analyze",
+      "design"
+    ],
+    "tags_zh": [
+      "分析",
+      "设计创意"
+    ],
+    "date": "2026-11-27",
+    "summary_en": "This post is a visual spotlight on illustrator Henry Boon, presenting a gallery of ten images linked to his portfolio and Instagram. With no accompanying text, the curation itself is the statement: Boon's work is allowed to speak directly, inviting viewers to interpret his style, themes, and technique without mediation. The absence of commentary is notable in an era of over-explanation; it trusts the audience to engage visually and critically. For designers and art directors, this serves as a mood board and talent discovery tool, while for casual viewers it's a moment of aesthetic pleasure. The spotlight format also signals Boon's growing visibility in the illustration community, as features like this often precede commercial opportunities. Ultimately, the post underscores the power of visual storytelling and the role of curation in amplifying artists' reach.",
+    "summary_zh": "本文是插画师亨利·布恩的视觉聚焦，通过十张作品图片链接至其个人网站和Instagram，无文字说明。这种策展方式让作品直接发声，邀请观者自行解读其风格与技法。在过度解释的时代，这种沉默反而显得自信，信任观众的视觉素养。对设计师和艺术指导而言，这是发现人才和获取灵感的情绪板；对普通观众，则是一次纯粹的审美体验。专题形式也暗示布恩在插画界正获得更多关注，此类曝光常带来商业机会。文章最终凸显了视觉叙事的力量，以及策展在放大艺术家影响力中的关键作用。",
+    "best_quote_en": "The curation itself is the statement: Boon's work is allowed to speak directly, inviting viewers to interpret his style, themes, and technique without mediation.",
+    "best_quote_zh": "策展本身即是宣言：布恩的作品得以直接发声，邀请观者不受中介地解读其风格、主题与技法。"
+  },
+  {
+    "id": 855,
+    "title": "Life on the B-side: why Pressure remains a defining portrait of Black Britain",
+    "title_zh": "B面人生：为何《压力》仍是黑人英国的标志性影像",
+    "title_en": "Life on the B-side: why Pressure remains a defining portrait of Black Britain",
+    "model_used": "baidu/ernie-5.5-flash-preview:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/features/life-b-side-pressure",
+    "tags": [
+      "analyze",
+      "society",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "社会议题",
+      "未来预测"
+    ],
+    "date": "2026-11-27",
+    "summary_en": "What strikes me most about this piece is its refusal to treat Horace Ové's Pressure as a museum artifact. Niall Smith frames the 1975 film as a diagnostic tool: Tony Watson, the first of his family born in Britain, is squeezed between a mother demanding employment, a brother offering Black liberation, and a police state he calls Babylon. The genius, Smith suggests, lies in the ordinary—food quarrels over bacon and eggs versus rice and peas become a taxonomy of assimilation. I find the observation about music especially underrated: Boy Wonder's six-minute roots reggae theme, with its slow bassline and chant-like vocals, functions as the film's structural heartbeat rather than decoration. The uncomfortable conclusion is that fifty years changed the dialect but not the architecture of racial scapegoating and stalled social mobility. Smith wisely resists nostalgia, leaving us with Picasso's provocation that art lies to reveal truth.",
+    "summary_zh": "读完这篇评论，最打动我的是它拒绝把《压力》当作怀旧标本。托尼夹在母亲的就业追问、兄弟的解放组织与'巴比伦'式警察之间，而奥维真正的功力藏在早餐桌上——培根鸡蛋对米饭豌豆，竟成了文化认同的分类学。我更认同作者对雷鬼配乐的重新发现：那段缓慢贝斯不只是装饰，而是影片的呼吸。五十年过去，口音变了，种族替罪与阶层停滞的结构却未变，这才是它至今锋利的原因。",
+    "best_quote_en": "You've got somewhere to go back to. You've got a dream to fall back on of sun, sea and palm trees. What have I got? Office blocks.",
+    "best_quote_zh": "你们还有地方可回，还有阳光、大海和棕榈树的美梦可作退路。我有什么？只有办公大楼。"
+  },
+  {
+    "id": 856,
+    "title": "Artist Spotlight: Philippa Brück",
+    "title_zh": "艺术家聚焦：Philippa Brück",
+    "title_en": "Artist Spotlight: Philippa Brück",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "BOOOOOOOM",
+    "link": "https://www.booooooom.com/2026/11/26/artist-spotlight-philippa-bruck/",
+    "tags": [
+      "analyze",
+      "design"
+    ],
+    "tags_zh": [
+      "分析",
+      "设计创意"
+    ],
+    "date": "2026-11-26",
+    "summary_en": "This visual portfolio showcases Philippa Brück's photographic practice, which appears to center on intimate, atmospheric explorations of domestic spaces and human presence. The images reveal a photographer deeply attuned to the poetry of everyday environments — capturing the interplay of light, texture, and absence in ways that transform ordinary rooms into psychological landscapes. There's a quiet rigor to her composition: each frame feels deliberately stripped of excess, leaving only the essential tension between what's shown and what's withheld. The work doesn't announce itself; it accumulates meaning through repetition and variation, inviting viewers to dwell in ambiguity. What emerges is less a documentary of spaces than a meditation on how environments hold memory, how light writes narrative across walls, and how absence can be more eloquent than presence. For photographers and visual artists, this is a masterclass in restraint — demonstrating how consistent formal discipline can yield profound emotional resonance without ever resorting to spectacle.",
+    "summary_zh": "这组作品集呈现了Philippa Brück极具诗意的摄影语言：她将镜头对准家居空间与人类痕迹的微妙互动，用光影、质感与留白将寻常房间转化为心理景观。每张照片都经过严谨构图，克制地只保留核心张力——展示与隐匿、在场与缺席之间的对话。作品不急于表达，而是通过重复与变奏积累意义，邀请观者在模糊中驻足。这不仅是空间的记录，更是对环境如何承载记忆、光如何在墙面书写叙事、缺席如何比在场更饶舌的冥想。对摄影师而言，这是一堂关于克制的大师课：持续的形式纪律如何在不诉诸奇观的情况下，创造深刻的情感共鸣。",
+    "best_quote_en": "The work doesn't announce itself; it accumulates meaning through repetition and variation, inviting viewers to dwell in ambiguity.",
+    "best_quote_zh": "作品不急于表达，而是通过重复与变奏积累意义，邀请观者在模糊中驻足。"
   }
 ]
