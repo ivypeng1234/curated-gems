@@ -1,132 +1,5 @@
 [
   {
-    "id": 767,
-    "title": "What’s in my NOW? — Bill Mize",
-    "title_zh": "我的现在有什么？——Bill Mize",
-    "title_en": "What's in my NOW? — Bill Mize",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/whats-in-my-now-bill-mize/",
-    "tags": [
-      "solve",
-      "ai-research",
-      "writing-content"
-    ],
-    "tags_zh": [
-      "解决",
-      "AI研究",
-      "写作内容"
-    ],
-    "date": "2026-11-11",
-    "summary_en": "Bill Mize's 'What's in my NOW?' is a delightful meditation on the objects that compose a meaningful retirement. Moving beyond typical tech reviews, Mize curates a deeply personal collection spanning physical artifacts—John Kennedy Toole's Pulitzer-winning novel, a vintage Call of Cthulhu RPG set, and iridescent Chessex dice—to digital tools like FocusWriter and Owlbear Rodeo, and invisible spiritual touchstones like Christian Larson's Optimist's Creed. The essay reveals how objects accumulate layered significance over time, serving as touchstones for memory, identity, and personal evolution. What emerges is not a showcase of cool gadgets, but a thoughtful exploration of how we curate our environments to navigate life's transitions, suggesting that our possessions often map our internal journeys as much as they reflect our tastes.",
-    "summary_zh": "Bill Mize的《我的现在有什么？》是对构成有意义退休的物品的美好沉思。超越典型的科技评测，Mize策划了一个深度个人化的收藏，涵盖实体文物——约翰·肯尼迪·图勒的普利策奖小说《独行者联盟》、经典的《呼叫克苏鲁》桌游套装以及发光的Chessex骰子——以及FocusWriter和Owlbear Rodeo等数字工具，以及Christian Larson的《乐观主义者之 Creed》等看不见的精神锚点。这篇文章揭示了物品随时间积累分层意义的方式，作为记忆、身份和个人演变的锚点。浮现出的不是酷炫小工具的展示，而是对我们如何策划环境来应对生活过渡的深思，表明我们的财产往往像映射我们的内在旅程一样映射我们的品味。",
-    "best_quote_en": "\"I try to read it at least a few times a week, and use it as a counterweight and something to remember as I now make my way back to Christ.\"",
-    "best_quote_zh": "\"我每周至少阅读几次，并将其作为一种抵抗力量，提醒 myself 我现在重返基督的路途上.\""
-  },
-  {
-    "id": 768,
-    "title": "Weekly Review",
-    "title_zh": "每周回顾",
-    "title_en": "Weekly Review",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Harper’s Magazine",
-    "link": "https://harpers.org/2026/11/weekly-review-democratic-party-flip-iowa-governor-prada-bank-failure-wiretap-un-candidates-palantir-antiwar-billboard-correctional-facility/",
-    "tags": [
-      "analyze",
-      "politics"
-    ],
-    "tags_zh": [
-      "分析",
-      "政治时事"
-    ],
-    "date": "2026-11-10",
-    "summary_en": "Harper's Weekly Review presents a kaleidoscopic portrait of a world unmoored from conventional logic. The 2026 U.S. midterms delivered a historic Democratic wave—yet the victors include a Prada model governing Iowa, a Dragon Ball Z composer as Texas AG, and a 19-year-old court clerk in Arizona. Democracy's absurdity deepens: coin-flip victories, candidates winning after suspending campaigns or exiting due to convictions. Globally, Paraguay's president tries to resign into immunity after a digital bank collapse freezes three million accounts; an Estonian delivery robot commits hit-and-run; a German far-right leader demands recognition as \"Peter I, head of state\"; Indonesian generals wiretap their own president. The geopolitical theater darkens: the U.S. backs Viktor Orbán for UN Secretary-General while Emirati mercenaries slaughter thousands in Sudan. Palantir's CEO declares his kill-chain-enabling company \"pioneers of a genuine antiwar movement\"—Orwell would blush. Meanwhile, a man pulls a car with his penis dressed as Michael Myers, a police helicopter draws a phallus in the sky, and billboards across three continents flash porn. A Canadian labor board rules that flipping off a building is \"puerile but not worthy of discipline.\" This isn't news curation; it's a diagnostic of civilizational delirium. The satire writes itself, which is precisely the problem.",
-    "summary_zh": "哈珀斯周评像极了一面扭曲的镜子，映照出失去重力的世界。2026中期选举：普拉达模特当爱荷华州长，《龙珠Z》作曲家任德州检察长，19岁大二学生成亚利桑那法院书记员。民主荒诞至极：抛硬币决胜、退选者当选、洗钱犯入议会。全球同此凉热：巴拉圭总统想辞职躲豁免权，数字银行倒闭冻结三百万账户；爱沙尼亚送餐机器人闯红灯撞车逃逸；德国极右头目要求法庭称其\"彼得一世，国家元首\"; 印尼三警监窃听总统。地缘政治更黑色幽默：美国推奥尔班任联合国秘书长，阿联酋雇佣兵在苏丹屠杀六千人。Palantir CEO宣称提供杀伤链软件的公司是\"真正反战运动先锋\"——奥威尔会脸红。其间穿插：男子扮迈克尔·迈尔斯用阴茎拉车，警用直升机航迹画阴茎，三大洲广告牌被黑播黄片，加拿大劳工仲裁庭判竖中指给楼房\"幼稚但不予惩处\"。这不是新闻摘要，是文明谵妄的诊断书。讽刺自我书写，这才是最可怕的。",
-    "best_quote_en": "\"We see ourselves as the pioneers of a genuine and viable antiwar movement,\" wrote the CEO of Palantir, a company that has provided Ukraine with software to inform its battlefield \"kill chain,\" established a \"strategic partnership\" with Israel to support \"war-related missions\" in 2024, and whose technology the U.S. government used to kill at least 123 Iranian children in February.",
-    "best_quote_zh": "\"我们视自己为真正且可行的反战运动的先锋，\"Palantir首席执行官写道，这家公司曾为乌克兰提供软件以指引战场\"杀伤链\"，2024年与以色列建立\"战略伙伴关系\"支持\"战争相关任务\"，其技术被美国政府用于在2月杀死至少123名伊朗儿童。"
-  },
-  {
-    "id": 769,
-    "title": "Darth Vader and Son / White Heat 25",
-    "title_zh": "达斯·维德与儿子 / 白热25",
-    "title_en": "Darth Vader and Son / White Heat 25",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/darth-vader-and-son-white-heat-25/",
-    "tags": [
-      "solve",
-      "design",
-      "music-arts",
-      "beginner-friendly"
-    ],
-    "tags_zh": [
-      "解决",
-      "设计创意",
-      "音乐艺术",
-      "新手友好"
-    ],
-    "date": "2026-11-10",
-    "summary_en": "This analysis examines two distinct yet culturally significant works: Jeffrey Brown's 'Darth Vader and Son' (2012), a playful parenting-themed graphic novel that reimagines Darth Vader as a domestic figure through minimalist comics and illustrations. The book offers accessible humor for children learning to read while providing nostalgic value for adult Star Wars fans. Its educational value lies in fostering visual literacy and narrative comprehension through single-image storytelling. Complementing this is Marco Pierre White's 'White Heat 25' (2015), a provocative culinary artifact that transcends conventional cookbook norms. Through stark black-and-white photography and intense prose, White presents food as art, documenting the grueling, nicotine-fueled reality of high-end kitchen culture. This work challenges readers to reconsider culinary creation as an expressive medium rather than mere instruction. Both books exemplify how niche content can achieve broad cultural resonance by transforming specialized subjects into universally relatable experiences. The Star Wars book serves as both child development tool and adult humor piece, while White's work offers chefs and food enthusiasts a philosophical lens on culinary artistry. Together, they demonstrate the power of recontextualization - taking established icons (Vader, fine dining) and revealing hidden human dimensions through creative framing.",
-    "summary_zh": "这两本看似迥异的著作实则展现了内容重构的艺术魅力：杰弗里·布朗用简约漫画将达斯·维德转化为家庭父亲形象，既促进儿童识字又让成年粉丝会心一笑，通过图像叙事降低阅读门槛。马可·皮尔·怀特的《白热25》则颠覆料理书传统认知，以黑白摄影与尖锐文本将烹饪呈现为艺术表达，揭示高端厨房的疲惫与激情。两者共同证明，当专业领域（星际战警、三星厨艺）被注入生活化视角时，便能产生跨越年龄与身份的普适共鸣。布朗作品通过视觉谐音让孩子自然抓住故事脉络，而怀特则用「可口可乐杯般的速食感」 cookbook 反衬出真正的烹饪是艺术创作。这种重构不仅满足特定兴趣群体需求，更在潜移默化中拓展了读者的认知边界，堪称当代大众文化的智慧典范。",
-    "best_quote_en": "This book isn't so much a story as it is a peek into the hypothetical everyday life of Vader and Luke.",
-    "best_quote_zh": "这本书更像是对达斯·维德与卢克假想日常生活的窥探，而非一个完整的故事。"
-  },
-  {
-    "id": 770,
-    "title": "Overcome Addictions & Obsessions of All Kinds | Dr. Anna Lembke",
-    "title_zh": "克服各种成瘾与沉迷 | Dr. Anna Lembke",
-    "title_en": "Overcome Addictions & Obsessions of All Kinds | Dr. Anna Lembke",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/overcome-addictions-and-obsessions-of-all-kinds-anna-lembke",
-    "tags": [
-      "guide",
-      "psychology",
-      "health-wellness"
-    ],
-    "tags_zh": [
-      "指导",
-      "心理学",
-      "健康养生"
-    ],
-    "date": "2026-11-09",
-    "summary_en": "In this episode, Dr. Anna Lembke, Stanford psychiatrist and addiction specialist, explains how dopamine drives compulsive behaviors and why people become addicted to control. She discusses the neurobiology of surrender, spiritual practices as neural rewiring tools, and practical strategies like prayer, radical surrender, and open curiosity to overcome codependency and modern addictions.",
-    "summary_zh": "Dr. Anna Lembke 解释多巴胺如何驱动成瘾行为，指出人们沉迷于控制，并揭示通过祈祷和精神实践重塑大脑，克服代际依赖与现代成瘾。提供实用策略，如完全投降与开放式好奇，帮助恢复平衡。",
-    "best_quote_en": "Radical surrender is the antidote to the addiction to control.",
-    "best_quote_zh": "完全投降是对控制成瘾的解药。"
-  },
-  {
-    "id": 771,
-    "title": "Tonal Incongruities",
-    "title_zh": "基调的不协调",
-    "title_en": "Tonal Incongruities",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Harper’s Magazine",
-    "link": "https://harpers.org/2026/11/tonal-incongruities-lisa-borst-maya-perry-eurovision-israel/",
-    "tags": [
-      "analyze",
-      "politics",
-      "society",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "政治时事",
-      "社会议题",
-      "未来预测"
-    ],
-    "date": "2026-11-08",
-    "summary_en": "This Harper's Magazine interview with Lisa Borst dissects the Eurovision Song Contest as a site where kitsch, geopolitics, and cultural identity collide. Borst's reporting from the 2026 contest in Vienna reveals how Israel's participation amid the Gaza assault shattered Eurovision's apolitical facade, triggering mass boycotts and withdrawals. The conversation moves fluidly from the contest's absurd musical aesthetics—nonsense lyrics, genre-hopping 'Instagram reel' songs—to profound questions about art's complicity in statecraft. Borst's struggle to calibrate her tone—between irony and earnestness, detachment and moral clarity—mirrors Eurovision's own 'tonal incongruity.' The piece ultimately argues that when political reality becomes blunt enough (as with the NYT's exposure of Israeli vote-buying), aesthetic analysis collapses, leaving only the raw ethics of witness. A compelling meditation on how pop culture becomes a battlefield for national reputation, and what it means to engage with a 'unifying' institution that excludes by design.",
-    "summary_zh": "这篇访谈剖析了欧洲歌唱大赛如何成为廉价美学、地缘政治与民族认同的碰撞场。波斯特在维也纳的采访揭示：以色列在加沙军事行动期间仍参赛，击碎了大赛‘非政治’的假象，引发大规模抵制。对话从荒诞的音乐美学——无意义歌词、像刷短视频般拼贴的曲风——延伸至艺术对国家机器的共谋。波斯特在讽刺与真诚、超脱与道德清醒间的挣扎，折射出大赛本身的‘基调不协调’。当政治现实赤裸到无需解读（如纽约时报曝光以色列买票），美学分析便失效，只剩见证的伦理。这是一篇关于流行文化如何沦为国家声誉战场、以及‘团结’机制如何通过排除来运作的深刻沉思。",
-    "best_quote_en": "The entire Eurovision experience—from watching it to writing about it—was defined by a crazy tonal incongruity and confusion.",
-    "best_quote_zh": "整个欧洲歌唱大赛的体验——从观看到写作——都被一种疯狂的基调不协调和困惑所定义。"
-  },
-  {
     "id": 772,
     "title": "Say Now – ‘Say What You See’ EP review: another step closer to becoming girls of the moment",
     "title_zh": "Say Now – 《Say What You See》EP 评论：离成为“当红女团”更近一步",
@@ -2546,5 +2419,132 @@
     "summary_zh": "这篇文章像手术刀一样剖析了舒默在2026中期选后的惊险连任。最深刻的洞见在于'愤怒海绵论'：参议院领袖的本质是吸收选民愤怒、推动立法机器运转，但现代民主党基本盘要求表演性抵抗。舒默被困在结构性困境中——既要'往管道里塞屎'又要当出气筒。他的胜利更像缓刑而非授权：四分之一党团倒戈、伊朗战争预算僵局逼近、2028年可能面临AOC初选挑战。奥尔索普以罕见的内部视角和批判距离，揭示了为何民主党领袖总让选民失望。读来令人清醒又沉重。",
     "best_quote_en": "A sponge only holds so much water. If he hasn't already, Schumer will surely soon reach his saturation point.",
     "best_quote_zh": "海绵吸水总有极限。如果还没到，舒默肯定很快就会达到饱和点。"
+  },
+  {
+    "id": 867,
+    "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+    "title_zh": "男女记忆差异 | Dr. Larry Cahill",
+    "title_en": "Male and Female Differences in Memory | Dr. Larry Cahill",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill",
+    "tags": [
+      "analyze",
+      "science"
+    ],
+    "tags_zh": [
+      "分析",
+      "科学研究"
+    ],
+    "date": "2026-11-30",
+    "summary_en": "This episode featuring Dr. Larry Cahill, a neurobiology expert, reveals profound gender-based differences in memory formation and recall, driven by hormonal influences like estrogen and testosterone. Key insights show that men and women encode and retrieve memories differently, with stress hormones and emotional states further modulating these patterns. The discussion addresses how trauma, false memories, and medical treatments like beta-blockers and hormonal contraception uniquely impact each sex, challenging the assumption of biological uniformity. Cahill emphasizes that current medical research often overlooks sex differences, leading to suboptimal therapeutics. Practical applications include timing learning for stress hormone cycles, adjusting drug dosages by sex, and developing targeted trauma therapies. The content bridges scientific research with real-world health implications, offering actionable knowledge for individuals and clinicians. Its clear structure, timestamped segments, and integration of academic rigor with accessible delivery make it a valuable resource for both lay audiences and professionals seeking evidence-based insights into memory science.",
+    "summary_zh": "这集深度解析了性别在记忆形成与回溯上的本质差异，核心驱动力是雌激素与睾酮等荷尔蒙的调控作用。Cahill指出，男女在相同事件的记忆编码与检索机制存在系统性差异，压力激素与情绪状态进一步放大这种分化。内容揭示了创伤、假记忆及药物（如β阻断剂、避孕药）对性别的独特影响，批判性指出当前医学研究常忽视性别变量，导致疗效不佳。实践价值显著：建议依据荷尔蒙周期优化学习时机、按性别定制药物剂量、开发性别适配创伤疗法。其清晰结构、学术与大众传播的平衡，使其成为连接科研与健康应用的重要资源，对个体与临床决策皆具指导意义。",
+    "best_quote_en": "We need to account for male versus female differences in brain processing to deliver effective therapeutics for everyone.",
+    "best_quote_zh": "我们需要考虑大脑处理的性别差异，才能为每个人提供有效的治疗。"
+  },
+  {
+    "id": 868,
+    "title": "Sacred and/or Synthetic? AI, Spirituality, and the Search for Meaning",
+    "title_zh": "神圣与/或合成？人工智能、灵性与寻找意义",
+    "title_en": "Sacred and/or Synthetic? AI, Spirituality, and the Search for Meaning",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Harper’s Magazine",
+    "link": "https://harpers.org/2026/12/sacred-and-or-synthetic-ai-spirituality-and-the-search-for-meaning/",
+    "tags": [
+      "inspire",
+      "ai-research",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "启发",
+      "AI研究",
+      "未来预测"
+    ],
+    "date": "2026-12-01",
+    "summary_en": "This analysis examines how artificial intelligence is transforming spiritual practice by enabling chatbots to interpret sacred texts, provide guidance, and facilitate personal confessions, with OpenAI reporting over 70 million weekly religious queries. Drawing on Kestenbaum’s reporting, Canty’s research on monetized prayer data, and Lamberth’s theological perspective, the discussion interrogates critical questions: who holds moral authority when AI mediates spirituality, can large language models constitute revelation, and what responsibilities do developers bear? The interdisciplinary dialogue reveals both transformative potential and profound ethical dilemmas, positioning AI not merely as a tool but as an emerging spiritual mediator that challenges traditional religious structures and demands new frameworks for accountability and meaning-making in the digital sacred space.",
+    "summary_zh": "人工智能正重塑宗教与灵性实践，超7000万周查询显示人们转向聊天机器人解读经文、寻求指引与倾诉隐私心声。基于Kestenbaum的实地报告、Canty关于「神圣数据」的研究及Lamberth的神学视角，讨论揭示AI作为精神中介的深远影响：谁掌握道德权威？机器可成启示吗？开发者需承担何种伦理责任？这场跨学科对话揭示数字神圣时代的伦理困境与转型机遇，要求重构意义建构框架。",
+    "best_quote_en": "What are model developers' responsibilities in managing this phenomenon?",
+    "best_quote_zh": "开发者需在管理这一现象中承担何种责任？"
+  },
+  {
+    "id": 869,
+    "title": "Tales from the Loop / Fantastic Beasts & Where to Find Them",
+    "title_zh": "《环形物语》/《神奇动物在哪里》",
+    "title_en": "Tales from the Loop / Fantastic Beasts & Where to Find Them",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/tales-from-the-loop-fantastic-beasts-where-to-find-them/",
+    "tags": [
+      "analyze",
+      "ai-research",
+      "science",
+      "case-study"
+    ],
+    "tags_zh": [
+      "分析",
+      "AI研究",
+      "科学研究",
+      "案例研究"
+    ],
+    "date": "2026-12-01",
+    "summary_en": "This review juxtaposes two 2015 illustrated books that transform familiar formats into portals: Stålenhag's art book masquerades as a childhood memoir from an alternate Sweden where a particle accelerator called 'The Loop' has leaked uncanny machinery into pastoral landscapes, while Rowling's bestiary poses as Harry Potter's actual textbook complete with marginalia from Ron and Harry. Both works exploit the friction between the mundane and the miraculous—Stålenhag by rendering the impossible with photographic banality (cooling towers beside playgrounds, dinosaurs as industrial robots), Rowling by embedding whimsy within bureaucratic taxonomy (Ministry classifications beside dungbomb jokes). The reviewer's delightful gullibility with 'Tales from the Loop'—momentarily researching a fictional facility—reveals how Stålenhag's hyperrealism hacks our pattern recognition, making the surreal feel like suppressed memory. Meanwhile, 'Fantastic Beasts' succeeds not through its creature entries but through its vandalism: the graffiti transforms a reference book into an artifact of friendship. Together they demonstrate how physical books can stage immersion that digital media struggles to replicate—texture, marginalia, and the weight of a fabricated history in your hands.",
+    "summary_zh": "两本2015年的图像书，都用熟悉的形式伪装成通往异世界的入口。斯塔伦哈格把画集伪装成童年回忆录，粒子加速器'环形器'将诡异机械渗入瑞典田园；罗琳把兽志伪装成哈利的课本，连罗恩和哈利的涂鸦都保留。前者用照片级写实让不可能显得平常——冷却塔旁是游乐场，恐龙是工业机器人；后者用官僚分类法包装奇想——魔法部等级旁是臭弹玩笑。评论员一度当真去搜索虚构设施，暴露了超写实如何劫持我们的模式识别，让超现实感像被压抑的记忆。《神奇动物》的精华不在条目而在涂鸦：破坏把工具书变成友谊的遗物。合起来证明实体书能营造数字媒介难以复制的沉浸——纸张质感、页边批注、一段捏造历史的分量，都在掌心。",
+    "best_quote_en": "Suddenly, with a 'Wait a minute!' moment, I knew I'd been had. The same way I was duped when I saw The Blair Witch Project and thought, at first, that it was a real documentary. But my gullibility doesn't bother me – what a fun treat it is to be swept into a horrific alternative reality, only to find out it's masterful fiction.",
+    "best_quote_zh": "突然'等等！'一声，我意识到被骗了。就像最初看《布莱尔女巫》以为是真纪录片。但我的轻信不令人烦恼——被卷入恐怖的平行现实，最后发现是杰作虚构，多么妙趣横生的享受。"
+  },
+  {
+    "id": 870,
+    "title": "Accelerate Learning & Increase Cognitive Capacity | Dr. Tommy Wood",
+    "title_zh": "加速学习与提升认知能力 | Dr. Tommy Wood",
+    "title_en": "Accelerate Learning & Increase Cognitive Capacity | Dr. Tommy Wood",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/accelerate-learning-and-increase-cognitive-capacity-tommy-wood",
+    "tags": [
+      "analyze",
+      "ai-research",
+      "psychology"
+    ],
+    "tags_zh": [
+      "分析",
+      "AI研究",
+      "心理学"
+    ],
+    "date": "2026-07-20",
+    "summary_en": "This episode featuring Dr. Tommy Wood, a neuroscience professor at the University of Washington, delivers a comprehensive, science-based framework for enhancing cognitive capacity and accelerating learning. Drawing on expertise in neuroplasticity, neurogenesis, and synaptic pruning, Wood outlines actionable protocols across exercise, nutrition, and cognitive challenges to optimize brain health, improve memory retention, and reduce dementia risk. The discussion emphasizes practical tools such as motor and cognitive challenges, HIIT for cognitive function, and strategic nutrient timing—particularly omega-3s and GLP-1s—supported by blood testing. It also addresses recovery from brain injury through creatine and physical therapy, positioning learning as an active, challenge-driven process tied to flow states and virtuosity. With clear structure and sponsor-supported resources, the content bridges academic rigor and real-world application, making advanced neurocognitive optimization accessible to motivated learners seeking evidence-based self-improvement.",
+    "summary_zh": "Dr. Tommy Wood通过神经科学视角，系统解析提升认知能力的科学方法，强调运动、饮食与认知挑战在神经可塑性、神经发生与突触修剪中的核心作用。内容涵盖从促进记忆的营养策略（如欧米伽-3）到通过高强度间歇训练优化脑健康，再到康复协议（如创伤性脑损伤后使用创ine与物理治疗），将学习视为基于挑战的主动过程，触及流动状态与技艺巅峰。其证据驱动的方法使高阶脑优化对大众可及，体现了将学术洞察转化为可操作生活方式的价值。",
+    "best_quote_en": "Learning is not just about acquiring information—it's about building the brain's capacity to adapt, change, and thrive through structured challenge and sustained practice.",
+    "best_quote_zh": "学习不仅仅是获取信息，更是通过有结构的挑战与持续实践，构建大脑适应、变化并蓬勃发展的能力。"
+  },
+  {
+    "id": 871,
+    "title": "Weekly Review",
+    "title_zh": "每周回顾",
+    "title_en": "Weekly Review",
+    "model_used": "baidu/ernie-5.5-flash-preview:free",
+    "translation_model_used": null,
+    "source": "Harper’s Magazine",
+    "link": "https://harpers.org/2026/12/weekly-review-macys-thanksgiving-day-parade-level-three-incident-lunch-lead-azide-detonation-cyberattacks-video-gaming-batmobile-gta-hacker/",
+    "tags": [
+      "update",
+      "legal",
+      "politics",
+      "controversial"
+    ],
+    "tags_zh": [
+      "动态",
+      "法律法规",
+      "政治时事",
+      "争议观点"
+    ],
+    "date": "2026-12-01",
+    "summary_en": "This Harper's Weekly Review is a masterclass in tonal collapse—a deadpan collage where genuine crises (spy-agency breaches executed via free Chinese AI, lead-azide detonations, a misdiagnosis costing a man his penis) sit beside pure farce (a turkey fleeing its own pardon, an Ontario premier promising to blast intruders). What fascinates me is the structural argument embedded in the juxtaposition: institutional authority speaks in one flat register regardless of stakes. Officials declare mass-casualty incidents over lunch poisoning; a Treasury CIO shrugs that 'the computers are doing it on their own'; a mayor dismisses expertise itself. The piece suggests a governance vacuum where AI executives float surrendering decision-making, the Pentagon weighs wartime law to retain a chip CEO, and a million satellites are approved as a data center. The humor is not relief from the horror—it is the horror, rendered legible. Read seriously, it is an argument that absurdity has become the native dialect of power.",
+    "summary_zh": "这篇《哈泼斯》每周回顾堪称冷面幽默的典范：间谍机构被攻破、含铅炸药引爆、误诊致截肢等真实危机，与火鸡逃避特赦、省长扬言轰门等荒诞并置。令我着迷的是其结构隐喻——无论事态轻重，官方语调始终如一。当AI高管讨论交出决策权、五角大楼考虑动用战时法律挽留芯片巨头，荒诞本身已成权力的母语。笑点不是对恐怖的缓解，而正是恐怖的可读形态。",
+    "best_quote_en": "\"We are,\" Huang told employees, \"the most apolitical company.\"",
+    "best_quote_zh": "“我们，”黄仁勋对员工说，“是最不涉及政治的公司。”"
   }
 ]
