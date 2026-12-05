@@ -1,126 +1,5 @@
 [
   {
-    "id": 777,
-    "title": "100 Objects #24: White House Solar Panels",
-    "title_zh": "100件物品 #24：白宫太阳能板",
-    "title_en": "100 Objects #24: White House Solar Panels",
-    "model_used": "dots-studio/dots-3-note-preview:free",
-    "translation_model_used": null,
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/100-objects-024-white-house-solar-panels/",
-    "tags": [
-      "analyze",
-      "ai-research",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "AI研究",
-      "案例研究"
-    ],
-    "date": "2026-11-13",
-    "summary_en": "This episode of 99% Invisible’s 'A History of the United States in 100 Objects' revisits a pivotal moment in 1979 when President Jimmy Carter installed solar panels on the White House roof—a symbolic act of faith in renewable energy. Bill McKibben, a leading environmental voice, guides Roman Mars through the political and cultural currents that allowed this forward-looking gesture to be eclipsed by fossil fuel dominance. The panels, once a beacon of innovation, became relics of a path not taken. McKibben’s narrative reveals how national identity, economic priorities, and political will shaped America’s energy trajectory, turning a hopeful experiment into a cautionary tale. The episode is not just about technology, but about the power of symbolism in policy and the cost of short-term thinking. It invites reflection on how today’s climate choices may be judged by future generations.",
-    "summary_zh": "1979年，卡特总统在白宫屋顶安装太阳能板，象征对清洁能源的信念。然而，这一前瞻之举最终沦为‘未走之路’的纪念碑。比尔·麦克基本在节目中揭示，美国能源政策的转向并非技术失败，而是政治意志与文化偏好的产物。太阳能板从希望的象征变为历史的注脚，折射出国家在短期利益与长期可持续之间的抉择困境。这不仅是技术史，更是关于象征力量与集体选择的深刻寓言——今日的气候决策，终将接受未来的审判。",
-    "best_quote_en": "They would become all but the last of those things… but why?",
-    "best_quote_zh": "它们几乎成了除最后一种之外的所有东西……但为什么？"
-  },
-  {
-    "id": 778,
-    "title": "A world with no strangers: Sebastián Lelio remembered by screenwriter Gonzalo Maza",
-    "title_zh": "无陌生人之世界：塞巴斯蒂安·利奥被编剧古斯兰托·马萨铭记",
-    "title_en": "A world with no strangers: Sebastián Lelio remembered by screenwriter Gonzalo Maza",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/sight-and-sound/features/world-with-no-strangers-sebastian-lelio-remembered-screenwriter-gonzalo-maza",
-    "tags": [
-      "inspire",
-      "music-arts"
-    ],
-    "tags_zh": [
-      "启发",
-      "音乐艺术"
-    ],
-    "date": "2026-11-13",
-    "summary_en": "Screenwriter Gonzalo Maza pays tribute to the late Chilean director Sebastián Lelio, recalling their decade-long collaboration since 2005. Maza reflects on Lelio's artistic generosity, humility, and unique approach to filmmaking, where scripts served as maps rather than rigid rules. Their partnership birthed four films, including Gloria and A Fantastic Woman, characterized by deep empathy and rule-bound creativity. Maza describes Lelio as a charming, intelligent, and self-aware artist who treated cinema as a live, mysterious game of human connection, leaving a legacy of universal empathy.",
-    "summary_zh": "编剧古斯兰托·马萨回忆与已故智利导演塞巴斯蒂安·利奥十年的合作。他们从2005年开始，共创作了《圣诞夜》至《完美女人》等四部影片。利奥以谦逊、慈爱的艺术家身份著称，他视剧本为地图，而非固定规则，强调电影是摄像机前的即兴奥秘。他教会马萨，电影是发现人性的旅程，建立普遍同理心，让无陌生人。",
-    "best_quote_en": "Screenplays are the map, but filming is the territory.",
-    "best_quote_zh": "剧本是地图，而拍摄是领地。"
-  },
-  {
-    "id": 779,
-    "title": "Artist Spotlight: Tomi Pomo",
-    "title_zh": "艺术家聚焦：Tomi Pomo",
-    "title_en": "Artist Spotlight: Tomi Pomo",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "BOOOOOOOM",
-    "link": "https://www.booooooom.com/2026/11/12/artist-spotlight-tomi-pomo/",
-    "tags": [
-      "analyze",
-      "design"
-    ],
-    "tags_zh": [
-      "分析",
-      "设计创意"
-    ],
-    "date": "2026-11-12",
-    "summary_en": "This Booooooom feature presents a visual portfolio of Tomi Pomo's work without accompanying text, interview, or critical context. The six images reveal a photographer with a distinct eye for composition, light, and the quiet poetry of everyday moments. Pomo's aesthetic leans toward muted palettes, geometric framing, and a contemplative stillness that recalls both New Topographics and contemporary Japanese photography. There's a deliberate absence of spectacle — no dramatic landscapes, no decisive moments in the Cartier-Bresson sense. Instead, we find power lines against pale skies, architectural fragments, solitary figures in vast negative space. The work invites slow looking. What's compelling is what's withheld: no artist statement, no biography, no curatorial framing. This forces the viewer into direct visual engagement, but also raises questions about platform responsibility. Booooooom's 'Artist Spotlight' format here functions more as image dump than spotlight. Without context, we cannot trace influences, understand process, or situate Pomo within contemporary discourse. The images are strong enough to stand alone, yet they deserve the scaffolding that transforms documentation into insight. A missed opportunity for both artist and audience.",
-    "summary_zh": "Booooooom 以纯图像形式呈现 Tomi Pomo 作品，六张照片展现其对构图、光线与日常诗意的敏锐捕捉。风格偏向柔和色调、几何构图与沉静感，兼具 New Topographics 与日本当代摄影气质。无壮观景观，无决定性瞬间，唯有电线、建筑碎片、留白中的孤影——引人慢看。然而全文缺失艺术家声明、生平、策展语境，迫使观众直面影像却也切断深度理解路径。'Artist Spotlight' 此处沦为图片堆砌而非聚光。影像虽强，却值得将记录转化为洞见的脚手架。对艺术家与观众皆是遗憾。",
-    "best_quote_en": "The images are strong enough to stand alone, yet they deserve the scaffolding that transforms documentation into insight.",
-    "best_quote_zh": "影像虽强，却值得将记录转化为洞见的脚手架。"
-  },
-  {
-    "id": 780,
-    "title": "Tradwifery may be in retreat but the damage these influencers wrought is here to stay | Van Badham",
-    "title_zh": "传统妻子潮流或许正在退潮，但这些网红造成的伤害将长久存在 | 范·巴德姆",
-    "title_en": "Tradwifery may be in retreat but the damage these influencers wrought is here to stay | Van Badham",
-    "model_used": "inclusionai/ling-3.2-flash:free",
-    "translation_model_used": null,
-    "source": "Women | The Guardian",
-    "link": "https://www.theguardian.com/commentisfree/2026/nov/12/tradwife-influencers-in-retreat-lasting-damage-feminism",
-    "tags": [
-      "analyze",
-      "society",
-      "controversial"
-    ],
-    "tags_zh": [
-      "分析",
-      "社会议题",
-      "争议观点"
-    ],
-    "date": "2026-11-11",
-    "summary_en": "This analysis examines the 'de-tradding' phenomenon where influencers abandon tradwife aesthetics, revealing the movement's deep entanglement with far-right politics and commercial exploitation. Badham navigates a fraught tension: genuine solidarity with women escaping coercive religious communities versus skepticism toward influencers who profited from submissive imagery while claiming feminist credentials. The core insight is that aesthetics carry ideological weight; replicating tradwife visuals amplified white supremacist symbolism regardless of individual intent. The piece exposes how 'pronatalism' and domestic performance became vehicles for political radicalization, then discarded when association with Trump's fracturing movement threatened brand viability. Ultimately, the damage persists because these influencers normalized regressive gender roles under the guise of lifestyle content, leaving audiences to grapple with cultural fallout that commercial rebranding cannot erase.",
-    "summary_zh": "本文剖析了'去传统化'现象——网红们抛弃传统妻子美学，揭示该运动与极右翼政治及商业剥削的深度纠缠。巴德姆在复杂张力中游走：对逃离胁迫性宗教社区的女性表达真诚团结，却质疑那些从顺从形象中获利却自称女权主义的网红。核心洞见在于美学承载意识形态重量；复制传统妻子视觉符号无论个人意图如何，都放大了白人至上主义象征。文章揭露'生育主义'与家庭表演如何成为政治激进化工具，随后因特朗普运动破碎威胁品牌生存而被抛弃。最终伤害持续存在，因为这些网红在生活方式内容幌子下将倒退性别角色正常化，留下商业重塑无法抹去的文化余波。",
-    "best_quote_en": "Not everyone calling themselves a tradwife is a white supremacist, but everyone who has replicated the instantly recognisable aesthetics of its performance in this moment has helped amplify its symbolic language.",
-    "best_quote_zh": "并非每个自称传统妻子的人都是白人至上主义者，但每个在此刻复制其表演中 instantly recognizable 美学的人，都帮助放大了其象征语言。"
-  },
-  {
-    "id": 781,
-    "title": "Perfectly Leveraged for the Squat",
-    "title_zh": "完美发挥深蹲优势",
-    "title_en": "Perfectly Leveraged for the Squat",
-    "model_used": "dots-studio/dots-3-note-preview:free",
-    "translation_model_used": null,
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/691-perfectly-leveraged-for-the-squat/",
-    "tags": [
-      "solve",
-      "ai-research",
-      "case-study"
-    ],
-    "tags_zh": [
-      "解决",
-      "AI研究",
-      "案例研究"
-    ],
-    "date": "2026-11-10",
-    "summary_en": "This compelling narrative chronicles Jan Todd’s groundbreaking journey as a pioneer in women’s powerlifting, focusing on her historic 1979 lift of the legendary Dinnie Stones—700-pound granite boulders that had resisted all female attempts for over a century. Beyond the physical feat, the piece reveals how Todd challenged deeply ingrained societal myths about women and strength, transforming herself from an perceived outlier into a foundational figure who literally wrote the rulebooks and organized the first competitions for women in powerlifting. The story serves as a powerful lens through which to examine the intersection of gender, physical capability, and historical erasure, illustrating how individual courage can dismantle systemic biases and pave the way for collective empowerment. It is not merely a sports anecdote but a profound cultural commentary on how strength has been historically gendered and how one woman’s defiance reshaped the landscape of athletic possibility for generations.",
-    "summary_zh": "这篇引人入胜的叙述记录了扬·托德（Jan Todd）作为女子力量举先驱的开创性旅程，重点讲述了她在1979年举起传奇的“丁尼石”（Dinnie Stones）的历史性时刻——这两块重达700磅的花岗岩巨石，一个世纪以来几乎无人能举起，更不用说女性了。然而，这不仅仅是关于一次身体上的壮举，更是对深植于社会中的性别刻板印象的挑战。托德不仅在力量上突破了极限，更在制度上填补了空白：她亲自撰写规则、组织比赛，为女子力量举奠定了基础。这个故事深刻揭示了“女性不应强壮”这一观念的历史根源，并展现了个人勇气如何颠覆系统性偏见，为后来者开辟了全新的可能性。它不仅是一个体育传奇，更是一次关于性别、力量与历史记忆的文化反思。",
-    "best_quote_en": "She’d hold the record as the only woman to lift them for the next 39 years.",
-    "best_quote_zh": "她将保持这一纪录，成为未来39年内唯一一位举起这些石头的女性。"
-  },
-  {
     "id": 782,
     "title": "How to Make Pittsburgh a Startup Hub",
     "title_zh": "如何将匹兹堡打造成创业中心",
@@ -2544,5 +2423,128 @@
     "summary_zh": "《火之女皇》是一部视觉盛宴，服装设计精致，布景奢华，但叙事上却屡屡掉链子。剧集最佳之处在于直接沉浸缅甫宫廷，无西方引导员的文化真实感值得赞赏。然而，其LGBTQ情节依赖有害刻板印象，缺乏细腻处理；角色塑造也显单薄，尤其是暴君伯拉法康，其悲剧背景被浪费用作惊悚噱头。安娜蒂普、木 khum 和色哈拉特维等角色的悲剧性轨迹颇为引人入胜，探讨了权力的代价，但整体仍是一部令人沮丧的不均衡之作，美中不足。",
     "best_quote_en": "The artistry and expense of this show are evident, creating a world in itself with its own fascinating rules and intrigues.",
     "best_quote_zh": "这部剧的艺术感和制作成本显而易见，构建了一个有着自己迷人规则和错综复杂的世界。"
+  },
+  {
+    "id": 877,
+    "title": "100 Objects #27: Desert Storm Trading Cards",
+    "title_zh": "100 Objects #27: 沙漠风暴交易卡",
+    "title_en": "100 Objects #27: Desert Storm Trading Cards",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "99% Invisible",
+    "link": "https://99percentinvisible.org/episode/100-objects-027-desert-storm-trading-cards/",
+    "tags": [
+      "update",
+      "ai-research"
+    ],
+    "tags_zh": [
+      "动态",
+      "AI研究"
+    ],
+    "date": "2026-12-04",
+    "summary_en": "This episode of 99% Invisible reveals how a seemingly trivial commercial product—the Desert Storm trading card set—became a cultural artifact at the intersection of entertainment, patriotism, and 24-hour news cycles. By examining cards featuring real military personnel and hardware from the Gulf War, the piece explores how media consumption was transformed during the early era of round-the-clock coverage. The cards served as both collectibles and normalized representations of warfare, reflecting a shift toward treating conflict as spectator sport. The episode is a thoughtful meditation on the ethics of commodifying war, the power of design to shape collective memory, and the unexpected ways history gets packaged for mass consumption.",
+    "summary_zh": "这期《99% invisible》揭示了沙漠风暴交易卡这一看似普通的商品，如何成为娱乐、爱国主义与24小时新闻周期交汇的文化遗产。通过分析印有真实军 personnel 和装备的卡片，节目探讨了在全天候新闻覆盖时代，媒体消费方式的转变。这些卡片既是收藏品，也是战争的常态化表现，反映了将冲突作为观赛项目的转变。节目深思如何通过设计塑造集体记忆，以及历史被大众消费包装的意外方式。",
+    "best_quote_en": "\"The cards were a way of making sense of a war that was being fought in real time, and making it consumable,\" says the producer, highlighting how the cards bridged entertainment and current events.",
+    "best_quote_zh": "\"这些卡片是对实时进行的战争进行理解，并让其变得可消费的方式\"，制作人表示，卡片架起了娱乐与时事的桥梁。"
+  },
+  {
+    "id": 878,
+    "title": "10 great British council estate films",
+    "title_zh": "10部伟大的英国市政公寓电影",
+    "title_en": "10 great British council estate films",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/lists/10-great-british-council-estate-films",
+    "tags": [
+      "analyze",
+      "society",
+      "music-arts",
+      "case-study"
+    ],
+    "tags_zh": [
+      "分析",
+      "社会议题",
+      "音乐艺术",
+      "案例研究"
+    ],
+    "date": "2026-12-04",
+    "summary_en": "This BFI listicle by Miriam Balanescu serves as both a curated film guide and a sociological map of British social housing on screen. Triggered by Clio Barnard's new experimental feature 'I See Buildings Fall like Lightning' (2026), the piece traces a 40-year lineage from Franco Rosso's 'Babylon' (1980) to Charlotte Regan's 'Scrapper' (2023). What emerges is not merely a catalog of 'gritty realism' but a nuanced evolution of the council estate as a cinematic space: from a site of racial tension and Thatcherite abandonment ('Road', 'Nil by Mouth') to a stage for coming-of-age tenderness ('Ratcatcher', 'Fish Tank'), genre subversion ('Attack the Block'), and queer self-discovery ('Pretty Red Dress'). Balanescu astutely notes the ethical friction—residents pushing back against film crews treating their homes as 'backdrop for social misery'—which elevates the list beyond recommendation into a critique of representation. The selection favors directors with lived experience (Arnold, Ramsay, Regan), suggesting authenticity is the antidote to exploitation. A vital resource for understanding how British cinema has negotiated class, race, and the architecture of the welfare state.",
+    "summary_zh": "这份BFI片单不仅是观影指南，更是英国市政公寓在银幕上四十年的社会学地图。从《巴比伦》的种族张力到《拾荒者》的童话现实主义，市政公寓从「社会苦难的背景板」进化为阶级、种族、性别与福利国家建筑博弈的复杂舞台。巴拉内斯库敏锐指出居民抵制剧组将家园当作「都市神话素材」的伦理张力，且片单偏爱有生活经验的导演（阿诺德、拉姆齐、雷根），暗示真实性是反剥削的解药。看完仿佛走完了一段英国底层叙事的自我救赎史。",
+    "best_quote_en": "Rather than treating the estate as a backdrop for social misery or urban mythmaking, the best of these films avoid exploitation to offer nuanced visions of life in social housing, bringing passion, humour and insight, alongside the unvarnished realities.",
+    "best_quote_zh": "最好的这些电影并不把市政公寓当作社会苦难或都市神话制造的背景板，而是避免剥削，提供对社会住房生活细腻的愿景，在呈现未经修饰的现实的同时，也带来了激情、幽默与洞见。"
+  },
+  {
+    "id": 879,
+    "title": "“Memories under the sun” by Artist Andrea Evangelou",
+    "title_zh": "阳光下的记忆——Andrea Evangelou作品",
+    "title_en": "Memories under the sun by Andrea Evangelou",
+    "model_used": "baidu/ernie-5.5-flash-preview:free",
+    "translation_model_used": null,
+    "source": "BOOOOOOOM",
+    "link": "https://www.booooooom.com/2026/12/04/memories-under-the-sun-by-artist-andrea-evangelou/",
+    "tags": [
+      "update",
+      "music-arts"
+    ],
+    "tags_zh": [
+      "动态",
+      "音乐艺术"
+    ],
+    "date": "2026-12-04",
+    "summary_en": "Andrea Evangelou's series Memories under the sun presents a sun-drenched visual diary of fleeting summer moments. Through warm light, relaxed gestures, and intimate everyday scenes, the images evoke nostalgia without naming a specific place or time. The work balances clarity and softness, turning ordinary afternoons into something quietly cinematic. Viewers are invited to recall their own memories of heat, stillness, and companionship. Evangelou's approach feels personal yet open-ended, emphasizing atmosphere over narrative and suggesting that memory itself is shaped by light, color, and the gentle passage of time.",
+    "summary_zh": "Andrea Evangelou的系列作品《阳光下的记忆》像一本被夏日光照亮的视觉日记。温暖光线、放松姿态与日常亲密场景共同唤起怀旧情绪，却不指明具体时空。作品在清晰与柔和之间取得平衡，把平凡午后转化为安静而电影感的画面。观者被邀请回忆自己的炎热、静止与陪伴时刻。Evangelou的表达个人化却开放，强调氛围而非叙事，暗示记忆由光线、色彩和时间轻柔流动塑造。",
+    "best_quote_en": "Memory itself is shaped by light, color, and the gentle passage of time.",
+    "best_quote_zh": "记忆本身由光线、色彩和时间的轻柔流动所塑造。"
+  },
+  {
+    "id": 880,
+    "title": "Michael Caine obituary: Britain’s unflappable movie star",
+    "title_zh": "Michael Caine讣告：英国不惊动的电影之星",
+    "title_en": "Michael Caine obituary: Britain’s unflappable movie star",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/features/michael-caine-obituary-britains-unflappable-movie-star",
+    "tags": [
+      "analyze",
+      "economics",
+      "music-arts",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "经济金融",
+      "音乐艺术",
+      "未来预测"
+    ],
+    "date": "2026-12-03",
+    "summary_en": "This obituary charts Michael Caine's remarkable trajectory from working-class London to international stardom, revealing how his Cockney accent and 'unflappable' persona became defining characteristics of post-war British identity. Beyond the career highlights spanning over 130 films, the piece illuminates Caine's unique ability to simultaneously embody enduring sophistication and working-class authenticity - from his breakthrough role in Zulu through the iconic Harry Palmer series to his later collaborations with Christopher Nolan. What makes this analysis particularly compelling is its examination of Caine's political complexity and class consciousness, revealing a man who challenged societal conventions while remaining distinctly British. The article ultimately positions Caine not merely as a movie star but as a cultural barometer of British social mobility, class dynamics, and the evolving nature of masculinity across seven decades of cinematic history.",
+    "summary_zh": "这篇讣告追踪了迈克尔·凯恩从工人阶级伦敦到国际巨星的非凡轨迹，揭示了他的cockney口音和‘不惊动’人设如何成为战后英国身份的定义性特征。除了跨越130余部电影的职业生涯亮点，文章还揭示了凯恩独特的能力：同时具备持久的精致与工人阶级的真实——从《祖鲁》的突破性角色一路到Harry Palmer系列，再到与克里斯托弗·诺兰的合作。这篇分析最引人入胜之处在于探讨了凯恩的政治复杂性和阶级意识，展现了一个在挑战社会规范的同时依然保持英国特质的人。文章最终将凯恩定位为英国社会流动、阶级动态和七十多年电影历史中男性性质演变的文化温度计。",
+    "best_quote_en": "\"You're only supposed to blow the bloody doors off!\" - Caine's now-legendary line from The Italian Job that captured both his working-class roots and his ability to create iconic cultural moments.",
+    "best_quote_zh": "\"你只需要炸开那些 bloody 的门！\"——凯恩自《意大利之旅》中传奇的那句台词，捕捉了他工人阶级的根基和创造标志性文化时刻的能力。"
+  },
+  {
+    "id": 881,
+    "title": "“Rear Seat Diaries” by Photographer Ralph Milewski",
+    "title_zh": "《后座日记》摄影师Ralph Milewski",
+    "title_en": "\"Rear Seat Diaries\" by Photographer Ralph Milewski",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "BOOOOOOOM",
+    "link": "https://www.booooooom.com/2026/12/03/rear-seat-diaries-by-photographer-ralph-milewski/",
+    "tags": [
+      "analyze",
+      "ai-research"
+    ],
+    "tags_zh": [
+      "分析",
+      "AI研究"
+    ],
+    "date": "2026-12-03",
+    "summary_en": "Ralph Milewski's \"Rear Seat Diaries\" presents a compelling visual meditation on the often-overlooked perspective of the rear passenger seat. Through a curated sequence of 71 intimate photographs, the project transforms mundane travel moments into profound observations of human presence, spatial dynamics, and the quiet narratives embedded within automotive interiors. Milewski's work elevates the ordinary, inviting viewers to reconsider the photographic potential of constrained spaces and the subtle stories told through posture, light, and the geometry of the rear cabin. The series serves as both a technical exercise in compositional constraint and a poetic reflection on movement, observation, and the spaces we inhabit transitively.",
+    "summary_zh": "Ralph Milewski的\"后座日记\"通过71张亲密的照片，将常被忽视的后排乘客视角转化为深刻的观察。项目将平凡的旅行时刻提升为对人类存在、空间动力学和汽车内部嵌入的静默叙事的研究。Milewski的作品提升了平凡之物，邀请观众重新审视受限空间的摄影潜力，以及通过姿态、光线和后排内饰几何形状讲述的微妙故事。该系列既是受限条件下的技术练习，也是对运动、观察和我们所乘坐的过渡空间的诗意反思。",
+    "best_quote_en": "\"The rear seat is a space of transition, a liminal zone between destinations where stories unfold in quiet intervals.\"",
+    "best_quote_zh": "\"后座是一个过渡空间，在目的地之间是故事在安静的间隙中展开的临界区域。\""
   }
 ]
