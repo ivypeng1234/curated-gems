@@ -1,136 +1,5 @@
 [
   {
-    "id": 782,
-    "title": "How to Make Pittsburgh a Startup Hub",
-    "title_zh": "如何将匹兹堡打造成创业中心",
-    "title_en": "How to Make Pittsburgh a Startup Hub",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "Paul Graham",
-    "link": "http://www.paulgraham.com/pgh.html",
-    "tags": [
-      "solve",
-      "startup-strategy",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "解决",
-      "创业策略",
-      "未来预测"
-    ],
-    "date": "2026-11-15",
-    "summary_en": "In this talk, Paul Graham explores how Pittsburgh can become a startup hub like Silicon Valley. He highlights Pittsburgh's strengths: a growing young population, affordable housing, historic buildings, walkable neighborhoods, and a top research university (CMU). He advises encouraging local restaurants, preserving old buildings, promoting tolerance, and making CMU the best. While investors are lacking, trends like cheaper startups and programs like Y Combinator reduce the need. The path is to be more itself, which gives Pittsburgh a good chance of success.",
-    "summary_zh": "在本次演讲中，Paul Graham探讨了如何将匹兹堡打造成像硅谷一样的创业中心。他强调了匹兹堡的优势：年轻人口增长、负担得起的住房、历史建筑、适合步行的社区和顶尖研究型大学（CMU）。他建议鼓励本地餐馆、保护老建筑、促进宽容，并使CMU成为最好的大学。尽管缺乏投资者，但创业成本降低和Y Combinator等项目减少了对外部资金的需求。匹兹堡的成功之路就是更加成为自己，这使其有很好的成功机会。",
-    "best_quote_en": "If Pittsburgh's path to becoming a startup hub is to be even more itself, then it has a good chance of succeeding.",
-    "best_quote_zh": "如果匹兹堡成为创业中心的道路是更加成为自己，那么它就有很好的成功机会。"
-  },
-  {
-    "id": 783,
-    "title": "The Tim Ferriss Show Transcripts: Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More (#889)",
-    "title_zh": "蒂姆·费里斯秀转录：与蒂姆的问答——如何摆脱困境、逆境中的韧性、大脑健康工具、寻找内心平静、乐观作为一项可学习的技能，以及更多（#889）",
-    "title_en": "The Tim Ferriss Show Transcripts: Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More (#889)",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "Tim Ferriss",
-    "link": "https://tim.blog/2026/11/12/qa-with-tim-how-to-get-unstuck-transcript/",
-    "tags": [
-      "solve",
-      "medicine",
-      "writing-content",
-      "beginner-friendly"
-    ],
-    "tags_zh": [
-      "解决",
-      "医学健康",
-      "写作内容",
-      "新手友好"
-    ],
-    "date": "2026-11-13",
-    "summary_en": "This subscriber Q&A transcript captures Tim Ferriss at his most vulnerable and practical, addressing listener questions on Alzheimer's prevention, emotional resilience, and psychological stuckness. What makes this episode compelling is Ferriss's intellectual honesty—he openly admits we remain in the 'Dark Ages' regarding neurodegenerative disease treatment, rejecting the biohacking certainty that often characterizes his work. His recommended interventions—sauna, Norwegian 4×4 interval training, Urolithin A, lithium orotate—reflect his signature 'kitchen sink' approach to APOE3/4 genetic risk, yet he consistently caveats that nothing is proven. The psychological segment is equally insightful: he references Internal Family Systems, CBT's Stoic roots, and psychedelics as tools for observing one's own mental patterns from a distance. The episode concludes with a characteristically human reminder to be kinder to oneself and a recommendation of Anthony de Mello's 'Awareness.' This is less a tutorial than a curated glimpse into one thinker's evolving personal operating system.",
-    "summary_zh": "这期订阅者问答转录展现了费里斯最脆弱且务实的一面，他回答了关于阿尔茨海默症预防、情绪韧性和心理卡顿的问题。最引人入胜的是他的智识诚实：他坦言在神经退行性疾病治疗方面我们仍处于“黑暗时代”，拒绝了生物黑客文化中常见的确定性。他推荐的干预措施——桑拿、挪威4×4间歇训练、尿石素A、锂orotate——体现了他针对APOE3/4基因风险的“厨房水槽”式方法，但他始终强调没有任何东西被证实。心理学部分同样深刻，他提及内部家庭系统、CBT的斯多葛根源以及迷幻剂作为从旁观者角度观察自身心理模式的工具。节目以他一贯的人性化提醒结束：对自己更宽容，并推荐安东尼·德·梅洛的《觉察》。这更像是一位思想家个人操作系统的精选窥视，而非教程。",
-    "best_quote_en": "We are in the Dark Ages still with Alzheimer's and many neurodegenerative diseases... prevention is the name of the game.",
-    "best_quote_zh": "在阿尔茨海默症和许多神经退行性疾病方面，我们仍处于黑暗时代……预防才是关键。"
-  },
-  {
-    "id": 784,
-    "title": "外国游客涌入深圳看“赛博之城”，当导游的年轻人日入上千",
-    "title_zh": "外国游客涌入深圳看“赛博之城”，当导游的年轻人日入上千",
-    "title_en": "Foreign tourists flood into Shenzhen to see 'Cyber City', young guides earn thousands per day",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "虎嗅",
-    "link": "https://www.huxiu.com/article/4905711.html?f=rss",
-    "tags": [
-      "learn",
-      "leadership",
-      "startup-strategy",
-      "case-study"
-    ],
-    "tags_zh": [
-      "学习",
-      "领导管理",
-      "创业策略",
-      "案例研究"
-    ],
-    "date": "2026-11-15",
-    "summary_en": "This article reveals the booming demand for foreign language tour guides in Shenzhen, where young professionals earn substantial incomes guiding international visitors through the city's futuristic attractions like drone deliveries and AI showcases. The narrative highlights how Shenzhen's visa facilitation policies and its identity as a 'city living in the future' attract global tourists, particularly from Europe and the Americas, shifting from traditional sightseeing to tech-focused experiences. Interviews with guides Tia and Loria illustrate the profession's evolution from a niche role to a high-earning opportunity, with daily incomes exceeding 1,000 yuan through base pay, tips, and bonuses. The piece also examines changing tourist expectations, including requests for personalized tech tours and concerns about AI-generated content, while noting improvements in Shenzhen's infrastructure like bilingual services. Ultimately, these guides serve as cultural interpreters who help reshape global perceptions of Shenzhen while experiencing the city's transformation through visitors' eyes.",
-    "summary_zh": "这篇报道揭示了深圳外语导游行业的繁荣：随着便利政策和城市科技魅力提升，年轻导游日收入超1000元，从兼职起步走向职业发展。游客从传统印象转向追求'赛博之城'体验，如无人机外卖、AI展览等高科技行程，导游需灵活应对个性化需求。文章通过导游Tia和资深导游Vivian的采访，展现外语导游作为文化桥梁的独特价值——他们让世界看到真实的深圳，也让自身对城市有了新认知。尽管面临AI虚假内容等挑战，但深圳便捷高效的服务正在重塑全球游客认知，证明本地便利对国际游客具有超越时空的价值。",
-    "best_quote_en": "Foreign tourists' imagination of Shenzhen was already formed before arrival, with many expecting drone deliveries and AI videos, but the reality often surprises them.",
-    "best_quote_zh": "许多外国游客对深圳的想象，在来之前就已经成型。"
-  },
-  {
-    "id": 785,
-    "title": "“要是早点读到这些书就好了！”",
-    "title_zh": "“要是早点读到这些书就好了！”",
-    "title_en": "\"I Wish I Had Read These Books Sooner!\"",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "三联生活周刊",
-    "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E2%80%9C%E8%A6%81%E6%98%AF%E6%97%A9%E7%82%B9%E8%AF%BB%E5%88%B0%E8%BF%99%E4%BA%9B%E4%B9%A6%E5%B0%B1%E5%A5%BD%E4%BA%86%EF%BC%81%E2%80%9D",
-    "tags": [
-      "solve",
-      "education",
-      "writing-content",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "解决",
-      "教育学习",
-      "写作内容",
-      "未来预测"
-    ],
-    "date": "2026-11-15",
-    "summary_en": "This piece transcends a mere book recommendation list to become a philosophical defense of deep reading in the AI era. Anchored by Peking University professor Xia Xiaohong's assertion that reading is an irreducible human act—'you are a human, not a machine'—the article argues that the friction of reading *is* the value. AI can summarize Dante, Proust, or Shakespeare, but it cannot replicate the neurological and emotional rewiring that occurs when a reader wrestles with the 'dark wood' of the *Divine Comedy* or the sensory minutiae of *In Search of Lost Time*. The curated syllabus (Dante → Proust → Greek Tragedy/Shakespeare/Camus → Eliot) forms a deliberate architecture for 'rebuilding perception and focus.' The most striking insight is the reframing of classics not as cultural trophies, but as calibrated instruments: some books slow you down, others sharpen perception, others decode the present. In a landscape optimized for efficiency, this is a manifesto for the glorious inefficiency of letting a book change your 'tactile and perceptual faculties.'",
-    "summary_zh": "这不只是书单推荐，而是AI时代对深度阅读的一份哲学辩护。夏晓虹教授那句‘你是一个人，而不是机器’，精准击中痛点：阅读的阻力即价值。AI能总结《神曲》的情节，却无法替你体验但丁在幽暗森林里的迷茫与救赎；能提炼普鲁斯特的主题，却无法让你在玛德琳蛋糕的气味里重构自己的时间感知。马凌教授精心编排的阅读路径——从但丁启程，经普鲁斯特探究亲密关系，至希腊悲剧与加缪破解自我困境，终于艾略特——像是一套为现代人定制的‘知觉复健操’。经典不是摆设，而是坐标：有的让你慢下来，有的让你清醒，有的陪你读懂当下。在效率至上的时代，这是一份为‘光荣的低效’发声的宣言：让书改变你的触觉与知觉，这事无人能代替。",
-    "best_quote_en": "\"I feel that in the AI era, reading personally is important precisely because you are a human being, not a machine. It's not like installing a chip where everything is inside. That's not something that grows out of your own flesh and blood. Whether reading or accumulating knowledge, relative to the result, the process is more important.\" — Professor Xia Xiaohong",
-    "best_quote_zh": "“我觉得AI时代，亲自读书之所以重要，就是因为你是一个人，而不是机器。不是装个芯片，所有东西就都在里面了。那不是你的血肉之躯里长出来的东西。读书也好，知识的积累也好，相较于结果，是过程更重要。” —— 夏晓虹教授"
-  },
-  {
-    "id": 786,
-    "title": "In Other Words: Stories from Life",
-    "title_zh": "《用别的话说：生活中的故事》",
-    "title_en": "In Other Words: Stories from Life",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "A year of reading the world",
-    "link": "https://ayearofreadingtheworld.com/2026/11/11/in-other-words-stories-from-life/",
-    "tags": [
-      "analyze",
-      "writing-content",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "写作内容",
-      "案例研究"
-    ],
-    "date": "2026-11-11",
-    "summary_en": "Ann Morgan's fifth book announcement reveals a delightfully meta-fictional project fifteen years in the making. The collection's conceit—stories written in a fictional language (Serĉi, Esperanto for 'to search') and translated by an inexperienced kettle-manual translator who documents his liberties in footnotes—creates a brilliant hall of mirrors examining translation ethics, authorial intent, and the publishing industry's pretensions. The framing devices (a hostile celebrity author preface, the translator's confessional afterword) transform the book into a playful critique of how stories survive cultural transit. Morgan's evolution from blogger to published author mirrors her thematic preoccupations: stories as living things that mutate across borders. The collector's edition strategy (signed, numbered, £10) reflects savvy indie publishing economics. This isn't just a story collection; it's a performance piece about the violence and creativity inherent in translation.",
-    "summary_zh": "安·摩根第五部作品的诞生，是博主到作家十五年蜕变的见证。虚构语言Serĉi（世界语'寻找'）与只会翻译水壶说明书的译者，构建出精妙的元小说镜厅：序言作者痛恨正文，译者后记供认擅作主张。这不只是短篇集，更是对翻译暴力与创造力的表演性批判。签名限量版十英镑的定价策略，折射出独立出版的生存智慧。故事在跨文化迁徙中如何存活、变异、被误读、被重生——摩根用玩笑包裹着最严肃的文学伦理追问。",
-    "best_quote_en": "I hope In Other Words shows up some of the problems and contradictions in the way we move stories between language cultures in a playful way, as well as taking a few tongue-in-cheek potshots at the publishing industry.",
-    "best_quote_zh": "希望《用别的话说》能以轻松的方式揭示我们在语言文化间移动故事时的种种问题与矛盾，同时也能对出版业开几个善意的玩笑。"
-  },
-  {
     "id": 787,
     "title": "Can Network Science Transform Health and Nutrition?",
     "title_zh": "网络科学能改变健康与营养吗？",
@@ -2546,5 +2415,132 @@
     "summary_zh": "Ralph Milewski的\"后座日记\"通过71张亲密的照片，将常被忽视的后排乘客视角转化为深刻的观察。项目将平凡的旅行时刻提升为对人类存在、空间动力学和汽车内部嵌入的静默叙事的研究。Milewski的作品提升了平凡之物，邀请观众重新审视受限空间的摄影潜力，以及通过姿态、光线和后排内饰几何形状讲述的微妙故事。该系列既是受限条件下的技术练习，也是对运动、观察和我们所乘坐的过渡空间的诗意反思。",
     "best_quote_en": "\"The rear seat is a space of transition, a liminal zone between destinations where stories unfold in quiet intervals.\"",
     "best_quote_zh": "\"后座是一个过渡空间，在目的地之间是故事在安静的间隙中展开的临界区域。\""
+  },
+  {
+    "id": 882,
+    "title": "Write Like You Talk",
+    "title_zh": "像说话一样写作",
+    "title_en": "Write Like You Talk",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/talk.html",
+    "tags": [
+      "solve",
+      "general",
+      "case-study"
+    ],
+    "tags_zh": [
+      "解决",
+      "general",
+      "案例研究"
+    ],
+    "date": "2026-12-06",
+    "summary_en": "Paul Graham's 2015 essay remains a masterclass in communication clarity. His central insight—that written language often erects barriers between writer and reader while spoken language naturally bridges them—cuts through decades of academic and corporate conditioning that equates complexity with sophistication. Graham's observation that experts in difficult fields actually speak more informally, not less, because they have 'less to prove,' reframes simplicity as a mark of mastery rather than dumbing down. The practical two-step filter (write first, then ask 'would I say this to a friend?' and the nuclear option of explaining to a friend and replacing the draft) transforms abstract advice into immediate practice. What strikes me most is how radical this advice remains a decade later: in an era of AI-generated prose that mimics the very 'fancy language' Graham warns against, writing like you talk becomes a competitive advantage and a human signature. The essay itself demonstrates its thesis—every sentence passes the 'friend test.'",
+    "summary_zh": "Paul Graham 用最朴素的语言揭示了最深刻的写作真理：写作不是表演，而是对话。专家越懂行，说得越直白——因为不需要用辞藻掩饰思维的空洞。'像对朋友说话一样写' 这句建议听起来像常识，实则是穿透 AI 生成的华丽废话、直抵人心的稀缺能力。读完想立刻重写所有草稿。",
+    "best_quote_en": "Informal language is the athletic clothing of ideas.",
+    "best_quote_zh": "非正式语言是思想的运动服。"
+  },
+  {
+    "id": 883,
+    "title": "The Tim Ferriss Show Transcripts: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap (#892)",
+    "title_zh": "The Tim Ferriss Show 访谈录：Jason Fried — 反对规划、漂浮而非刻苦努力、21天不投诉，以及如何逃避专家陷阱 (#892)",
+    "title_en": "The Tim Ferriss Show Transcripts: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap (#892)",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "Tim Ferriss",
+    "link": "https://tim.blog/2026/12/04/jason-fried-2-transcript/",
+    "tags": [
+      "solve",
+      "writing-content",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "解决",
+      "写作内容",
+      "未来预测"
+    ],
+    "date": "2026-12-04",
+    "summary_en": "This extensive transcript captures a fascinating conversation between Tim Ferriss and Jason Fried, co-founder and CEO of 37signals. Moving beyond the planned 'fives' game, they delve into deep philosophical territory about work philosophy, productivity, and organizational culture. Jason challenges conventional wisdom about planning versus 'gliding,' rejects the grind culture, and advocates for simpler, more human approaches to business. A particularly compelling segment addresses the '21 days without complaining' practice and the perils of becoming a 'connoisseur' of niche interests. The discussion offers rare insights into building sustainable software companies over 27 years, the evolution of email with HEY, and the philosophy of creating space for what truly matters rather than chasing optimization for its own sake.",
+    "summary_zh": "这段跨越27年创业历程的对话，揭示了Jason Fried对工作哲学的深刻反思。他反对过度规划，主张‘漂浮’而非‘刻苦努力’，并提出21天不投诉的练习来重塑心态。对话探讨了如何避免成为兴趣的‘鉴赏家’，转而关注真正重要的事物。从Basecamp的创业历程到HEY邮件服务的创新，Jason分享了建立可持续业务的智慧，强调在不确定性中保持人性和灵活性的重要性。",
+    "best_quote_en": "\"I don't think in lists. I don't really like them because I'm more of an in-the-moment kind of person, I guess. So to think about five things that I've changed my mind about, it's actually quite hard.\"",
+    "best_quote_zh": "\"我不按列子思考。我其实并不喜欢列子，因为我更倾向于当下的状态。所以思考我改变主意过的五件事，其实相当困难。\""
+  },
+  {
+    "id": 884,
+    "title": "京东方接盘全球第四大电视厂？",
+    "title_zh": "京东方接盘全球第四大电视厂？",
+    "title_en": "BOE to Take Over LG Electronics as Global Fourth-Largest TV Manufacturer?",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "虎嗅",
+    "link": "https://www.huxiu.com/article/4911314.html?f=rss",
+    "tags": [
+      "analyze",
+      "startup-funding",
+      "design",
+      "data-driven"
+    ],
+    "tags_zh": [
+      "分析",
+      "创业融资",
+      "设计创意",
+      "数据驱动"
+    ],
+    "date": "2026-12-06",
+    "summary_en": "This analysis examines the potential acquisition of LG Electronics' television business by China's BOE (京东方), positioning it as a strategic move to solidify China's dominance in the global display supply chain. The article reveals LG is actively seeking partners to offload its TV manufacturing, brand, and operational operations, with BOE emerging as the most advanced interlocutor despite denials. Key insights include LG's strategic pivot away from declining TV margins (down to 2.9% in Q3 2025) toward high-growth areas like OLED and AI/robotics, while simultaneously restructuring to enhance cost control through panel sourcing optimization. The piece highlights BOE's significant role as LG's top panel supplier (45% of 2026 orders) and its existing manufacturing collaboration dating back to 2017, suggesting this isn't a new partnership but a potential vertical integration. The implications are profound: a successful deal would accelerate China's control over TV panel production and distribution, potentially reshaping global supply chains while pressuring Korean manufacturers like Samsung and LG. The analysis also notes TCL's separate agreement to acquire Sony's TV business, intensifying competition for LG's global high-end market position.",
+    "summary_zh": "京东方接洽LG电视业务代工与合资，或成全球液晶电视供应链重构关键一环。LG电子因电视业务利润率持续下滑（三季度降至2.9%），战略转向OLED与高成长领域，积极寻找合作伙伴分摊制造压力。BOE作为LG头部面板供应商（占45%订单）且有17年合作基础，其介入或加速中国企业在全球电视产业链话语权提升。TCL已签约接盘索尼电视业务，LG面临更大竞争压力。若实现，将显著重塑国际电视市场格局，中国厂商产能集中度提升，韩国厂商规模或继续缩减，相关供应链重组或成行业新常态。",
+    "best_quote_en": "LG Electronics is also considering outsourcing the production, brand, and operational operations of its television business as a whole, seeking a partner to take over, and is also in contact with Haier, though progress with BOE is the fastest.",
+    "best_quote_zh": "LG电子也在与海尔接触，但与京东方的进展是最快的。"
+  },
+  {
+    "id": 885,
+    "title": "Book of the month: Michio Hoshino",
+    "title_zh": "书评: 三木·星野的《漫游的树》",
+    "title_en": "Book of the month: Michio Hoshino",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "A year of reading the world",
+    "link": "https://ayearofreadingtheworld.com/2026/11/30/book-of-the-month-michio-hoshino/",
+    "tags": [
+      "inspire",
+      "lifestyle",
+      "writing-content"
+    ],
+    "tags_zh": [
+      "启发",
+      "生活方式",
+      "写作内容"
+    ],
+    "date": "2026-11-30",
+    "summary_en": "This analysis examines Michio Hoshino's *The Traveling Tree*, a collection of essays that reveals his decades-long immersion in Alaska through photography and writing before his death in a bear attack in 1996. The piece draws compelling parallels between Hoshino's Arctic fixation and Tété-Michel Kpomassie's *An African in Greenland*, highlighting how both writers were driven by an irresistible urge to explore remote landscapes and understand human-nature relationships. Hoshino's vivid descriptions of the Arctic's wonder and fragility, alongside his philosophical reflections on ecological responsibility and the necessity of embracing uncertainty, offer profound insights into living authentically in extreme environments. His essays transcend mere travelogue, functioning as meditations on self-discovery, cultural adaptation, and the ethical dimensions of human interaction with indigenous communities. The collection's non-linear structure allows for diverse approaches—from diary-like entries to ethical disquisitions—making it a powerful testament to how Arctic experiences reshape one's identity and worldview, ultimately inspiring readers to 'flow in such a way' through their own lives.",
+    "summary_zh": "三木·星野用摄影与文字沉浸阿拉斯加三十年后于熊袭中逝世，《漫游的树》以散文形式回溯其北极旅程，与卡夫萨西的《在格陵兰的非洲人》形成惊人互文。星野将阿拉斯加的苍茫与脆弱以诗意笔触具象化——星空如雨、山脉胜过阿尔卑斯——同时直面狩猎的残酷性与生态危机，主张在无确定答案中专注于当下两百年的责任。他与因uit文化与自然和谐共生的深度接触，以及对自身认同的重构，揭示了北极如何揭露现代人被掩埋的情感，是一次超越地理的自我发现之旅。阅读此书如获流动生活的力量，唤醒人们超越日常的觉知。",
+    "best_quote_en": "Flowing gently and determinately outside the moments of our mundane routine is another kind of time. Hold onto awareness of this truth in some corner of your mind throughout the daily grind and gain a great power for living.",
+    "best_quote_zh": "流动于我们琐碌日常时刻之外的另一种时间，在心中某处时刻保持觉知，便能获得巨大的生活力量。"
+  },
+  {
+    "id": 886,
+    "title": "Default Alive or Default Dead?",
+    "title_zh": "默认生存还是默认死亡？",
+    "title_en": "Default Alive or Default Dead?",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/aord.html",
+    "tags": [
+      "solve",
+      "startup-strategy",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "解决",
+      "创业策略",
+      "未来预测"
+    ],
+    "date": "2026-12-06",
+    "summary_en": "Paul Graham presents a stark diagnostic framework for startups: determining whether a company is 'default alive' or 'default dead' based on current trajectory, expenses, and revenue growth. The core insight is that most founders avoid this critical question until it's too late, leading to the 'fatal pinch'—a combination of default dead status, slow growth, and insufficient runway to pivot. Graham challenges the conventional wisdom that hiring drives growth, arguing instead that overhiring is the primary killer of funded startups. He emphasizes that large teams are typically an effect of success rather than its cause, and that premature scaling masks fundamental product-market fit issues. The essay advocates for early, honest assessment of financial trajectory, maintaining a concrete 'plan B' for survival, and focusing on product evolution rather than headcount expansion. This represents a counterintuitive approach to startup management that prioritizes survival over aggressive scaling.",
+    "summary_zh": "格雷厄姆提出了一个残酷的初创公司诊断框架：根据当前支出和收入增长轨迹，判断公司是“默认生存”还是“默认死亡”。核心洞察在于，大多数创始人直到为时已晚才提出这个关键问题，从而陷入“致命困境”——默认死亡、增长缓慢、且没有足够时间扭转局面。他挑战了“招聘能带来增长”的常识，认为过度招聘是融资初创公司的头号杀手。庞大的团队通常是成功的结果而非原因，过早扩张往往掩盖了产品市场契合度的根本问题。文章主张尽早诚实地评估财务轨迹，制定具体的“计划B”生存方案，专注于产品迭代而非人员扩张。这是一种优先考虑生存而非激进扩张的反直觉创业管理方法。",
+    "best_quote_en": "Hiring too fast is by far the biggest killer of startups that raise money.",
+    "best_quote_zh": "过快招聘是融资初创公司头号杀手。"
   }
 ]
