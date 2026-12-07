@@ -1,134 +1,5 @@
 [
   {
-    "id": 787,
-    "title": "Can Network Science Transform Health and Nutrition?",
-    "title_zh": "网络科学能改变健康与营养吗？",
-    "title_en": "Can Network Science Transform Health and Nutrition?",
-    "model_used": "dots-studio/dots-3-note-preview:free",
-    "translation_model_used": null,
-    "source": "Quanta Magazine",
-    "link": "https://www.quantamagazine.org/can-network-science-transform-health-and-nutrition-20261112/",
-    "tags": [
-      "learn",
-      "science",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "学习",
-      "科学研究",
-      "未来预测"
-    ],
-    "date": "2026-11-12",
-    "summary_en": "In this episode of *The Joy of Why*, hosts Steven Strogatz and Janna Levin interview network science pioneer Albert-László Barabási about the transformative potential of network thinking in biology, medicine, and nutrition. The conversation traces the origins of network science from the 1990s—when researchers discovered that vastly different systems (the internet, Hollywood, cells) share common architectural principles like hubs and scale-free structures—to its current applications in health. Barabási explains how disease-related genes cluster in \"network neighborhoods,\" enabling better drug target identification and personalized treatment predictions. He introduces the \"Foodome\" project, which maps the 135,000+ food compounds outside conventional nutrition—what he calls the \"dark matter of nutrition.\" The discussion challenges reductionist science by emphasizing relational thinking: consciousness, life, and society emerge from connections, not isolated parts. While network science is not a panacea, it offers a powerful lens to understand complexity, from neural wiring to metabolic pathways. The episode underscores that mapping networks is just the beginning; understanding their dynamics is the next frontier.",
-    "summary_zh": "在《为什么之乐》播客中，主持人史蒂文·斯特罗加茨与珍娜·莱文专访了网络科学先驱阿尔伯特-拉斯洛·巴拉巴西，探讨网络思维如何重塑生物学、医学与营养学。对话回溯了1990年代网络科学的起源——当时研究者发现，从互联网到好莱坞再到细胞，看似迥异的系统竟共享“枢纽”与“无标度”等架构原则。巴拉巴西指出，疾病相关基因常聚集于“网络社区”，这有助于识别药物靶点并预测个体疗效。他进一步介绍“食物组”（Foodome）项目，旨在绘制传统营养学之外的13.5万种食物化合物——他称之为“营养学的暗物质”。该对话批判了传统还原论，强调关系性思维：意识、生命与社会皆源于连接，而非孤立个体。尽管网络科学并非万能钥匙，但它为理解复杂性提供了全新透镜，从神经网络到代谢通路皆适用。巴拉巴西最后强调：绘制网络只是起点，理解其动态机制才是未来方向。",
-    "best_quote_en": "A gene, a neuron, a human doesn’t make sense at all to think about them in isolation. They all start making sense when they connect to other things.",
-    "best_quote_zh": "一个基因、一个神经元、一个人，若被孤立地看待，毫无意义。只有当它们与其他事物相连时，才开始具备意义。"
-  },
-  {
-    "id": 788,
-    "title": "Fugitive imagination",
-    "title_zh": "越界想象",
-    "title_en": "Fugitive imagination",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Aeon",
-    "link": "https://aeon.co/essays/those-forced-to-cross-borders-are-imagining-a-radical-new-world",
-    "tags": [
-      "inspire",
-      "education",
-      "society",
-      "case-study"
-    ],
-    "tags_zh": [
-      "启发",
-      "教育学习",
-      "社会议题",
-      "案例研究"
-    ],
-    "date": "2026-11-13",
-    "summary_en": "This powerful essay transforms a prison experience into a profound meditation on imagination as resistance. The author, a border scholar, recounts being incarcerated in a multi-ethnic prison on the Iran-Pakistan border in 1986, where diverse individuals united by their refusal to accept state-imposed borders forged a shared 'fugitive imagination.' This concept, he argues, is the irreducible capacity to envision and enact life beyond oppressive structures. Drawing parallels between human smugglers as 'architects' designing impossible routes and historical figures like Frederick Douglass who used literacy as a tool for emancipation, the essay establishes imagination as the core mechanism of liberation. It critically examines how states, from the US to Israel and Iran, criminalize education and imagination to maintain control, citing contemporary examples like ICE raids disrupting schools and proposed laws requiring reporting of undocumented migrants. The essay powerfully asserts that fugitive imagination, born from violence and confinement, is the essential force for creating alternative futures and challenging the very foundations of state power and colonial imaginaries.",
-    "summary_zh": "这篇震撼人心的散文将一次在伊朗帕キ斯坦边境监狱的经历转化为对想象力作为抵抗的深刻论述。作者回忆1986年被关押的经历，揭示了那些因拒绝承认国家强加的边界而被囚禁的多元群体——走私者、贩毒者、移工、难民——在狭小空间中共同发展出一种‘越界想象’。这种想象力是超越压迫性结构、为解放而生的不可磨灭的能力。文章将走私者比作‘建筑师’，将其与弗雷德·道格拉斯等历史人物的斗争相连，强调想象是解放的核心机制。批判性地剖析了从美国到以色列、伊朗等国家如何通过镇压教育和想象力来维持控制，引用ICE突袭扰乱学校、提议要求报告 undocumented migrants 的法律等当代例子。散文有力地论证了，越界想象在暴力与 confinement 中萌芽，是创造替代未来、挑战国家权力和殖民想象的必要力量。",
-    "best_quote_en": "A smuggler speculates on possibilities in seemingly impossible situations. Seen this way, the smuggler's 'architecture' is an enactment of an imagination that refuses the state imaginary expressed through borders.",
-    "best_quote_zh": "走私者在看似不可能的境遇中推测可能性。这样看来，走私者的‘建筑学’正是一种拒绝国家通过边界所表达的国界想象的想象力。"
-  },
-  {
-    "id": 789,
-    "title": "The Most Popular Fast-Food Chain the Year You Were Born",
-    "title_zh": "你出生那年最受欢迎的快餐连锁店",
-    "title_en": "The Most Popular Fast-Food Chain the Year You Were Born",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "Mental Floss",
-    "link": "https://www.mentalfloss.com/food/fast-food/most-popular-fast-food-chain-year-you-were-born?utm_source=RSS",
-    "tags": [
-      "learn",
-      "lifestyle",
-      "design"
-    ],
-    "tags_zh": [
-      "学习",
-      "生活方式",
-      "设计创意"
-    ],
-    "date": "2026-11-16",
-    "summary_en": "This article explores the history of America's fast-food chains and identifies the most popular one each year from 1950 to 2005. It traces the evolution from early chains like A&W and White Castle to the rise of McDonald's, KFC, Taco Bell, and others, highlighting how American car culture and lifestyle shaped the industry. The piece also notes the cultural significance of fast food as a unifying space for diverse demographics.",
-    "summary_zh": "本文回顾了美国快餐连锁店的历史，并列出了1950年至2005年间每年最受欢迎的快餐品牌。从早期的A&W和White Castle，到麦当劳、肯德基、塔可钟等巨头的崛起，文章揭示了美国汽车文化如何塑造快餐业，并指出快餐店作为多元人群聚集地的文化意义。",
-    "best_quote_en": "You can go into a McDonald's, you can go into a Taco Bell, and you will see literally every demographic group there.",
-    "best_quote_zh": "你可以走进麦当劳，也可以走进塔可钟，你会看到 literally 每一个群体都在那里。"
-  },
-  {
-    "id": 790,
-    "title": "David Duvenaud on Post-AGI Futures",
-    "title_zh": "David Duvenaud 论后AGI未来图景",
-    "title_en": "David Duvenaud on Post-AGI Futures",
-    "model_used": "dots-studio/dots-3-note-preview:free",
-    "translation_model_used": null,
-    "source": "LessWrong",
-    "link": "https://www.lesswrong.com/posts/imSaXjysZuAbNuLya/david-duvenaud-on-post-agi-futures",
-    "tags": [
-      "inspire",
-      "ai-research",
-      "science",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "启发",
-      "AI研究",
-      "科学研究",
-      "未来预测"
-    ],
-    "date": "2026-11-16",
-    "summary_en": "David Duvenaud’s talk critically dissects prevailing post-AGI futures, categorizing them into three archetypes: unstable but desirable (post-scarcity), stable but undesirable (locusts, totalitarian stasis), and stable/desirable but implausible (benevolent singleton). He argues that no current vision satisfies all three criteria—plausibility, stability, and desirability—simultaneously. The analysis exposes deep tensions: economic collapse under abundance, the dominance of power over goodness in competitive systems, and the near-impossibility of value alignment without authoritarian control. Duvenaud’s intellectual honesty and refusal to romanticize either utopia or dystopia make this a rare, grounded contribution to AI futures thinking. The talk is not a prediction but a diagnostic framework—inviting us to design futures that are not just imagined, but structurally coherent. It challenges technooptimists and pessimists alike to confront the hard trade-offs embedded in any post-AGI civilization.",
-    "summary_zh": "杜文纳德的演讲系统拆解了主流后AGI未来模型，指出三类愿景均无法同时满足可行性、稳定性与理想性。他揭示了“后稀缺社会”的内在矛盾、竞争机制对善的碾压，以及价值对齐所需的专制代价。这种不美化、不妥协的分析框架，为AI未来学注入了罕见的结构性思维。他不是在预测，而是在诊断——迫使我们直面任何文明形态背后的权力、经济与伦理张力。这是一场对技术乌托邦与反乌托邦的双重祛魅，邀请我们在想象未来前，先理解其底层逻辑。",
-    "best_quote_en": "Post-scarcity sounds appealing, but is incoherent upon inspection.",
-    "best_quote_zh": "后稀缺听起来诱人，但细究之下逻辑不通。"
-  },
-  {
-    "id": 791,
-    "title": "Scott Colom’s Senate Win Is a Mississippi Miracle",
-    "title_zh": "斯科特·科洛姆的参议院胜利是密西西比奇迹",
-    "title_en": "Scott Colom’s Senate Win Is a Mississippi Miracle",
-    "model_used": "baidu/ernie-5.5-flash-preview:free",
-    "translation_model_used": null,
-    "source": "The New Yorker",
-    "link": "https://www.newyorker.com/news/us-journal/scott-coloms-mississippi-miracle",
-    "tags": [
-      "analyze",
-      "politics",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "政治时事",
-      "未来预测"
-    ],
-    "date": "2026-11-15",
-    "summary_en": "Scott Colom’s upset Senate victory in Mississippi is less a sudden miracle than the product of disciplined messaging, deep local organizing, and a campaign that treated a supposedly unwinnable state as a problem to be solved. The article captures how Colom turned a narrow, almost invisible candidacy into a historic win by grounding his argument in everyday stakes—health care, tariffs, infrastructure, and dignity—rather than abstract partisan loyalty. His slogan, “Mississippi Matters,” reframed the race as a moral contrast: an incumbent who neglected the state versus a challenger who insisted it deserved better. What strikes me most is the article’s insistence that political miracles are usually built from unglamorous work: county-by-county visits, viral low-budget ads, family involvement, and relationships that predate the campaign. The piece also situates Colom’s win within Mississippi’s long history of voter suppression and civil-rights struggle, making the result feel both contemporary and deeply historical. It suggests that representation is not merely symbolic; it changes what becomes politically imaginable.",
-    "summary_zh": "科洛姆在密西西比的胜利看似奇迹，实则是长期社区组织、清晰叙事与草根动员的结果。文章揭示，政治突破往往来自看似笨拙的坚持：走访各县、回应日常民生、把“密西西比值得被重视”变成道德对比。它也让这场胜利放回该州种族压迫与投票权斗争的历史脉络中，提醒我们：代表权不只是象征，它会改变政治想象的可能。这种改变，正是民主叙事中最动人的部分。",
-    "best_quote_en": "All I did was have the courage to imagine a night like this. I had the courage to believe in Mississippi.",
-    "best_quote_zh": "我所做的，只是有勇气想象这样一个夜晚。我有勇气相信密西西比。"
-  },
-  {
     "id": 792,
     "title": "Radio",
     "title_zh": "收音机",
@@ -2542,5 +2413,130 @@
     "summary_zh": "格雷厄姆提出了一个残酷的初创公司诊断框架：根据当前支出和收入增长轨迹，判断公司是“默认生存”还是“默认死亡”。核心洞察在于，大多数创始人直到为时已晚才提出这个关键问题，从而陷入“致命困境”——默认死亡、增长缓慢、且没有足够时间扭转局面。他挑战了“招聘能带来增长”的常识，认为过度招聘是融资初创公司的头号杀手。庞大的团队通常是成功的结果而非原因，过早扩张往往掩盖了产品市场契合度的根本问题。文章主张尽早诚实地评估财务轨迹，制定具体的“计划B”生存方案，专注于产品迭代而非人员扩张。这是一种优先考虑生存而非激进扩张的反直觉创业管理方法。",
     "best_quote_en": "Hiring too fast is by far the biggest killer of startups that raise money.",
     "best_quote_zh": "过快招聘是融资初创公司头号杀手。"
+  },
+  {
+    "id": 887,
+    "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+    "title_zh": "「它们本该冻死」：雪蝇如何在冰点以下存活",
+    "title_en": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Quanta Magazine",
+    "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+    "tags": [
+      "learn",
+      "science",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "学习",
+      "科学研究",
+      "未来预测"
+    ],
+    "date": "2026-12-04",
+    "summary_en": "This Quanta Magazine article reveals the extraordinary cold-adaptation toolkit of snow flies (Chionea), insects that remain active on snow at subzero temperatures where most life perishes. Through genomic sequencing and structural modeling via AlphaFold, researchers discovered snow flies deploy a remarkable convergent evolution strategy: they've independently evolved antifreeze glycoproteins structurally similar to Antarctic fish, express mitochondrial uncoupling proteins that may generate metabolic heat (unprecedented in insects), and possess a cold-sensing receptor 35 times less sensitive to oxidative stress than in Drosophila or mammals. Most strikingly, they self-amputate freezing legs to prevent ice propagation. The piece excels at contextualizing this within the broader spectrum of cold-survival strategies — from glycerol-based freeze avoidance in temperate insects to vitrification in bark beetles and dehydration in Antarctic midges — positioning snow flies as unique 'active cold specialists' rather than dormant survivors. While the genomic hypotheses await biochemical validation (critics rightly note survival assays don't prove antifreeze function), the study illuminates how evolution repeatedly solves the same biophysical problem of ice nucleation across vastly different lineages. It's a masterclass in comparative extremophile biology that reframes our understanding of thermal limits in ectotherms.",
+    "summary_zh": "这篇Quanta文章揭示了雪蝇令人震惊的耐寒基因组工具箱：它们在多数生命冻死的亚零度积雪上主动奔跑。通过基因组测序与AlphaFold结构预测，科学家发现雪蝇演化出了三重惊人策略——与南极鱼趋同演化的抗冻糖蛋白、可能产热的线粒体解偶联蛋白（昆虫界首例）、以及对氧化应激不敏感35倍的冷感受器。最戏剧性的是它们会自切冻结的腿以阻止冰晶蔓延。文章将其置于耐寒策略谱系中对比：温带昆虫靠甘油避免结冰、树皮甲虫玻璃化、南极摇蚊脱水休眠，唯独雪蝇选择「主动耐寒」而非休眠。虽待生化验证（批评者指出存活实验不等于证明抗冻功能），但这研究精彩展示了生命如何跨门类重复发明相同的冰核化解法。重新定义了变温动物的热极限认知。",
+    "best_quote_en": "\"They should be dead, by all accounts.\" — Marcus Stensmyr, geneticist at Lund University, on snow flies remaining active at subzero temperatures",
+    "best_quote_zh": "\"它们按理说应该早就冻死了。\" — 隆德大学遗传学家Marcus Stensmyr，谈雪蝇在零度以下保持活跃"
+  },
+  {
+    "id": 888,
+    "title": "The roots weaver",
+    "title_zh": "编织根系的人",
+    "title_en": "The Roots Weaver",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Aeon",
+    "link": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
+    "tags": [
+      "inspire",
+      "society",
+      "music-arts"
+    ],
+    "tags_zh": [
+      "启发",
+      "社会议题",
+      "音乐艺术"
+    ],
+    "date": "2026-12-07",
+    "summary_en": "This observational documentary captures Julia González Calderón’s dedication to preserving Yaghan grass-weaving traditions at Tierra del Fuego’s southern tip. The film traces her meticulous craft—from gathering materials with her grandnieces to completing earrings they proudly wear—while acknowledging the devastating impact of colonization and disease that left the Yaghan language without native speakers after 2022. Calderón’s passing the following year adds poignancy to this cultural preservation effort. Filmmaker Fernando Saldivia Yáñez’s sensitive attention to texture and patience earned the Special Jury Award for Artistic Vision at Big Sky Documentary Film Festival 2021. The work raises critical questions about cultural transmission, intergenerational knowledge, and how traditional arts survive when their originating communities face existential threats.",
+    "summary_zh": "这部纪录片记录了朱莉娅·冈萨雷斯·卡尔德龙在智利火地岛保护亚根人草编传统的毕生奉献。影片细腻地展现她与三位侄孙女一起采集材料、编织耳环的全过程，而亚根人因殖民和疾病几近灭绝、最后一位母语者于2022年离世的历史背景，为这份文化传承增添了深沉的悲剧色彩。卡尔德龙于次年逝世，使这部作品更像是一份文化的挽歌。导演费尔南多·萨尔迪维亚·雅涅斯对草料质感与编织耐心的敏感捕捉，使其获得2021年大天空纪录片电影节艺术视觉特别评审团奖。这部电影引发关于文化传承、代际知识传递以及传统艺术在原始社区面临生存危机时如何存续的深刻思考。",
+    "best_quote_en": "Requiring extraordinary precision and dexterity, the traditional art form has been handed down by the Yaghan people of the Tierra del Fuego archipelago at the southern tip of Chile for millennia.",
+    "best_quote_zh": "这项传统艺术需要非凡的精确与灵巧，由智利南端火地岛群岛的亚根人代代相传了数千年。"
+  },
+  {
+    "id": 889,
+    "title": "What Does It Actually Take to Keep a Gilded Age Mansion Standing Today?",
+    "title_zh": "如今维持一座镀金时代豪宅屹立不倒究竟需要什么？",
+    "title_en": "What Does It Actually Take to Keep a Gilded Age Mansion Standing Today?",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Mental Floss",
+    "link": "https://www.mentalfloss.com/culture/architecture/gilded-age-mansion-preservation?utm_source=RSS",
+    "tags": [
+      "analyze",
+      "general",
+      "case-study"
+    ],
+    "tags_zh": [
+      "分析",
+      "general",
+      "案例研究"
+    ],
+    "date": "2026-12-07",
+    "summary_en": "This piece offers a fascinating lens on historic preservation not as nostalgic curation but as active climate adaptation. The contrast between Rough Point's battle against rising Atlantic tides and The Frick's $220 million surgical intervention for art conservation reveals a spectrum of stewardship: one embraces eccentricity and environmental vulnerability, the other pursues clinical precision within landmark constraints. What strikes me is how both institutions have transformed private excess into public infrastructure—Duke's camel-topiaries and Tiffany swan becoming whimsical draws for Cliff Walk hikers, Frick's limestone palace becoming a climate-controlled sanctuary for Old Masters. The article quietly reframes preservation as a form of climate resilience planning disguised as cultural tourism. The real insight? These mansions survive not because of their original robber-baron wealth, but because they've been reinterpreted as living laboratories where conservation science meets public engagement. The salt air doesn't care about your Gilded Age pedigree; only adaptive reuse does.",
+    "summary_zh": "这篇文章将历史保护重构为一种主动的气候适应实践，而非单纯的怀旧策展。粗点庄园与大西洋潮水博弈，弗里克馆斥资2.2亿做精准气候手术——两者展示了管护光谱的两极：一拥抱怪诞与环境脆弱性，一在地标限制中追求临床级精准。最动人的是私人奢侈如何转化为公共基础设施：杜克夫人的骆驼造型与蒂芙尼天鹅成了悬崖步道的趣味向导，弗里克的石灰岩宫殿成了古典大师的恒温避难所。文章悄悄揭示：保存不是靠当年的强盗财富，而是靠将豪宅重释为保护科学与公众参与的活体实验室。盐雾不认镀金身世，唯有适应性再利用让历史活下去。",
+    "best_quote_en": "Gilded Age estates may be as good as gold in terms of history, but preserving them along changing coastlines is less about flashing 'new money' and more about putting sustainability measures in place.",
+    "best_quote_zh": "镀金时代的豪宅在历史层面堪比黄金，但沿着变幻的海岸线保存它们，与其说是炫耀'新钱'，不如说是落实可持续性措施。"
+  },
+  {
+    "id": 890,
+    "title": "Direct construction of proofs in polynomial time: an alternative to Löbian cooperation",
+    "title_zh": "直接在多项式时间内构造证明：对 Löbian 合作的替代方案",
+    "title_en": "Direct construction of proofs in polynomial time: an alternative to Löbian cooperation",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "LessWrong",
+    "link": "https://www.lesswrong.com/posts/SD5ukDc9TK8CCrggw/direct-construction-of-proofs-in-polynomial-time-an",
+    "tags": [
+      "solve",
+      "ai-research"
+    ],
+    "tags_zh": [
+      "解决",
+      "AI研究"
+    ],
+    "date": "2026-12-07",
+    "summary_en": "This article presents a compelling alternative to traditional Löbian cooperation in agent foundations, demonstrating how programs can construct mutual proofs directly in polynomial time rather than relying on exhaustive proof search. The core insight revolves around a novel algorithm where programs construct proofs through a modular approach involving Helper and VerifySubprograms, cleverly circumventing the 'proof must fit inside itself' obstacle by separating the step-by-step execution proof from the code's structural justification. The author provocatively frames this as a 'something-for-nothing' feeling similar to Löb's theorem, but with the crucial advantage of polynomial efficiency. The implications extend beyond mere computational efficiency, suggesting that agents can cooperate by publishing partial self-proofs that others can use in direct construction, and that the role of such techniques is fundamentally to implement 'handshakes' in decision-making rather than govern entire strategies. This work represents a significant step toward making cooperative AI behavior computationally feasible and robust against small code modifications.",
+    "summary_zh": "这篇文章提出了代理基础中传统 Löbian 合作的一个引人入胜的替代方案，展示了程序如何在多项式时间内直接构造相互证明，而无需依赖穷尽的证明搜索。核心见解围绕着一个新算法展开，程序通过涉及 Helper 和 VerifySubprograms 的模块化方法构造证明，巧妙规避了‘证明必须包含在自身内部’的障碍，通过将分步执行证明与代码的结构性证明分离来实现。作者 provocatively 将其框架框架为类似 Löb 定理的‘something-for-nothing’感觉，但关键优势在于多项式效率。其意义远不止计算效率，表明代理可以通过发布部分自我证明让其他代理使用来实现合作，而此类技术在决策中的角色本质上是实现‘握手’而非管辖整体策略。这项工作是使合作式 AI 行为在计算上可行且对代码的小改变具有鲁棒性的重要一步。",
+    "best_quote_en": "The algorithm gives me a bit of something-for-nothing feeling, similar to Löb's theorem, but I think it works. In particular, note how it gets around the 'proof must fit inside itself' obstacle: the biggest part of the output will be the step-by-step proof of VH, but the code that outputs it will itself be justified with a shorter proof, contained in the proof of H.",
+    "best_quote_zh": "算法让我产生了一点类似 Löb 定理的‘something-for-nothing’感觉，但我认为它行得通。特别是注意它是如何规避‘证明必须包含在自身内部’的障碍的：输出的最大部分将是 VH 的分步证明，但输出它的代码将由 H 中包含的较短证明来证明其合法性。"
+  },
+  {
+    "id": 891,
+    "title": "A Medicaid Fraud Scandal Ripples Through a Community",
+    "title_zh": "一封来自俄亥俄的信：医疗补助欺诈丑闻震动社区",
+    "title_en": "Letter from Ohio: A Medicaid Fraud Scandal Ripples Through a Community",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "The New Yorker",
+    "link": "https://www.newyorker.com/magazine/2026/12/14/a-medicaid-fraud-scandal-ripples-through-a-community",
+    "tags": [
+      "inspire",
+      "politics",
+      "legal",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "启发",
+      "政治时事",
+      "法律法规",
+      "未来预测"
+    ],
+    "date": "2026-12-07",
+    "summary_en": "Somali Americans in Columbus built a thriving home health care industry, drawn by cultural values and economic opportunity. But fraud investigations revealed that some care existed only on paper, leading Ohio to suspend dozens of providers. Republican and Democratic officials seized on the allegations, turning a complex regulatory failure into a polarized debate over immigration, welfare, and ethnic targeting. The scandal has left the community defending itself against broad suspicion while grappling with real abuse.",
+    "summary_zh": "俄亥俄州哥伦布市的索马里裔美国人因文化传统和经济机会投身家庭医疗护理行业，但调查发现部分护理服务仅存在于纸面上。州政府暂停了数十家服务商，两党政客借机将复杂的监管失灵转化为关于移民、福利和族裔针对的极化争论。社区在应对真实欺诈的同时，也面临广泛怀疑。",
+    "best_quote_en": "All Somalis are guilty unless found not guilty.",
+    "best_quote_zh": "所有索马里人除非被证明无罪，否则都是有罪的。"
   }
 ]
