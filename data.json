@@ -1,134 +1,5 @@
 [
   {
-    "id": 792,
-    "title": "Radio",
-    "title_zh": "收音机",
-    "title_en": "Radio",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/radio/",
-    "tags": [
-      "analyze",
-      "music-arts",
-      "beginner-friendly"
-    ],
-    "tags_zh": [
-      "分析",
-      "音乐艺术",
-      "新手友好"
-    ],
-    "date": "2026-11-16",
-    "summary_en": "This comprehensive analysis showcases four distinct portable radio categories, each representing a specialized niche in audio technology. The article demonstrates exceptional technical insight through detailed comparisons of shortwave receivers (Sony ICF-SW7600GR vs Grundig G5), highlighting how synchronous detection technology provides superior interference rejection - a feature typically found in much more expensive radios. The review reveals how this technology directly solves real-world problems for ham radio enthusiasts and global listeners, while also emphasizing practical benefits like improved English comprehension and portability. Satellite radio solutions (XM/SiriusXM) address geographic limitations for rural and mobile users, while AM-focused pocket radios (Sangean) and hybrid stereo systems (Tecsun) demonstrate continued relevance of traditional radio technologies. The piece consistently emphasizes user-centric value: solving specific listening problems through thoughtful engineering rather than chasing commercial trends.",
-    "summary_zh": "本文通过四类便携收音机的深度对比，揭示了短波接收技术的突破性价值——索尼7600GR的同步检波电路虽成本亲民，却实现了专业级干扰消除，为业余无线电爱好者和全球收音人提供了显著优势。文章巧妙展现了收音机的多重价值：从解决偏远地区通讯需求（卫星收音机），到增强语言理解（收听BBC等国际电台），再到平衡便携性与信号质量（袖珍AM收音机与立体声短波收音机）。这些看似复古的工具在数字时代反而展现出独特的生命力，印证了专业工具为特定场景精准设计的永恒价值。",
-    "best_quote_en": "A synchronous detector like the one on the Sony 7600GR eliminates the distorted sideband and uses the cleaner sideband (the one not affected by interference) and mixes it up with a new strong carrier signal, which it generates by itself. Thus, the 7600GR eliminates two problems: weak carrier signal and distortion of the sidebands due to adjacent channel interference.",
-    "best_quote_zh": "同步检波器像索尼7600GR上的那样，消除了失真侧带，使用未受干扰的较清洁的侧带（上或下）与自生成的强载波混合，从而解决两个问题：弱载波信号和因相邻频道干扰导致的侧带畸变。"
-  },
-  {
-    "id": 793,
-    "title": "Mushrooms for the Mind & Immune System | Paul Stamets",
-    "title_zh": "保罗·斯坦梅茨：蘑菇助力大脑与免疫系统",
-    "title_en": "Mushrooms for the Mind & Immune System | Paul Stamets",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/mushrooms-for-the-mind-and-immune-system-paul-stamets",
-    "tags": [
-      "analyze",
-      "psychology",
-      "health-wellness"
-    ],
-    "tags_zh": [
-      "分析",
-      "心理学",
-      "健康养生"
-    ],
-    "date": "2026-11-16",
-    "summary_en": "Mycologist Paul Stamets explores how fungi enhance immune function and cognition. He discusses medicinal mushrooms like turkey tail, agarikon, lion's mane, and cordyceps for antiviral properties, vaccine enhancement, and neuroplasticity. The conversation covers psilocybin's therapeutic potential for depression and anxiety, safety considerations, microdosing protocols including the \"Stamets Stack,\" and fungi's ecological roles in mycoremediation. Stamets emphasizes biodiversity preservation and the entourage effect of whole mushroom extracts over isolated compounds.",
-    "summary_zh": "真菌学家保罗·斯坦梅茨探讨真菌如何增强免疫功能与认知。他详述云芝、赤芝、猴头菇、虫草等药用菌的抗病毒特性、疫苗佐剂作用及神经可塑性促进。对话涵盖裸盖菇素治疗抑郁焦虑的潜力、安全性考量、微量服用方案（含“斯坦梅茨组合”），以及真菌在菌物修复中的生态作用。斯坦梅茨强调生物多样性保护，主张全菌提取物的协同效应优于单一成分。",
-    "best_quote_en": "Mushrooms are nature's pharmaceutical factories, offering immune support and cognitive enhancement through complex synergistic compounds.",
-    "best_quote_zh": "蘑菇是大自然的制药厂，通过复杂的协同化合物提供免疫支持和认知增强。"
-  },
-  {
-    "id": 794,
-    "title": "Weekly Review",
-    "title_zh": "每周回顾",
-    "title_en": "Weekly Review",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "Harper’s Magazine",
-    "link": "https://harpers.org/2026/11/weekly-review-jensen-huang-nvidia-spy-faa-ground-stop-shadow-uss-united-states-rodeo-club-r-shakers/",
-    "tags": [
-      "analyze",
-      "leadership",
-      "politics",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "领导管理",
-      "政治时事",
-      "未来预测"
-    ],
-    "date": "2026-11-17",
-    "summary_en": "Harper’s “Weekly Review” is a deadpan satirical compendium that treats the news as a cascade of absurdities rather than a coherent narrative. The opening item—a fictionalized scandal around Nvidia’s Jensen Huang, complete with flowers, missing hardware, fried chicken, and an alleged spy—sets the tone: corporate power, national security, and tabloid melodrama collapse into farce. From there, the review moves through a global communications outage, the loss of measles-elimination status, a Brooklyn building collapse, a dead candidate apparently winning, a shadow puppet on a sinking ship, and a father leaving his six-year-old in line for Pokémon cards. The effect is less a summary of events than an argument about our information environment: when everything is reported with the same flat affect, the outrageous becomes normalized. The piece is funny, but its humor is diagnostic. It invites us to ask what kind of society produces such juxtapositions—and whether our capacity for outrage has been exhausted. The cited sources add a mock-authoritative texture, making the satire sting.",
-    "summary_zh": "哈珀的《每周回顾》以冷面幽默把新闻拼贴成荒诞剧：英伟达高管的丑闻、全球通信瘫痪、麻疹消除地位丧失、布鲁克林坍塌、死去候选人仍可能胜选，以及父亲把六岁女儿留在Target门口排队买宝可梦卡。它看似罗列奇闻，实则在质问信息环境——当灾难、丑闻与滑稽琐事被同样平静地陈述，荒诞便被正常化。戏仿的引用格式制造出伪权威感，让讽刺更锋利。读后不禁反思：我们究竟生活在一个怎样的社会，才会让这些并置显得可信？",
-    "best_quote_en": "But as de Gaulle said, ‘The graveyards are filled with indispensable men.’",
-    "best_quote_zh": "但正如戴高乐所说：‘墓地里挤满了不可或缺的人。’"
-  },
-  {
-    "id": 795,
-    "title": "Design Prompts / RetroCodex / Sunshine Atlas",
-    "title_zh": "设计提示 / 复古代码库 / 阳光图谱",
-    "title_en": "Design Prompts / RetroCodex / Sunshine Atlas",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/design-prompts-retrocodex-sunshine-atlas/",
-    "tags": [
-      "guide",
-      "design",
-      "lifestyle",
-      "beginner-friendly"
-    ],
-    "tags_zh": [
-      "指导",
-      "设计创意",
-      "生活方式",
-      "新手友好"
-    ],
-    "date": "2026-11-15",
-    "summary_en": "This content is a curated collection of six diverse recommendations spanning creativity tools, knowledge updating, travel planning, art supplies, adventure content, and guided imagery practices. The unifying theme is practical value—each recommendation solves a specific problem or enhances daily life. Design Prompts offers creative obstruction techniques inspired by Oblique Strategies, while RetroCodex helps users update outdated factual knowledge. Sunshine Atlas provides weather-based travel planning, Posca pens enable versatile rock painting, Matt Spears delivers optimistic adventure vlogging, and the Pearl Dive offers guided imagery for emotional processing. Together, these recommendations reflect a philosophy of intentional living through carefully selected tools and experiences that support creativity, learning, and wellbeing.",
-    "summary_zh": "这是一份跨越创意工具、知识更新、旅行规划、美术用品、冒险内容和引导意象练习的六项多样化推荐精选集。统一的主题是实用价值——每项推荐都解决特定问题或提升日常生活。设计提示提供受“迂回策略”启发的创意阻碍技巧，复古代码库帮助用户更新过时的事实知识，阳光图谱提供基于天气的旅行规划，波斯卡笔使多功能石头绘画成为可能，马特·斯皮尔斯传递乐观的冒险视频博客，珍珠潜水提供情感处理的引导意象练习。这些推荐共同体现了一种通过精心选择的工具和体验来支持创造力、学习和福祉的有意识生活哲学。",
-    "best_quote_en": "Draw a card at random and try what it suggests: “Find the third side” or “Change what you’re optimizing.”",
-    "best_quote_zh": "随机抽一张卡片，尝试它所建议的内容：“寻找第三面”或“改变你正在优化的东西。”"
-  },
-  {
-    "id": 796,
-    "title": "Essentials: How Emotions & Social Factors Impact Learning | Dr. Mary Helen Immordino-Yang",
-    "title_zh": "情感与社会因素如何影响学习：Immordino-Yang博士的见解",
-    "title_en": "Essentials: How Emotions & Social Factors Impact Learning | Dr. Mary Helen Immordino-Yang",
-    "model_used": "cohere/north-mini-code:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/essentials-how-emotions-and-social-factors-impact-learning-mary-helen-immordino-yang",
-    "tags": [
-      "analyze",
-      "education",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "教育学习",
-      "案例研究"
-    ],
-    "date": "2026-11-12",
-    "summary_en": "This Huberman Lab Essentials episode explores how emotions, stories, and culture shape perception, learning, and self-identity. Dr. Mary Helen Immordino-Yang reveals that emotional experiences are fundamental to cognitive development, challenging traditional education models that separate feelings from learning. The discussion highlights how narratives can either foster empathy or dehumanization, and offers practical tools for educators to engage students' curiosity and meaning-making. Key insights include the importance of brain-body dialogue, social interdependence, and the integration of affective neuroscience into educational design. The episode suggests that reimagining education to incorporate emotional intelligence and holistic development can lead to more effective learning outcomes and more compassionate societies.",
-    "summary_zh": "本期哈勃实验室精要节目探讨了情感、故事与文化如何塑造我们的感知、学习和自我认知。Immordino-Yang博士指出，情感体验是认知发展的基础，这挑战了传统将情感与学习分离的教育模式。讨论强调了叙事如何能培养同理心或导致去人性化，并提供了实用的教育工具，帮助教师激发学生的好奇心和意义感。关键见解包括脑身对话、社会依存性以及将情感神经科学融入教育设计的必要性。节目建议重新设计教育系统，以培养情感智能和全面发展，从而实现更有效的学习成果和更和谐的社会。",
-    "best_quote_en": "Emotions are not just something that happen to us; they are a fundamental part of how we think, learn, and develop a sense of who we are.",
-    "best_quote_zh": "情感不仅仅是我们经历的东西；它们是我们思考、学习和建立自我认同感的基本组成部分。"
-  },
-  {
     "id": 797,
     "title": "Manics tell about playing ‘Generation Terrorists’ in full: “This album feels like it’s from a different universe”",
     "title_zh": "曼尼克街传道士谈完整演奏《Generation Terrorists》：「这张专辑仿佛来自另一个宇宙」",
@@ -2538,5 +2409,128 @@
     "summary_zh": "俄亥俄州哥伦布市的索马里裔美国人因文化传统和经济机会投身家庭医疗护理行业，但调查发现部分护理服务仅存在于纸面上。州政府暂停了数十家服务商，两党政客借机将复杂的监管失灵转化为关于移民、福利和族裔针对的极化争论。社区在应对真实欺诈的同时，也面临广泛怀疑。",
     "best_quote_en": "All Somalis are guilty unless found not guilty.",
     "best_quote_zh": "所有索马里人除非被证明无罪，否则都是有罪的。"
+  },
+  {
+    "id": 892,
+    "title": "Visualization",
+    "title_zh": "可视化",
+    "title_en": "Visualization",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/visualization/",
+    "tags": [
+      "solve",
+      "design",
+      "deep-dive"
+    ],
+    "tags_zh": [
+      "解决",
+      "设计创意",
+      "深度分析"
+    ],
+    "date": "2026-12-07",
+    "summary_en": "This piece from Cool Tools curates four classic resources on visual thinking, each offering a distinct path to clarity. Dan Roam's *The Back of the Napkin* champions the napkin sketch as a problem-solving language, proving that rough diagrams can untangle complexity without artistic skill. The *Periodic Table of Visualization Methods* is a gem for process designers, categorizing charts by function (data, metaphor, concept) and even flagging whether they suit convergent or divergent thinking. *Visual Aid* demonstrates radical concision, packing facts into colorful graphics that emulate its own advice. And Edward Tufte's *The Visual Display of Quantitative Information* remains the ethical benchmark for honest data presentation. Together, these tools remind us that visualization is not decoration but cognition—a way to think aloud, persuade, and reveal patterns that words obscure. In an age of data overload, such guides are not just useful; they are essential for anyone who seeks to communicate with precision and integrity.",
+    "summary_zh": "Cool Tools 精选四本视觉思考经典，每本都指向清晰表达的不同路径。Roam 的《餐巾纸背面》证明随手涂鸦就能拆解复杂问题，无需绘画功底；《可视化方法周期表》按功能分类图表，甚至标注适合发散还是收敛思维，是流程设计师的灵感库；《Visual Aid》以极简图形传递大量信息，本身就是简洁的典范；Tufte 的《定量信息的视觉展示》则是数据呈现的伦理标杆。这些工具共同揭示：可视化不是装饰，而是认知方式——用图形思考、说服、发现文字掩盖的模式。在信息过载的时代，这些指南不仅是工具，更是精准沟通的必修课。",
+    "best_quote_en": "Any problem can be made clearer with a picture, and any picture can be made using the same simple set of tools and rules.",
+    "best_quote_zh": "任何问题都能用一张图变得更清晰，而任何图都可以用同一套简单的工具和规则画出来。"
+  },
+  {
+    "id": 893,
+    "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+    "title_zh": "专注、学习与创新 | Dr. Vinod Menon",
+    "title_en": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
+    "tags": [
+      "analyze",
+      "ai-research",
+      "education"
+    ],
+    "tags_zh": [
+      "分析",
+      "AI研究",
+      "教育学习"
+    ],
+    "date": "2026-12-07",
+    "summary_en": "This episode featuring Dr. Vinod Menon from Stanford University offers a fascinating deep dive into the neuroscience of attention, learning, and creativity. Moving beyond generic productivity advice, the discussion explores the neural circuitry—specifically the salience network and default mode network—that underpins our ability to focus and distract. A standout aspect is the exploration of unconventional tools like nicotine and caffeine, not just for focus but in relation to the placebo effect and individual neurobiology. The conversation also thoughtfully bridges clinical topics like autism and ADHD with broader themes of skill development, social cognition, and the creative process. Listeners gain actionable insights into how personal relevance, social media algorithms, and specific stimulants impact cognitive performance, making this a valuable resource for anyone interested in the science of learning and mental optimization.",
+    "summary_zh": "这期节目邀请了斯坦福大学精神行为科学教授Vinod Menon，深入探讨了注意力、学习和创新的神经科学基础。节目超越了普通的生产力建议，剖析了显著性网络和默认模式网络等神经回路在聚焦和分心中的核心作用。值得关注的是，节目探讨了尼古丁和咖啡因等非常规工具，分析了其在安慰剂效应和个体神经生物学中的作用。同时，节目还将自闭症、ADHD等临床话题与技能发展、社交认知和创造性过程巧妙结合。对于关注学习科学和认知优化的人来说，这是一份宝贵的资源，提供了关于个人相关性、社交媒体算法和特定兴趣如何影响认知表现的实用见解。",
+    "best_quote_en": "\"The more you understand about how your brain works, the better you can optimize it,\" Dr. Menon emphasizes, highlighting the importance of neuroscience-informed approaches to focus and learning.",
+    "best_quote_zh": "\"了解得越多关于你的大脑如何运作，你就能越好地优化它\"——Menon博士强调，突出了基于神经科学的方法在注意力和学习中的重要性。"
+  },
+  {
+    "id": 894,
+    "title": "Playing the Long Game",
+    "title_zh": "玩长线游戏",
+    "title_en": "Playing the Long Game",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "Harper’s Magazine",
+    "link": "https://harpers.org/2026/12/general-interest-playing-the-long-game-kent-russell-enhanced-health-parenting/",
+    "tags": [
+      "inspire",
+      "leadership",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "启发",
+      "领导管理",
+      "未来预测"
+    ],
+    "date": "2026-12-06",
+    "summary_en": "This Harper's interview with Kent Russell explores the Enhanced Games—a 'steroid Olympics'—through the lens of middle-aged decay and new fatherhood. Russell's personal biohacking experiments, from fish antibiotics to goldfish medication, frame his openness to human enhancement as a rational response to the responsibility of parenthood. The conversation reveals a subculture where performance-enhancing drugs are normalized, and athletes are driven by economics rather than ideology. Russell's friend's email about HGH use among children exposes a quiet normalization already underway. The piece challenges us to consider whether the desire to enhance is dystopian or deeply human—a parent's wish to stay vital for their child. With wit and self-deprecation, Russell navigates the ethical ambiguity, ultimately suggesting that the real question isn't whether enhancement will spread, but how we'll reconcile its risks with its promises.",
+    "summary_zh": "这篇《哈泼斯》访谈以中年衰败和新手父亲的身份为切入点，探讨了“增强运动会”——一场“类固醇奥运会”。拉塞尔的亲身生物黑客实验（从鱼用抗生素到金鱼药物）使他对人类增强的开放态度显得合情合理，尤其是作为父亲的责任。对话揭示了一个亚文化：兴奋剂正被正常化，运动员受经济驱动而非意识形态。他朋友关于儿童使用生长激素的邮件更暴露了这种悄然蔓延的趋势。文章迫使我们在反乌托邦与人性之间思考：增强的欲望究竟是危险还是深沉的人性——父母希望为孩子保持活力的愿望。拉塞尔以机智和自嘲游走于伦理模糊地带，最终指出真正的问题不是增强是否会扩散，而是我们如何调和其风险与承诺。",
+    "best_quote_en": "Fatherhood is maybe the last truly irrational and transactionless—and thus truly human—relationship available to a guy in this world.",
+    "best_quote_zh": "父职也许是这个世界上一个男人所能拥有的最后一种真正非理性、非交易性——因而真正人性化——的关系。"
+  },
+  {
+    "id": 895,
+    "title": "Wakuya / Last One Laughing UK / Safe Multi-tool",
+    "title_zh": "Wakuya / 英国版《最后一个笑的人》 / 安全多功能工具",
+    "title_en": "Wakuya / Last One Laughing UK / Safe Multi-tool",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/wakuya-last-one-laughing-uk-safe-multi-tool/",
+    "tags": [
+      "guide",
+      "design",
+      "lifestyle"
+    ],
+    "tags_zh": [
+      "指导",
+      "设计创意",
+      "生活方式"
+    ],
+    "date": "2026-12-06",
+    "summary_en": "This eclectic roundup from Recomendo offers a delightful mix of curiosities: a handmade Japanese tabletop fireplace that burns bioethanol for cozy flames, the British comedy competition 'Last One Laughing UK' where comedians try to make each other laugh, a safe oscillating multi-tool for precise cutting, a Qigong breathing practice for nervous system regulation, a strong neodymium magnet for everyday carry, and diaphonized fish specimens that reveal their skeletons. Each item is personally recommended with practical details and a sense of wonder. The through-line is a celebration of small, tangible joys that enhance daily life—whether through warmth, laughter, craftsmanship, mindfulness, or curiosity. It's a reminder that delight can be found in the thoughtfully designed and the unexpectedly useful.",
+    "summary_zh": "本期推荐汇集了各种生活小确幸：手工制作的日本桌面壁炉，燃烧生物乙醇带来温馨火焰；英国喜剧竞赛《最后一个笑的人》，吉米·卡尔让十位喜剧演员互相逗笑；安全振荡多功能工具，精准切割且危险性低；气功六字诀呼吸法，调节神经系统；强磁力钕磁铁，日常携带方便；透明化鱼类标本，展现骨骼之美。每件物品都附带实用细节和个人体验，传递出对生活细节的热爱与好奇。这些推荐不仅是物品，更是提升日常幸福感的小确幸，让人感受到设计、幽默、手艺、正念与好奇心的力量。",
+    "best_quote_en": "The deep, rolling belly laughs that come out of me are sounds I've never heard before, and I want more of them.",
+    "best_quote_zh": "我发出的深沉、翻滚的捧腹大笑是我从未听过的声音，我想要更多。"
+  },
+  {
+    "id": 896,
+    "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+    "title_zh": "核心要点：如何构建体能与耐力 | 安迪·加尔平博士",
+    "title_en": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
+    "tags": [
+      "solve",
+      "health-wellness"
+    ],
+    "tags_zh": [
+      "解决",
+      "健康养生"
+    ],
+    "date": "2026-12-03",
+    "summary_en": "This Huberman Lab Essentials episode distills Dr. Andy Galpin's exercise physiology expertise into an actionable framework for building endurance. The conversation moves beyond generic 'cardio' advice to reveal a nuanced taxonomy of endurance training: exercise snacks (micro-doses of movement), high-intensity intervals, maximum aerobic output work, and long-duration steady state. What strikes me is Galpin's emphasis on metabolic flexibility—the body's ability to switch fuel sources—as the true marker of fitness, not just VO2 max. The 'Sugarcane' protocol and mixed-modality weekly templates offer concrete periodization strategies that respect recovery. However, the real insight lies in reframing endurance as a skill of energy management rather than mere suffering tolerance. This bridges athletic performance with longevity science in a way that feels both rigorous and immediately applicable.",
+    "summary_zh": "加尔平博士将耐力训练解构为四大支柱：运动零食、高强度间歇、最大有氧输出、长距离稳态。最让我共鸣的是他把代谢灵活性——身体切换燃料的能力——视为体能的真实指标，而非单纯的VO2 max。'甘蔗方案'与混合模态周计划给出了尊重恢复的周期化模板。这期节目将耐力重构为能量管理的技能，而非忍受痛苦的能力，把竞技表现与长寿科学无缝连接，既学术严谨又极具落地性。",
+    "best_quote_en": "Metabolic flexibility is the ability to use fats and carbohydrates at the right time, in the right amounts, for the right activity. That is the definition of fitness.",
+    "best_quote_zh": "代谢灵活性是在正确的时间、以正确的量、为正确的活动使用脂肪和碳水化合物的能力。这就是体能的定义。"
   }
 ]
