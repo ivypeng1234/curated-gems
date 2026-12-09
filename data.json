@@ -1,138 +1,5 @@
 [
   {
-    "id": 797,
-    "title": "Manics tell about playing ‘Generation Terrorists’ in full: “This album feels like it’s from a different universe”",
-    "title_zh": "曼尼克街传道士谈完整演奏《Generation Terrorists》：「这张专辑仿佛来自另一个宇宙」",
-    "title_en": "Manics tell about playing ‘Generation Terrorists’ in full: “This album feels like it’s from a different universe”",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "NME",
-    "link": "https://www.nme.com/news/music/manic-street-preachers-interview-generation-terrorists-35th-anniversary-gig-cardiff-blackweir-fields-tickets-new-album-3976211",
-    "tags": [
-      "solve",
-      "music-arts",
-      "writing-content",
-      "case-study"
-    ],
-    "tags_zh": [
-      "解决",
-      "音乐艺术",
-      "写作内容",
-      "案例研究"
-    ],
-    "date": "2026-11-18",
-    "summary_en": "This NME feature captures Manic Street Preachers frontman James Dean Bradfield reflecting on their 1992 debut 'Generation Terrorists' ahead of a 35th-anniversary performance in Cardiff. The article explores the tension between nostalgia and present relevance, as Bradfield questions whether the album's punk-meets-metal manifesto—with its republican spirit, banking crisis critiques, and generational anxieties—will still land in 2027. Beyond the concert announcement, the piece offers a meditation on artistic continuity, the passage of time, and how a band in their 16th album cycle reconnects with the raw energy of their youth. The inclusion of never-before-performed live tracks and the absence of late lyricist Richey Edwards add layers of poignancy to this cultural moment.",
-    "summary_zh": "这篇NME专访记录了曼尼克街传道士主唱詹姆斯·迪恩·布拉德菲尔德对1992年首张专辑《Generation Terrorists》的回顾，专辑将于2027年在卡迪夫迎来35周年纪念演出。文章探讨了怀旧与当下 relevance 的张力：这张朋克与金属交织的宣言，其共和精神、对银行危机的批判以及代际焦虑，在2027年是否仍能引起共鸣？这不仅是一场音乐会预告，更是对艺术延续性、时间流逝以及一支正在创作第16张专辑的乐队如何重拾青春原始能量的思考。从未现场演奏过的曲目以及已故作词人里奇·爱德华兹的缺席，为这一文化时刻增添了深刻的意味。",
-    "best_quote_en": "This album feels like it's from a different universe, let alone from nearly four decades ago.",
-    "best_quote_zh": "这张专辑仿佛来自另一个宇宙，更不用说是将近四十年前的事了。"
-  },
-  {
-    "id": 798,
-    "title": "All the Time in the World: Robert Pattinson Takes on James Bond",
-    "title_zh": "罗伯特·帕丁森接替丹尼尔·克雷格成为007",
-    "title_en": "All the Time in the World: Robert Pattinson Takes on James Bond",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "RogerEbert.com",
-    "link": "https://www.rogerebert.com/features/all-the-time-in-the-world-robert-pattinson-takes-on-james-bond",
-    "tags": [
-      "update",
-      "design",
-      "music-arts",
-      "controversial"
-    ],
-    "tags_zh": [
-      "动态",
-      "设计创意",
-      "音乐艺术",
-      "争议观点"
-    ],
-    "date": "2026-11-17",
-    "summary_en": "This analysis examines the intense public reaction to Robert Pattinson's casting as the next James Bond, revealing how Hollywood's 'Gilded Age of Casting Controversies' reveals deeper patterns of resistance to change. The author methodically deconstructs criticisms—ranging from perceived youth and fame to subjective notions of 'handsomeness'—only to show how these same arguments once condemned now-iconic performances (Keaton as Batman, Ledger as Joker, Craig as Bond). What makes this piece particularly valuable is its reframing of Pattinson's age (40) as an asset aligning with Bond's literary age range, and its emphasis on his demonstrated versatility through transformative roles in 'The Batman,' 'Dune: Part Three,' and 'Mickey 17.' The article transcends fanboy outrage to offer a compelling case that this represents not a departure but a thoughtful evolution of the franchise under Denis Villeneuve's direction and Steven Knight's script.",
-    "summary_zh": "这篇深度剖析揭示了好莱坞选角争议的本质——观众对罗伯特·帕丁森接替丹尼尔·克雷格担任007的强烈反对，实则是对演员突破传统形象的叛逆所引发的本能抵触。作者清晰梳理了从凯伊·巴顿到小休·格拉夫顿的 casting 历史，展现出这些批评本质上是对演员突破类型框架的不适应。帕丁森40岁的年龄与007小说设定相符，而他通过《蝙蝠侠》《沙丘》等作品证明的变身能力，使其成为振兴007的理想人选。这不仅是选角争议，更是对演员艺术可能性的深刻认可，预示着007将在丹尼斯·维尔纽瓦执导和斯蒂文·纳特编剧下迎来新篇章。",
-    "best_quote_en": "We never learn from Hollywood history.",
-    "best_quote_zh": "我们从未从好莱坞的选角历史中学习。"
-  },
-  {
-    "id": 799,
-    "title": "Your Brain on Grief, Your Heart on Healing",
-    "title_zh": "你的大脑在悲伤，你的心在疗愈",
-    "title_en": "Your Brain on Grief, Your Heart on Healing",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "The Marginalian",
-    "link": "https://www.themarginalian.org/2026/11/16/the-grieving-brain-mary-frances-o-connor/",
-    "tags": [
-      "learn",
-      "psychology",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "学习",
-      "心理学",
-      "未来预测"
-    ],
-    "date": "2026-11-17",
-    "summary_en": "This work explores the neuroscience of grief, explaining how the brain maps loved ones and struggles to adapt to their absence. It frames grieving as a learning process, showing that while grief never fully ends, our relationship to it transforms over time. Drawing on fMRI research, it reveals how neural connections sustain an ongoing internal bond with the departed, allowing us to carry love forward as an attribute of self rather than dependence on another.",
-    "summary_zh": "本书探索悲伤的神经科学，解释大脑如何映射挚爱并适应其缺失。它将哀悼框架化为一种学习过程，表明虽然悲伤从未真正结束，但我们与它的关系会随时间转变。基于fMRI研究，它揭示了神经连接如何维持与逝去者的内在联系，让我们能够将爱作为自我属性而非对他人的依赖来承载前行。",
-    "best_quote_en": "Grief is a heart-wrenchingly painful problem for the brain to solve, and grieving necessitates learning to live in the world with the absence of someone you love deeply, who is ingrained in your understanding of the world.",
-    "best_quote_zh": "悲伤是大脑必须解决的令人心碎的难题，而哀悼则需要学会在心中深爱之人的缺席中生活，他们嵌入于你对世界的理解之中。"
-  },
-  {
-    "id": 800,
-    "title": "A Demon That Lived in the Air: “The Right Stuff” Joins the Criterion Collection",
-    "title_zh": "空中的恶魔：'The Right Stuff' 加入克里泰恩收藏",
-    "title_en": "A Demon That Lived in the Air: “The Right Stuff” Joins the Criterion Collection",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "RogerEbert.com",
-    "link": "https://www.rogerebert.com/dvd-blu-ray/a-demon-that-lived-in-the-air-the-right-stuff-joins-the-criterion-collection",
-    "tags": [
-      "learn",
-      "music-arts",
-      "design",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "学习",
-      "音乐艺术",
-      "设计创意",
-      "未来预测"
-    ],
-    "date": "2026-11-17",
-    "summary_en": "The Right Stuff, hailed as a quintessential American myth, joins Criterion’s 4K Blu-ray collection. The film chronicles test pilot Chuck Yeager breaking the sound barrier and the Mercury Seven’s journey into space, blending epic drama, comedy, and deep humanity. Director Caleb Deschanel calls it a Western confronting the future, while the score and visuals amplify its emotional power. It explores courage, idealism, and the tension between progress and loss, honoring the brave men who pushed the limits of human exploration.",
-    "summary_zh": "《The Right Stuff》被誉为美国精神的典范，现加入克里泰恩4K Blu-ray收藏。影片讲述试飞员钱德勒·叶根突破音障及水星七号宇航员的太空之旅，融合史诗戏剧、喜剧与深刻人性。导演凯尔·德尚奈尔将其视为面对未来的西部片，音乐与画面增强其情感力度，探讨勇气、理想主义以及进步与失落的张力，致敬那些冒险突破人类极限的勇士。",
-    "best_quote_en": "It’s almost like, you know, some kind of subconscious understanding of this is someone.",
-    "best_quote_zh": "好像，你知道，有一种 subconscious 的理解，这正是某个人。"
-  },
-  {
-    "id": 801,
-    "title": "J.R.R. Tolkien on Fairy Tales, Language, the Psychology of Fantasy, and Why There’s No Such Thing as Writing “For Children”",
-    "title_zh": "托尔金论童话、语言、奇幻心理学及为何不存在\"为儿童写作\"",
-    "title_en": "J.R.R. Tolkien on Fairy Tales, Language, the Psychology of Fantasy, and Why There's No Such Thing as Writing \"For Children\"",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "The Marginalian",
-    "link": "https://www.themarginalian.org/2026/11/16/j-r-r-tolkien-on-fairy-stories/",
-    "tags": [
-      "learn",
-      "design",
-      "writing-content",
-      "case-study"
-    ],
-    "tags_zh": [
-      "学习",
-      "设计创意",
-      "写作内容",
-      "案例研究"
-    ],
-    "date": "2026-11-16",
-    "summary_en": "Tolkien's 1939 lecture \"On Fairy-Stories\" argues that fairy tales are not inherently for children but are relegated to the nursery by adults. He defines fairy stories as works touching on Faerie — a serious magic distinct from vulgar trickery — and explores the deep connection between language and fantasy, rejecting Max Müller's view of mythology as a \"disease of language.\" Tolkien contends that the association of fairy tales with childhood is an accident of domestic history, not a natural affinity. He introduces the concept of \"sub-creation\" — the artist's power to make a Secondary World with inner consistency — and identifies Recovery, Escape, and Consolation as the psychological functions of fairy stories. Creative fantasy, he writes, can \"open your hoard and let all the locked things fly away like cage-birds,\" renewing our perception of reality.",
-    "summary_zh": "托尔金1939年演讲《论童话故事》指出，童话并非天然属于儿童，而是被成人任意归入儿童室。他将童话定义为涉及\"仙境\"的作品——一种严肃的魔法，区别于低俗把戏。托尔金探讨语言与奇幻的深层联系，反对米勒将神话视为\"语言的疾病\"。他认为童话与童年关联只是家庭史的偶然。他提出\"副创造\"概念：艺术家创造具有内在一致性的次级世界。童话的心理功能包括恢复、逃避和慰藉。创造性奇幻能\"打开你的宝藏，让所有被锁住的事物像笼中鸟一样飞走\"，更新我们对现实的感知。",
-    "best_quote_en": "Creative fantasy may open your hoard and let all the locked things fly away like cage-birds.",
-    "best_quote_zh": "创造性奇幻能打开你的宝藏，让所有被锁住的事物像笼中鸟一样飞走。"
-  },
-  {
     "id": 802,
     "title": "Know the Score",
     "title_zh": "知晓分数",
@@ -2532,5 +2399,132 @@
     "summary_zh": "加尔平博士将耐力训练解构为四大支柱：运动零食、高强度间歇、最大有氧输出、长距离稳态。最让我共鸣的是他把代谢灵活性——身体切换燃料的能力——视为体能的真实指标，而非单纯的VO2 max。'甘蔗方案'与混合模态周计划给出了尊重恢复的周期化模板。这期节目将耐力重构为能量管理的技能，而非忍受痛苦的能力，把竞技表现与长寿科学无缝连接，既学术严谨又极具落地性。",
     "best_quote_en": "Metabolic flexibility is the ability to use fats and carbohydrates at the right time, in the right amounts, for the right activity. That is the definition of fitness.",
     "best_quote_zh": "代谢灵活性是在正确的时间、以正确的量、为正确的活动使用脂肪和碳水化合物的能力。这就是体能的定义。"
+  },
+  {
+    "id": 897,
+    "title": "Steve Coogan says he never said “Aha!” in famous Liam Gallagher story",
+    "title_zh": "Steve Coogan否认在利亚姆·加拉格尔著名故事中说过’Aha!’",
+    "title_en": "Steve Coogan says he never said \"Aha!\" in famous Liam Gallagher story",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "NME",
+    "link": "https://www.nme.com/features/tv-interviews/steve-coogan-interview-liam-gallagher-alan-partridge-rob-brydon-3978123",
+    "tags": [
+      "learn",
+      "music-arts"
+    ],
+    "tags_zh": [
+      "学习",
+      "音乐艺术"
+    ],
+    "date": "2026-12-09",
+    "summary_en": "Steve Coogan's interview with NME reveals the truth behind a famous Liam Gallagher anecdote involving the Alan Partridge catchphrase. Gallagher claimed Coogan unexpectedly shouted \"AHA!\" during their 1997 drinking session at Ashford Castle, but Coogan offers a measured rebuttal, suggesting the moment may have been exaggerated or misremembered. Beyond the celebrity encounter, the interview provides fascinating insights into both comedians' musical tastes and generational perspectives. Coogan reflects on embracing his father's crooner legacy while acknowledging his youthful punk influences, creating a thoughtful meditation on how artistic tastes evolve across lifetimes. The conversation also touches on shared history with the Gallagher brothers and memorable studio moments, offering a rich portrait of British comedy culture and the complex relationships between its key figures.",
+    "summary_zh": "Steve Coogan接受NME专访，揭开了利亚姆·加拉格尔故事中‘Aha!’的真相。加拉格尔声称在1997年的Ashford Castle饮酒时，Coogan突然喊出了Alan Partridge的 catchphrase，但Coogan给出了谨慎的反驳，暗示这一刻可能被夸大或误记。除了名人邂逅，访谈还提供了两位喜剧演员音乐品味和跨代际视角的有趣见解。Coogan反思了在拥抱父亲流行歌手遗产的同时，承认青年朋克影响的过程，这成了一部关于艺术品味如何随生命历程演变的思考。对话还涉及与加拉格尔兄弟的共同历史和工作室中的难忘时刻，为英国喜剧文化提供了丰富的肖像，并复杂地勾勒出其关键人物之间的关系。",
+    "best_quote_en": "\"I probably did a bit of Alan Partridge [at some point] but I probably didn't wake up first thing in the morning and do it. That would be weird.\"",
+    "best_quote_zh": "\"我大概有点Alan Partridge[于某个时候]，但我大概不会第一时间醒来这么做。那会很奇怪吧。\""
+  },
+  {
+    "id": 898,
+    "title": "The Ten Best Films of 2026",
+    "title_zh": "2026年十佳电影",
+    "title_en": "The Ten Best Films of 2026",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "RogerEbert.com",
+    "link": "https://www.rogerebert.com/features/the-ten-best-films-of-2026",
+    "tags": [
+      "analyze",
+      "design",
+      "music-arts",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "设计创意",
+      "音乐艺术",
+      "未来预测"
+    ],
+    "date": "2026-12-09",
+    "summary_en": "RogerEbert.com's top ten list for 2026 reveals the surprising resurgence of bold, original cinema. The year saw a waning of superhero dominance, making room for young, hungry directors and veteran auteurs alike. The list spans genres: from the hopeful sci-fi of 'Project Hail Mary' to the meta-horror of 'Teenage Sex and Death at Camp Miasma' and the chilling documentary 'You Can See Everything.' Each entry is celebrated for its unique vision and emotional resonance, reflecting a year where adventurous filmmaking thrived. The list is a testament to the enduring power of cinema to surprise, move, and provoke thought, even in a fragmented media landscape.",
+    "summary_zh": "RogerEbert.com的2026年十佳电影榜单揭示了大胆原创电影的惊人复苏。这一年，超级英雄片式微，为年轻新锐导演和资深作者导演提供了空间。榜单涵盖多种类型：从充满希望的科幻片《Project Hail Mary》到元恐怖片《Teenage Sex and Death at Camp Miasma》，再到令人不寒而栗的纪录片《You Can See Everything》。每部作品都因其独特的视野和情感共鸣而备受赞誉，反映了一个冒险电影制作蓬勃发展的年份。这份榜单证明了电影在碎片化媒体环境中依然具有带来惊喜、感动和思考的持久力量。",
+    "best_quote_en": "It's rare for a nonfiction feature to become a box office success on the order of the most popular narrative ones. 'You Can See Everything' pulled off that magic trick, while inspiring arguments about whether it was a magic trick in itself—and, if so, what spells were cast and by whom.",
+    "best_quote_zh": "一部非虚构长片能像最受欢迎的故事片那样取得票房成功，实属罕见。《You Can See Everything》完成了这一魔术，同时引发了关于它本身是否就是一场魔术的争论——如果是，又施了什么咒语，由谁施的。"
+  },
+  {
+    "id": 899,
+    "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
+    "title_zh": "像鸣雀一样生活：关于全然生存的秘密",
+    "title_en": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
+    "model_used": "google/gemma-4-31b-it:free",
+    "translation_model_used": null,
+    "source": "The Marginalian",
+    "link": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
+    "tags": [
+      "inspire",
+      "writing-content",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "启发",
+      "写作内容",
+      "未来预测"
+    ],
+    "date": "2026-12-08",
+    "summary_en": "This profound meditation explores the existential tension between the desire for ultimate meaning and the raw, prosaic reality of existing. By synthesizing Emily Ogden's essays with the poetry of Emily Dickinson and the philosophy of Iris Murdoch, the text argues that the antidote to the 'fear of a wasted life' is not found in intellectual certainty, but in 'unselfing'—the act of shifting focus from one's own ego to the autonomous reality of others. The core insight lies in the distinction between the Romanticized bird (a symbol) and the actual bird (a creature surviving). The author suggests that true liberation comes from abandoning the fantasy of total understanding and embracing a devotion to the 'otherness' of the world, finding relief in the simple, purposeful existence of non-human beings.",
+    "summary_zh": "本文通过探讨 Emily Ogden 的随笔与 Emily Dickinson 的诗歌，深刻剖析了人类对“生命虚度”的恐惧以及对终极意义的执念。作者提出，真正的生存不在于寻找确定的答案，而在于一种“去自我化”（unselfing）的实践——将目光从自我的焦虑移开，去观察并接纳他者（如一只鸣雀或一只狗）那种纯粹且不为他人定义的生存状态。这种从“诠释”到“观察”的转变，将爱定义为承认他者的真实性，从而在承认不可知的同时，获得全然活在当下的解脱感。",
+    "best_quote_en": "The great triumph is to let the fantasy of understanding go and love anyway.",
+    "best_quote_zh": "真正的胜利在于放下那种‘能够理解一切’的幻想，即便如此，依然去爱。"
+  },
+  {
+    "id": 900,
+    "title": "These are Barack Obama’s favourite songs, movies and books of 2026",
+    "title_zh": "这些是巴拉克·奥巴马2026年最爱的歌曲、电影和书籍",
+    "title_en": "These are Barack Obama’s favourite songs, movies and books of 2026",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "NME",
+    "link": "https://www.nme.com/news/music/these-are-barack-obamas-favourite-songs-movies-and-books-of-2026-3978361",
+    "tags": [
+      "analyze",
+      "music-arts",
+      "ai-research",
+      "controversial"
+    ],
+    "tags_zh": [
+      "分析",
+      "音乐艺术",
+      "AI研究",
+      "争议观点"
+    ],
+    "date": "2026-12-09",
+    "summary_en": "This 2026 cultural roundup reveals Obama's eclectic yet purpose-driven curation strategy, blending social commentary with mainstream appeal. His music list features protest anthems (Springsteen), global pop (Beyoncé/Maluma), and emerging artists (Gracie Abrams), suggesting a deliberate balance between cultural relevance and personal taste. The film selections emphasize diverse voices—Nolan, Spielberg, and Hamaguchi—indicating interest in narrative innovation and underrepresented perspectives. Literary choices show deep engagement with social justice (Keefe, Thompson), identity politics (Jones, Gopal), and futurism (Mallaby), positioning Obama as a thoughtful cultural critic rather than passive consumer. This transparency in curation builds trust and positions him as a relatable public intellectual, demonstrating how celebrity tastemaking can drive meaningful cultural dialogue.",
+    "summary_zh": "2026年文化清单显示奥巴马以精心构建的平衡性著称：音乐既包含抗议歌曲（斯普林斯廷）也有全球流行（贝yoncé/马卢马），体现文化相关性与个人喜好；影片选择彰显多元叙事（诺兰、史派堡、哈马구奇），强调边缘视角；文学作品深度参与社会正义（基菲、汤普森）、身份政治（琼斯、戈帕尔）与未来主义（马尔比），塑造其作为思想型文化评论员的形象。这种公开且透明的推荐机制建立信任，使其成为可亲近的公共知识分子，证明名人品味推荐能推动有意义的文化对话。",
+    "best_quote_en": "In a year filled with great music, I had these songs on repeat. Give them a listen, and be sure to send your favorites my way.",
+    "best_quote_zh": "在充满好音乐的一年中，我反复播放这些歌曲。收听它们，并把你的最爱告诉我吧。"
+  },
+  {
+    "id": 901,
+    "title": "“The Odyssey” Leads 2026 Chicago Film Critics Association Nominees",
+    "title_zh": "《奥德赛》领衔2026芝加哥影评家协会提名",
+    "title_en": "The Odyssey Leads 2026 Chicago Film Critics Association Nominees",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "RogerEbert.com",
+    "link": "https://www.rogerebert.com/features/the-odyssey-leads-2026-chicago-film-critics-association-nominees",
+    "tags": [
+      "analyze",
+      "general",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "general",
+      "未来预测"
+    ],
+    "date": "2026-12-08",
+    "summary_en": "The 2026 Chicago Film Critics Association nominations reveal Christopher Nolan's 'The Odyssey' as the dominant contender, earning 12 nominations—the most of any film—and tying the record for most nominations in a single year. The film is nominated across six categories, including Best Picture, Director, and Adapted Screenplay, showcasing its epic scope and narrative ambition. While Nolan leads the pack, other notable entries like 'Mouse,' 'Possible Love,' 'Teenage Sex and Death at Camp Miasma,' and 'You Can See Everything' also received multiple nominations, with Olivia Wilde earning dual Best Director and Best Actress nods for 'The Invite.' The diversity of nominees across genres and formats—including animated features and documentaries—highlights a vibrant cinematic landscape. The winners will be announced on December 10th, making this a highly anticipated event for industry insiders and film enthusiasts alike.",
+    "summary_zh": "《奥德赛》在2026芝加哥影评家协会提名中脱颖而出，以12项提名力压其他作品，刷新单片提名数纪录，涵盖最佳影片、导演等六项核心类别，彰显其宏大叙事与艺术野心。除诺兰之外，《Mouse》《Possible Love》《Teenage Sex and Death at Camp Miasma》《You Can See Everything》等作品亦获多项提名，奥利维亚·艾尔迪在《The Invite》中双提导演与最佳女主角，展现多元化与性别平衡趋势。提名名单覆盖剧情、动画、纪录片等多元体裁，说明当代电影正迈向更广阔的表达边界，12月10日颁奖典礼备受瞩目。",
+    "best_quote_en": "The Odyssey leads 2026 Chicago Film Critics Association nominees with a record-tying 12 nominations, including Best Picture, Director, and Adapted Screenplay.",
+    "best_quote_zh": "《奥德赛》以12项提名力压群雄，刷新单片提名数纪录，涵盖最佳影片、导演及改编剧本等六大类别，彰显其艺术雄心与叙事宏大。"
   }
 ]
