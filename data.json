@@ -1,130 +1,5 @@
 [
   {
-    "id": 802,
-    "title": "Know the Score",
-    "title_zh": "知晓分数",
-    "title_en": "Know the Score",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/692-know-the-score/",
-    "tags": [
-      "solve",
-      "science"
-    ],
-    "tags_zh": [
-      "解决",
-      "科学研究"
-    ],
-    "date": "2026-11-17",
-    "summary_en": "This piece exposes the credit score as a powerful yet opaque algorithm that governs American life far beyond lending decisions. What began as a risk-assessment tool for banks has metastasized into a universal gatekeeper for housing, employment, and mobility—yet its calculations remain proprietary, its data often erroneous, and its outcomes deeply entangled with historical bias. The article traces how a system marketed as objective neutrality actually launders structural inequality through mathematical legitimacy. Most striking is the asymmetry: individuals bear the burden of monitoring and disputing errors in a system they never consented to, while the scoring models themselves face minimal accountability. This isn't just a financial infrastructure problem; it's a governance failure where private corporations wield public authority without democratic oversight.",
-    "summary_zh": "信用评分本是银行风控工具，却悄然成为统治美国人生的隐形权杖——住房、就业、流动皆系于此三位数。它披着客观中立的外衣，实则将结构性不平等洗白为数学真理。最讽刺的是责任倒置：个人需自费监控并修正从未同意参与的系统错误，而评分模型本身却免于问责。这不只是金融基建缺陷，更是私人公司行使公权力却无民主监管的治理失灵。",
-    "best_quote_en": "What started as a simple tool for lenders ended up embedding itself in the lives of most Americans, and feeding the same bias it claimed to solve.",
-    "best_quote_zh": "始作借贷风控简易工具，终嵌入大多数美国人生，反哺其声称要解决的偏见。"
-  },
-  {
-    "id": 803,
-    "title": "Your Mother Your Mother Your Mother: A widowed hit man is on a mission to find breast milk for his baby in this eccentric action thriller",
-    "title_zh": "你的母亲你的母亲你的母亲",
-    "title_en": "Your Mother Your Mother Your Mother",
-    "model_used": "inclusionai/ling-3.2-flash:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/sight-and-sound/reviews/your-mother-your-mother-your-mother-widowed-hit-man-mission-find-breast-milk-his-baby-this-eccentric-action-thriller",
-    "tags": [
-      "solve",
-      "music-arts",
-      "legal",
-      "case-study"
-    ],
-    "tags_zh": [
-      "解决",
-      "音乐艺术",
-      "法律法规",
-      "案例研究"
-    ],
-    "date": "2026-11-18",
-    "summary_en": "In Bassam Tariq's eccentric action thriller, Mahershala Ali plays Latif, a devout Muslim hitman and widowed father of three. Struggling with a crisis of faith, he must find breast milk for his formula-refusing infant while taking on one final contract: eliminating a fundamentalist Christian cult leader. Set in Houston during Ramadan, the film blends lurid violence with sly comedy, exploring the pressures of fatherhood and the imperfect realities of a self-contained community. Ali delivers a performance of remarkable range, balancing brutal capability with tender anxiety.",
-    "summary_zh": "巴萨姆·塔里克执导的古怪动作惊悚片中，马赫沙拉·阿里饰演虔诚的穆斯林杀手拉蒂夫。这位丧偶的父亲在信仰危机中，既要为拒绝奶粉的婴儿寻找母乳，又要完成刺杀邪教领袖的最后任务。影片将暴力与喜剧融合，探讨父职压力与社区的真实面貌。",
-    "best_quote_en": "Tariq finds crafty humour, but crucially, not judgement, in the tension between fallible characters and their attempts to uphold their faith.",
-    "best_quote_zh": "塔里克在有缺陷的角色与坚守信仰的张力中找到了巧妙的幽默，而非评判。"
-  },
-  {
-    "id": 804,
-    "title": "“Between Hands” by Photographer Tristan Martinez",
-    "title_zh": "双手之间",
-    "title_en": "Between Hands",
-    "model_used": "inclusionai/ling-3.2-flash:free",
-    "translation_model_used": null,
-    "source": "BOOOOOOOM",
-    "link": "https://www.booooooom.com/2026/11/18/between-hands-by-photographer-tristan-martinez/",
-    "tags": [
-      "update",
-      "music-arts"
-    ],
-    "tags_zh": [
-      "动态",
-      "音乐艺术"
-    ],
-    "date": "2026-11-18",
-    "summary_en": "In 'Between Hands,' photographer Tristan Martinez explores the intimate language of touch and human connection. The series captures fleeting moments where hands meet, intertwine, and communicate emotions beyond words. Through careful composition and soft lighting, Martinez transforms simple gestures into profound visual poetry. The images invite viewers to contemplate the warmth, vulnerability, and silent dialogue shared between individuals, celebrating the quiet beauty found in physical closeness and the unspoken bonds that define our shared humanity.",
-    "summary_zh": "在《双手之间》中，摄影师特里斯坦·马丁内斯探索了触觉与人类连接的亲密语言。该系列捕捉了双手相遇、交织并传递无言情感的瞬间。通过精心构图与柔和光影，马丁内斯将简单的肢体动作转化为深刻的视觉诗意，邀请观者沉思人与人之间共享的温暖、脆弱与无声对话。",
-    "best_quote_en": "Hands speak a silent language, weaving invisible threads of intimacy between souls.",
-    "best_quote_zh": "双手诉说无声的语言，在灵魂之间编织无形的亲密纽带。"
-  },
-  {
-    "id": 805,
-    "title": "Florence Pugh speaks out against ‘disturbing’ cosmetic surgery speculation",
-    "title_zh": "弗洛伦丝·皮尤公开反对“令人不安的”整容猜测",
-    "title_en": "Florence Pugh speaks out against ‘disturbing’ cosmetic surgery speculation",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "Women | The Guardian",
-    "link": "https://www.theguardian.com/culture/2026/nov/19/florence-pugh-responds-cosmetic-plastic-surgery-speculation-governors-awards",
-    "tags": [
-      "inspire",
-      "design",
-      "society",
-      "controversial"
-    ],
-    "tags_zh": [
-      "启发",
-      "设计创意",
-      "社会议题",
-      "争议观点"
-    ],
-    "date": "2026-11-18",
-    "summary_en": "Florence Pugh’s forceful response to viral speculation about her appearance is more than a celebrity denial—it’s a searing critique of how social media dissects women’s bodies. Pugh, known for body-positive advocacy, rejects claims of Ozempic use and cosmetic procedures, framing the gossip as symptomatic of a culture that punishes confident women. Her statement is striking for its raw vulnerability: she describes waking up to thousands dissecting her face and body, and contrasts images from a time of self-neglect with her current health. The revelation that she sued over AI-generated fake images adds a chilling dimension—technology now fabricates evidence of the very procedures she denies. Pugh’s call for mindfulness is both personal and political, urging followers to consider the real humans behind viral photos. This is a masterclass in using platform and privilege to challenge harmful norms, though it also underscores the relentless scrutiny public figures face. Her anger is directed not at individuals but at the systemic pressure to conform to impossible standards—a pressure that, as she notes, feels inescapable.",
-    "summary_zh": "弗洛伦丝·皮尤对整容猜测的强硬回应，远不止是明星辟谣，更是对社交媒体如何解剖女性身体的尖锐批判。她否认使用Ozempic或整容，将流言视为惩罚自信女性的文化症状。声明中，她坦承醒来面对成千上万条对她身体的剖析，并对比自我忽视时期与如今健康的照片。更令人心惊的是，她曾起诉发布AI生成假照片的媒体——技术竟能伪造她否认的手术证据。皮尤呼吁同理心，既是个人宣泄也是政治发声，提醒我们病毒照片背后是真实的人。这展现了名人利用平台挑战有害规范的范例，也凸显公众人物承受的无情审视。她的愤怒指向系统性的 conformity 压力，而非个体——这种压力正如她所言，令人窒息。",
-    "best_quote_en": "I’ve always been aware that seeing a confident woman be happy in her skin is triggering to a lot of people and for a long time just accepted that I will receive commentary like that. But now this…? I’m asking us all to just be mindful. We are real people, living real lives.",
-    "best_quote_zh": "我一直意识到，看到一个自信的女人快乐地做自己会触发很多人，很长一段时间里我接受了自己会收到这样的评论。但现在这样……？我请求大家保持善意。我们是真实的人，过着真实的生活。"
-  },
-  {
-    "id": 806,
-    "title": "Dalí for the drive-ins: how Roger Corman’s The Trip brought psychedelia to the big screen",
-    "title_zh": "给汽车影院的达利：罗杰·科曼的《迷幻之旅》如何将迷幻文化带上大银幕",
-    "title_en": "Dalí for the drive-ins: how Roger Corman's The Trip brought psychedelia to the big screen",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/features/dali-drive-ins-how-roger-cormans-trip-brought-psychedelia-big-screen",
-    "tags": [
-      "analyze",
-      "music-arts",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "音乐艺术",
-      "案例研究"
-    ],
-    "date": "2026-11-18",
-    "summary_en": "This piece is a masterclass in cultural archaeology. Sophia Satchell-Baeza doesn't just recount the making of a 1967 exploitation film; she excavates the precise friction point where Hollywood commerce, Stanford-bred calculation, and genuine countercultural danger collided. The central irony is delicious: Roger Corman, a self-described 'square' who needed a stenographer to document his own supervised acid trip at Big Sur, somehow channeled the authentic texture of the Los Angeles underground more faithfully than the hippies themselves might have managed with a studio budget. The article reveals how authenticity was engineered—hiring Peter Gardiner and Bob Beck for light shows, shooting in Arthur Lee's house and the real San Souci Culture Temple, dosing extras with amyl nitrite. Yet the film's true subject isn't LSD, but the commodification of transcendence. AIP's panic—slapping on a moralizing disclaimer and a shattering-face freeze-frame—exposes the industry's terror at having accidentally funded a genuine artifact of the thing they only meant to exploit. The BBFC's 37-year ban confirms the film's power: it wasn't the 'bad trip' warning that scared censors, but the unmistakable beauty of the 'good trip' Corman captured. A essential study of how the mainstream digests the avant-garde, neutralizing it into product while occasionally, accidentally, preserving its soul.",
-    "summary_zh": "这不是部电影史，是场文化考古。科曼这个斯坦福毕业的「方正人」，带着速记员去大苏尔监督服药，却比嬉皮士更精准地捕获了迷幻体验的质感。真实感是堆砌出来的：真光秀、真嬉皮士聚落、真吸入剂让群演嗨、真亚瑟·李的房子。AIP惊恐地加免责声明、加碎裂定格，反而暴露了主流对超验体验的商品化恐惧。英国禁映37年，禁的不是「坏旅程」警示，是那不可否认的「好旅程」之美。主流吞噬前卫，通常将其中和为商品，偶尔却误把灵魂保存了下来。",
-    "best_quote_en": "\"Ingmar Bergman for the teenyboppers, Dalí for the drive-ins.\" — Los Angeles Times review of The Trip (1967)",
-    "best_quote_zh": "「给青少年的伯格曼，给汽车影院的达利。」——《洛杉矶时报》对《迷幻之旅》（1967）的评价"
-  },
-  {
     "id": 807,
     "title": "Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More (#889)",
     "title_zh": "与特伦斯的问答 — 如何摆脱困境、在艰难时保持韧性、提升大脑健康、寻找内心平静、将乐观视为可学习的技能等更多 (#889)",
@@ -2526,5 +2401,132 @@
     "summary_zh": "《奥德赛》在2026芝加哥影评家协会提名中脱颖而出，以12项提名力压其他作品，刷新单片提名数纪录，涵盖最佳影片、导演等六项核心类别，彰显其宏大叙事与艺术野心。除诺兰之外，《Mouse》《Possible Love》《Teenage Sex and Death at Camp Miasma》《You Can See Everything》等作品亦获多项提名，奥利维亚·艾尔迪在《The Invite》中双提导演与最佳女主角，展现多元化与性别平衡趋势。提名名单覆盖剧情、动画、纪录片等多元体裁，说明当代电影正迈向更广阔的表达边界，12月10日颁奖典礼备受瞩目。",
     "best_quote_en": "The Odyssey leads 2026 Chicago Film Critics Association nominees with a record-tying 12 nominations, including Best Picture, Director, and Adapted Screenplay.",
     "best_quote_zh": "《奥德赛》以12项提名力压群雄，刷新单片提名数纪录，涵盖最佳影片、导演及改编剧本等六大类别，彰显其艺术雄心与叙事宏大。"
+  },
+  {
+    "id": 902,
+    "title": "Are They Dead Yet?",
+    "title_zh": "他们死了吗？",
+    "title_en": "Are They Dead Yet?",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "99% Invisible",
+    "link": "https://99percentinvisible.org/episode/695-are-they-dead-yet/",
+    "tags": [
+      "update",
+      "writing-content"
+    ],
+    "tags_zh": [
+      "动态",
+      "写作内容"
+    ],
+    "date": "2026-12-08",
+    "summary_en": "This piece profiles Sam Roberts, a veteran journalist who transitioned from high-profile political and urban reporting to the New York Times obituary desk—colloquially known as 'the dead beat.' Having authored over 1,500 obituaries and a book titled 'Are They Dead Yet?: The Art of the Obit,' Roberts reframes obituary writing not as morbid record-keeping but as the profound art of compressing a human life into a few paragraphs. The content explores the editorial decisions behind determining who deserves memorialization, what details merit inclusion, and how to distill an entire existence into a lasting public record. It challenges the cultural stigma around death reporting and reveals how obituaries function as society's collective judgment on legacy and significance.",
+    "summary_zh": "这篇文章讲述了资深记者萨姆·罗伯茨如何从政坛和城市报道转到《纽约时报》讣告编辑部——俗称“死人拍子”。他撰写了1500多篇讣告并出版《他们死了吗？：讣告艺术》。罗伯茨将讣告写作重新定义为将一个生命浓缩为几段文字的深刻艺术，而非单纯的 morbid 记录。文章探讨了谁值得被纪念、哪些细节应被保留，以及如何将整个人生浓缩为公共记录。它挑战了社会对死亡报道的偏见，揭示了讣告如何成为集体对遗产与重要性的评判。",
+    "best_quote_en": "Who deserves a place among the honored dead at the back of the newspaper?",
+    "best_quote_zh": "谁值得在报纸后面的受尊敬死者之列中占有一席之地？"
+  },
+  {
+    "id": 903,
+    "title": "The best British TV of 2026",
+    "title_zh": "2026年最佳英国电视",
+    "title_en": "The best British TV of 2026",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/lists/best-british-tv-2026",
+    "tags": [
+      "update",
+      "writing-content",
+      "startup-funding",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "动态",
+      "写作内容",
+      "创业融资",
+      "未来预测"
+    ],
+    "date": "2026-12-10",
+    "summary_en": "This BFI curatorial roundup offers a nuanced portrait of British television in 2026, revealing a medium in profound tension between institutional reckoning and creative celebration. The analysis moves beyond simple recommendations to examine how TV both reflects and processes societal anxieties—particularly around power, accountability, and celebrity misconduct. What emerges is a compelling ecosystem where documentaries like 'David Walliams: Power and Silence' serve as mechanisms of industry accountability alongside pure entertainment such as 'SNL UK' and 'The Dyers' Caravan Park.' The piece thoughtfully balances generational perspectives, from Attenborough's centenary natural history tribute to Gen Z narratives in 'It Gets Worse,' while exploring representation through Riz Ahmed's 'Bait' and AI companionship in 'Ann Droid.' The curators' selections suggest television's enduring capacity to provoke, comfort, and challenge audiences simultaneously.",
+    "summary_zh": "这份BFI策展人对2026年英国电视的年度盘点，描绘了一个在制度性反思与创意庆典之间张力十足的媒介图景。文章超越简单推荐，审视电视如何反映并处理社会焦虑——尤其在于权力、问责与名人不当行为。从《大卫·沃利姆斯：权力与沉默》这类起到行业问责作用的纪录片，到《SNL英国版》和《戴耶的房车公园》等纯粹娱乐节目，展现了一个复杂的生态系统。策展人兼顾代际视角，从阿滕伯勒百年诞辰的自然史致敬，到《变得更糟》等Z世代叙事，同时通过《诱饵》探讨代表性，通过《安·机器人》审视AI陪伴。这些选择表明，电视依然具有同时挑战、安慰与启发观众的持久能力。",
+    "best_quote_en": "Television has been making headlines less for the quality of what is on screen than for the controversies occurring off it.",
+    "best_quote_zh": "电视登上头条，更多是因为屏幕外的争议，而非屏幕上的质量。"
+  },
+  {
+    "id": 904,
+    "title": "Artist Spotlight: Ilya Kazakov",
+    "title_zh": "艺术家聚焦：伊利亚·卡扎科夫",
+    "title_en": "Artist Spotlight: Ilya Kazakov",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "BOOOOOOOM",
+    "link": "https://www.booooooom.com/2026/12/09/artist-spotlight-ilya-kazakov/",
+    "tags": [
+      "analyze",
+      "design",
+      "writing-content",
+      "case-study"
+    ],
+    "tags_zh": [
+      "分析",
+      "设计创意",
+      "写作内容",
+      "案例研究"
+    ],
+    "date": "2026-12-09",
+    "summary_en": "This Booooooom feature presents a pure visual portfolio of Russian illustrator Ilya Kazakov, whose work occupies a striking intersection of editorial illustration, character design, and surreal narrative. The twenty-eight images reveal an artist fluent in the language of metaphor — disembodied hands arranging domestic scenes, figures merging with furniture, domestic interiors bleeding into dreamscapes. Kazakov's line work carries the precision of mid-century commercial illustration while his compositions evoke the quiet unease of Magritte. There's a recurring motif of transformation: bodies becoming objects, objects acquiring agency, the boundary between subject and environment dissolving. What distinguishes this work from mere technical virtuosity is its emotional restraint — the surrealism never feels performative. Each image suggests a story suspended mid-breath, inviting the viewer to complete the narrative. For illustrators and visual storytellers, this portfolio demonstrates how consistent visual vocabulary can build a recognizable authorial voice without relying on stylistic gimmicks. The work rewards repeated viewing; details missed on first pass — a pattern on wallpaper echoing a character's posture, a shadow contradicting its source — accumulate into a cohesive worldview.",
+    "summary_zh": "Booooooom呈现的俄罗斯插画师伊利亚·卡扎科夫作品集，是一场关于隐喻与日常边界的视觉冥想。二十八幅图像构建出一个身体变物、物获主体性、室内空间渗入梦境的奇异世界。他的线条兼具中世纪商业插画的精准与马格利特式的静默不安。最动人处在于克制：超现实从不表演，每帧都像屏息的故事等待观者补全。对视觉创作者而言，这是如何用连贯视觉词汇建立作者声量的教科书级案例——无需风格噱头，细节经得起反复推敲，墙纸花纹呼应人物姿态，影子背叛光源，碎片汇聚成完整世界观。",
+    "best_quote_en": "Each image suggests a story suspended mid-breath, inviting the viewer to complete the narrative.",
+    "best_quote_zh": "每幅图像都仿佛讲述着一个屏息悬停的故事，邀请观者亲自补全叙事。"
+  },
+  {
+    "id": 905,
+    "title": "Lawyer Up",
+    "title_zh": "找律师",
+    "title_en": "Lawyer Up",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "source": "99% Invisible",
+    "link": "https://99percentinvisible.org/episode/lawyer-up/",
+    "tags": [
+      "guide",
+      "politics"
+    ],
+    "tags_zh": [
+      "指导",
+      "政治时事"
+    ],
+    "date": "2026-12-01",
+    "summary_en": "This episode of 99% Invisible examines how constitutional law intersects with political reality, specifically focusing on congressional oversight powers during the Trump administration. Professor Elizabeth Joh provides expert analysis on the scope of congressional investigation powers, particularly as Democrats prepare to take control of Congress. The discussion moves beyond theoretical constitutional law to practical political implications, exploring both the potential for investigation and the institutional barriers that might limit it. The episode demonstrates how constitutional principles play out in real-world political conflicts, using the Trump presidency as a lens to understand the tension between congressional authority and executive resistance. It's a compelling examination of how foundational legal frameworks adapt—or fail to adapt—to contemporary political crises.",
+    "summary_zh": "这一集99% Invisible探讨宪法法律与政治现实的交汇点，聚焦于特朗普 administration 下国会的监督权力。伊丽莎白·约翰教授提供了专家分析，探讨国会调查权的范围，特别是民主党即将掌控国会后可能采取的行动。讨论超越了理论上的宪法法律，深入到政治现实的层面，既探讨了调查的潜力，也审视了可能限制权力的制度性障碍。这一集展示了宪法原则如何在真实的政治冲突中落实，利用特朗普总统任期作为理解行政权力与国会权力之间张力的透镜。它是一场引人入胜的宪法如何应对当代政治危机的探讨。",
+    "best_quote_en": "\"Congress has broad power to investigate the executive branch. When Democrats take over the House and the Senate in January, expect them to use it,\" Professor Elizabeth Joh states, highlighting the constitutional dynamics at play.",
+    "best_quote_zh": "\"国会拥有广泛的权力去调查行政部门。当民主党人在一月接管众议院和参议院时，就要指望他们会使用这些权力\"，伊丽莎白·约翰教授指出，这凸显了当下的宪法动态。"
+  },
+  {
+    "id": 906,
+    "title": "Sundance 2027 line-up includes 7 BFI-supported films",
+    "title_zh": "Sundance 2027线单包含7部BFI支持影片",
+    "title_en": "Sundance 2027 line-up includes 7 BFI-supported films",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/news/sundance-2027-line-up-bfi-films",
+    "tags": [
+      "analyze",
+      "medicine",
+      "society",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "医学健康",
+      "社会议题",
+      "未来预测"
+    ],
+    "date": "2026-12-10",
+    "summary_en": "The Sundance 2027 festival reveals a compelling slate of 7 BFI-backed UK films premiering in Boulder, Colorado, showcasing a diverse range of narratives from intimate family dramas to urgent social commentaries. Highlights include Bijan Sheibani's The Arrival, a gut-wrenching exploration of brotherhood and familial truth, and Fateme Ahmadi's Daughter of Eden, a tense psychological thriller set against the backdrop of post-war Iraq. The selection also features four documentaries from the BFI Doc Society Fund, including Dempsey Rice's The Animated Mind of Oliver Sacks, which excavates the neurologist's early archives to reframe neurodiversity, and Erin Sayder and Rita Baghdadi's Sidelines, a vital story of Muslim women fighting for the right to play football in hijabs. Antonia Campbell-Hughes's Violence Violence rounds out the dramatic competition with a dark examination of privilege and desire. This lineup not only underscores the UK's robust filmmaking ecosystem but also signals Sundance's continued commitment to amplifying internationally resonant, socially engaged stories.",
+    "summary_zh": "Sundance 2027在科罗拉多博尔德揭幕，带来7部BFI支持的英国影片，涵盖亲密家庭剧到紧迫社会评论等多元叙事。亮点包括比扬·谢巴尼执导的《归来》，深情探访兄弟重逢后的家庭真相；法蒂玛· Ahmadi执导的《伊甸之女》，在伊拉克战争余晖中展开心理悬疑。BFI Doc Society Fund资助的四部纪录片同样引人注目，其中德姆西·莱斯的《奥利弗·萨克斯的有 animated 剧本》通过挖掘档案重新定义神经多样性运动；艾伦·赛德尔和里塔·巴格达迪的《边缘》则讲述穆斯林女性在巴黎争夺踢足球权利的故事。安东尼娅·坎贝尔-赫克斯的《暴力暴力》则以黑色戏剧探讨特权与欲望。这组阵容不仅彰显了英国电影生态的活力，也确认了Sundance持续放大国际引起共鸣、社会参与度高的故事的承诺。",
+    "best_quote_en": "Violence is real. The body and its aliveness, mineral and nature, are real. Nollaig's drive to experience the real, ignited by her jewel thief uncle, inverts body and flesh. She deconstructs to preserve humanity in a symbiotic cycle with nature, time and space by stealing diamonds and shitting them out.",
+    "best_quote_zh": "暴力是真实的。身体的有生命感，矿物和大自然都是真实的。Nollaig对真实的渴望，由她的宝石贩子叔叔点燃，倒置身体和肉体。她通过剥离来在与自然、时间和空间的共生循环中保存人性，通过偷钻和排泄出来。"
   }
 ]
