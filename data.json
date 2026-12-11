@@ -1,134 +1,5 @@
 [
   {
-    "id": 807,
-    "title": "Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More (#889)",
-    "title_zh": "与特伦斯的问答 — 如何摆脱困境、在艰难时保持韧性、提升大脑健康、寻找内心平静、将乐观视为可学习的技能等更多 (#889)",
-    "title_en": "Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More (#889)",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Tim Ferriss",
-    "link": "https://tim.blog/2026/11/12/qa-with-tim-how-to-get-unstuck/",
-    "tags": [
-      "solve",
-      "lifestyle",
-      "health-wellness",
-      "beginner-friendly"
-    ],
-    "tags_zh": [
-      "解决",
-      "生活方式",
-      "健康养生",
-      "新手友好"
-    ],
-    "date": "2026-11-12",
-    "summary_en": "In this episode of his live Q&A series, Tim Ferriss addresses strategies to prevent Alzheimer's, methods to identify and break through personal stagnation, maintaining hope amid worsening global events, requirements for Quantified Self 2.0, his current perspective on psychedelics, and the balance between natural and synthetic health options. He also shares insights on resilience, brain health tools, inner peace, and optimism as a learnable skill.",
-    "summary_zh": "在这期现场问答节目中，特伦斯讨论了防止阿尔茨海默病的方法、如何识别并打破个人停滞、在全球局势变暗时保持希望、Quantified Self 2.0 的必要条件、他对迷幻剂的看法以及自然与合成产品的平衡，同时分享了关于韧性、大脑健康工具、内心平静以及乐观作为可学习技能的见解。",
-    "best_quote_en": "Optimism is not a feeling; it's a skill you can learn and practice daily to navigate hard times with resilience.",
-    "best_quote_zh": "乐观不是一种感觉，而是你可以每天学习并实践的技能，让你在艰难时保持韧性。"
-  },
-  {
-    "id": 808,
-    "title": "一个70岁农村女性的意外走红：被写作改变的家庭与婚姻生活",
-    "title_zh": "一个70岁农村女性的意外走红：被写作改变的家庭与婚姻生活",
-    "title_en": "The Unexpected Rise of a 70-Year-Old Rural Woman: A Family and Marriage Transformed by Writing",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "三联生活周刊",
-    "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E4%B8%80%E4%B8%AA70%E5%B2%81%E5%86%9C%E6%9D%91%E5%A5%B3%E6%80%A7%E7%9A%84%E6%84%8F%E5%A4%96%E8%B5%B0%E7%BA%A2%EF%BC%9A%E8%A2%AB%E5%86%99%E4%BD%9C%E6%94%B9%E5%8F%98%E7%9A%84%E5%AE%B6%E5%BA%AD%E4%B8%8E%E5%A9%9A%E5%A7%BB%E7%94%9F%E6%B4%BB",
-    "tags": [
-      "inspire",
-      "writing-content",
-      "case-study"
-    ],
-    "tags_zh": [
-      "启发",
-      "写作内容",
-      "案例研究"
-    ],
-    "date": "2026-11-20",
-    "summary_en": "This article profiles Xiao Damei, a 70-year-old rural woman from Guangxi who, after a lifetime of farming and making tofu, has become a literary sensation. Encouraged by her daughter Wang Ping, she began painting and writing to cope with depression after her brother's death. Her raw, vivid stories of rural life won a writing contest and led to a book deal. The piece explores how creativity can heal and transform not just individuals but entire families, challenging stereotypes about age and rural life. It's a testament to the power of storytelling and the unexpected ways in which art can emerge from the most unlikely places.",
-    "summary_zh": "这篇文章讲述了70岁农村女性肖大妹的意外走红。她种了一辈子地、磨了二十年豆腐，在女儿王坪的推动下开始绘画和写作，用质朴的文字和画笔记录自己的人生经历。她的作品因真实的力量打动无数网友，获得写作大赛大奖并即将出书。故事展现了文学如何治愈创伤、改变家庭关系，也打破了人们对农村老年女性的刻板印象。肖大妹的经历证明，无论年龄和背景，每个人都有可能通过创作找到生命的意义。",
-    "best_quote_en": "Even a crooked tree can bloom. Life's scars, when torn open, are pus and blood; kept inside, they become an illness. But spread out under the sun, they can shine.",
-    "best_quote_zh": "就算是一棵歪脖子树，也能开出花来。……人生的伤疤，撕开了是脓血，闷在心里头就是病，但把它摊在阳光下，没想到能闪光。"
-  },
-  {
-    "id": 809,
-    "title": "Economic Inequality",
-    "title_zh": "经济不平等",
-    "title_en": "Economic Inequality",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "Paul Graham",
-    "link": "http://www.paulgraham.com/ineq.html",
-    "tags": [
-      "solve",
-      "startup-strategy",
-      "data-driven"
-    ],
-    "tags_zh": [
-      "解决",
-      "创业策略",
-      "数据驱动"
-    ],
-    "date": "2026-11-20",
-    "summary_en": "Paul Graham’s essay is a provocation against the reflex that treats “economic inequality” as one thing to be reduced. He separates bad causes—rent-seeking, tax loopholes, zero-sum games—from wealth creation, exemplified by startups and technological progress. The central error he names is the “pie fallacy”: the assumption that the rich get richer only by taking from others. In reality, a woodworker who makes chairs creates wealth, while a high-frequency trader may merely redistribute it. Graham concedes that inequality has multiple causes and that some are unjust, but he argues that eliminating great wealth variation would require suppressing startups—and ambitious people would simply move elsewhere. His most valuable move is to reframe the target: the real problem is poverty and specific abuses, not inequality as such. The essay is strongest when it forces readers to disaggregate causes; it is weaker when it risks underplaying structural advantages. Still, it is a useful challenge to lazy policy thinking.",
-    "summary_zh": "保罗·格雷厄姆把经济不平等拆成多种成因：既有寻租、税收漏洞等恶因，也有创业与技术创新带来的财富创造。他批评“馅饼谬误”，提醒我们别把不平等本身当成唯一敌人；真正要解决的是贫困与具体不公。文章最有张力之处在于，它承认技术加速会持续拉大生产力差异，却仍主张以更精细的政策而非压制创业来回应。读来既像辩护，也像警告：只盯基尼系数可能误伤创造财富的机制，只赞美创新又容易忽略结构性不公。",
-    "best_quote_en": "The real problem is poverty, not economic inequality. And if you conflate them you're aiming at the wrong target.",
-    "best_quote_zh": "真正的问题是贫困，而不是经济不平等。如果把两者混为一谈，你瞄准的就是错误的目标。"
-  },
-  {
-    "id": 810,
-    "title": "Lucky #888 — My Tour of Designing Luck in China, Japan, and Korea",
-    "title_zh": "Lucky #888 — 我的中国、日本和韩国设计运气之旅",
-    "title_en": "Lucky #888 — My Tour of Designing Luck in China, Japan, and Korea",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "Tim Ferriss",
-    "link": "https://tim.blog/2026/11/05/lucky-888-my-tour-of-designing-luck-in-china-japan-and-korea/",
-    "tags": [
-      "update",
-      "education",
-      "writing-content",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "动态",
-      "教育学习",
-      "写作内容",
-      "未来预测"
-    ],
-    "date": "2026-11-05",
-    "summary_en": "Tim Ferriss embarks on a fascinating cultural expedition exploring the multifaceted symbolism of the number eight across East Asia. Beyond mere superstition, this episode reveals how numerical beliefs shape real-world economics, architecture, and design—from million-dollar license plates and disappearing hotel floors to Toyota's etymological evolution. Ferriss masterfully bridges ancient numerology with modern business strategy, demonstrating how cultural patterns around 'luck' inform global branding and consumer behavior. The discussion transcends trivial trivia, offering insights into cross-cultural psychology, the economics of scarcity, and how design consciously—or unconsciously—internalizes cultural values. This episode stands as a compelling case study in how seemingly arbitrary cultural symbols drive tangible economic and design decisions.",
-    "summary_zh": "蒂姆·费里斯踏上了一场跨文化探索之旅，深入剖析了数字八在东亚的多重象征意义。超越单纯的迷信，本集揭示了数字信仰如何塑造现实经济、建筑与设计——从百万美元的车牌和消失的酒店楼层，到丰田的词源演变。费里斯巧妙地将古老的数理学与现代商业战略相结合，展示了文化模式如何影响全球品牌与消费行为。此集超越了琐碎的冷知识，提供了关于跨文化心理学、稀缺性经济学以及设计如何内化文化价值的深刻见解。",
-    "best_quote_en": "\"Eight is not just a number; it's a economic driver,\" Ferriss remarks, highlighting how cultural numerology directly impacts financial markets and design decisions across Asia.",
-    "best_quote_zh": "\"八不仅仅是一个数字；它是经济驱动力,\" 费里斯指出，强调文化数理学如何直接影响亚洲的金融市场和设计决策。"
-  },
-  {
-    "id": 811,
-    "title": "“奶茶第一股”的翻红账本",
-    "title_zh": "“奶茶第一股”的翻红账本",
-    "title_en": "The Turnaround Ledger of the 'First Milk Tea Stock'",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "虎嗅",
-    "link": "https://www.huxiu.com/article/4907224.html?f=rss",
-    "tags": [
-      "update",
-      "general",
-      "data-driven"
-    ],
-    "tags_zh": [
-      "动态",
-      "general",
-      "数据驱动"
-    ],
-    "date": "2026-11-20",
-    "summary_en": "What makes Xiangpiaopiao's comeback worth studying isn't the viral moment—it's the sequence. The founder's daughter's 'milk tea heiress goes to work' stunt drew 25 million views, but the financials had already turned positive half a year earlier. The real work came first: a two-year, 90-iteration reformulation into whole-leaf brewed tea that crossed 100 million yuan in its first year, a period-care product co-developed with a university that hit a 37% repurchase rate, and a painful 2025 channel cleanup that cost nearly 90 million yuan in losses but stopped the practice of stuffing inventory into distributors. Only then did the traffic arrive—and find something to land on. Yet the article is refreshingly honest about what remains unresolved: Q3 net profit collapsed 88%, and the ready-to-drink 'second curve' has never once carried the company through its off-season. The question isn't whether Xiangpiaopiao can go viral again, but whether a shrinking category leader can convert attention into durable earnings before the next quiet quarter arrives.",
-    "summary_zh": "这篇文章最耐人寻味的地方，是它把“翻红”的顺序讲清楚了：先有产品、渠道、报表，最后才是热搜。原叶现泡打磨两年、破亿验证，古方五红跑出37%复购，2025年主动清渠道亏了近九千万——流量到来时，底下已经有东西接着。但作者没有替它唱赞歌：三季度净利暴跌88%，即饮这条“第二曲线”至今没在淡季接过一次班。一门老生意可以被重做一遍，香飘飘证明了一半；从翻红到站稳，是更难的另一半。真正值得追问的，不是它还能不能再上一次热搜，而是当喧嚣退去，下一次被讨论的理由能不能换成业绩。",
-    "best_quote_en": "Traffic only magnifies a company's true face—volume is one thing, whether it can hold up is another. The hardest part of a comeback is changing the reason you get discussed next time from traffic to earnings.",
-    "best_quote_zh": "流量只会放大一家公司的本来面目，声量是一回事，撑不撑得住是另一回事。翻红最难的一环，是让下一次被讨论的理由，从流量换成业绩。"
-  },
-  {
     "id": 812,
     "title": "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
     "title_zh": "网络研究者阐明了‘完美弹性’理论",
@@ -2528,5 +2399,130 @@
     "summary_zh": "Sundance 2027在科罗拉多博尔德揭幕，带来7部BFI支持的英国影片，涵盖亲密家庭剧到紧迫社会评论等多元叙事。亮点包括比扬·谢巴尼执导的《归来》，深情探访兄弟重逢后的家庭真相；法蒂玛· Ahmadi执导的《伊甸之女》，在伊拉克战争余晖中展开心理悬疑。BFI Doc Society Fund资助的四部纪录片同样引人注目，其中德姆西·莱斯的《奥利弗·萨克斯的有 animated 剧本》通过挖掘档案重新定义神经多样性运动；艾伦·赛德尔和里塔·巴格达迪的《边缘》则讲述穆斯林女性在巴黎争夺踢足球权利的故事。安东尼娅·坎贝尔-赫克斯的《暴力暴力》则以黑色戏剧探讨特权与欲望。这组阵容不仅彰显了英国电影生态的活力，也确认了Sundance持续放大国际引起共鸣、社会参与度高的故事的承诺。",
     "best_quote_en": "Violence is real. The body and its aliveness, mineral and nature, are real. Nollaig's drive to experience the real, ignited by her jewel thief uncle, inverts body and flesh. She deconstructs to preserve humanity in a symbiotic cycle with nature, time and space by stealing diamonds and shitting them out.",
     "best_quote_zh": "暴力是真实的。身体的有生命感，矿物和大自然都是真实的。Nollaig对真实的渴望，由她的宝石贩子叔叔点燃，倒置身体和肉体。她通过剥离来在与自然、时间和空间的共生循环中保存人性，通过偷钻和排泄出来。"
+  },
+  {
+    "id": 907,
+    "title": "Why It's Safe for Founders to Be Nice",
+    "title_zh": "为什么创始人做好人是安全的",
+    "title_en": "Why It's Safe for Founders to Be Nice",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/safe.html",
+    "tags": [
+      "solve",
+      "startup-strategy"
+    ],
+    "tags_zh": [
+      "解决",
+      "创业策略"
+    ],
+    "date": "2026-12-11",
+    "summary_en": "Paul Graham challenges the stereotypical image of the ruthless, power-wielding businessman by examining startup dynamics through a mathematical lens. His core insight is that growth rate compounds, while extraction efficiency does not. Using concrete examples, he demonstrates that a founder who extracts less value from users but maintains higher growth will quickly overtake a more rapacious competitor. Because startups typically win through word-of-mouth and product excellence rather than aggressive monetization, being nice doesn't hinder success—it may even help by fostering better user relationships. The piece reframes kindness not as a weakness but as a compatible trait with ambitious growth, provided the founder remains obsessive about growth rate. This offers a refreshing alternative to the 'sociopath founder' narrative prevalent in startup culture.",
+    "summary_zh": "保罗·格雷厄姆用数学逻辑颠覆了关于冷酷商人的刻板印象。他的核心洞察在于：增长率具有复利效应，而榨取效率没有。通过具体案例，他证明那些对用户“宽容”但增长更快的创始人，最终会反超更贪婪的竞争对手。因为初创公司通常靠口碑和产品卓越获胜，而不是激进变现，做好人不仅不会妨碍成功，反而可能通过更好的用户关系助力成功。这篇文章将善良重新定义为一种与雄心勃勃增长兼容的特质，只要创始人对增长率保持执着。它为创业文化中流行的“反社会人格创始人”叙事提供了清新的替代视角。",
+    "best_quote_en": "The reason startup founders can safely be nice is that making great things is compounded, and rapacity isn't.",
+    "best_quote_zh": "创始人可以安全地做好人，原因在于制造伟大事物是具有复利效应的，而贪婪则没有。"
+  },
+  {
+    "id": 908,
+    "title": "A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More (#893)",
+    "title_zh": "单日治疗让我的焦虑消失约4个月——Jonathan Downar博士谈治疗（甚至可能预防）抑郁症、焦虑症等的未来（#893）",
+    "title_en": "A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More (#893)",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Tim Ferriss",
+    "link": "https://tim.blog/2026/12/10/jonathan-downar/",
+    "tags": [
+      "inspire",
+      "medicine",
+      "writing-content",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "启发",
+      "医学健康",
+      "写作内容",
+      "未来预测"
+    ],
+    "date": "2026-12-10",
+    "summary_en": "This Tim Ferriss Show episode features Dr. Jonathan Downar, a leading TMS researcher from the University of Toronto, discussing the revolutionary ONE-D protocol that compresses six weeks of transcranial magnetic stimulation into a single day. The conversation covers the THREE-D study showing 3-minute TMS sessions match standard 38-minute sessions, and ONE-D results where 90% of patients improved significantly and 70% achieved remission after just one day. Tim shares his personal experience as both a patient and investor in Ampa, Downar's portable TMS company. The content bridges cutting-edge neuroscience with practical mental health treatment, raising profound questions about accessibility, prevention, and the future of psychiatric care.",
+    "summary_zh": "这期Tim Ferriss Show采访了多伦多大学的TMS研究者Jonathan Downar博士，探讨ONE-D协议——将六周经颅磁刺激压缩至单日治疗的革命性方法。内容涵盖THREE-D研究（3分钟疗程等效于38分钟标准疗程）和ONE-D结果（90%患者显著改善，70%缓解）。Tim作为患者和Ampa公司投资者分享个人经历。这期节目将前沿神经科学与实际心理健康治疗相连，引发关于可及性、预防和精神病学未来的深层思考。",
+    "best_quote_en": "In their first published group of 32 patients, six weeks after that one day of treatment, nearly 9 out of 10 were significantly better, and about 7 out of 10 were in remission, meaning essentially free of depression.",
+    "best_quote_zh": "在他们首次发表的32名患者群体中，单日治疗后六周，近十分之九患者显著改善，约十分之七达到缓解，意味着基本摆脱抑郁症。"
+  },
+  {
+    "id": 909,
+    "title": "丰田赛那，不下牌桌",
+    "title_zh": "丰田赛那，不下牌桌",
+    "title_en": "Toyota Sienna, Not Leaving the Table",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "虎嗅",
+    "link": "https://www.huxiu.com/article/4912903.html?f=rss",
+    "tags": [
+      "analyze",
+      "general",
+      "data-driven"
+    ],
+    "tags_zh": [
+      "分析",
+      "general",
+      "数据驱动"
+    ],
+    "date": "2026-12-11",
+    "summary_en": "This article presents a compelling analysis of Toyota's Sienna MPV maintaining market leadership in China's shrinking MPV segment despite intense competition from new energy vehicles. The core insight centers on Sienna's cost structure advantage—built on Toyota's global TNGA-K platform with already-amortized R&D costs, giving it a marginal manufacturing advantage over China-specific EV competitors. The author argues that Sienna's survival isn't about technological superiority but strategic cost discipline in a market where competitors must price high to cover development costs. The piece thoughtfully examines how the MPV category itself is evolving, with six-seat SUVs replacing MPVs for many families, yet Sienna persists by focusing on its core functional strengths (sliding doors, low entry, high-capacity seating) rather than chasing electric range or autonomous driving features. The analysis concludes with a sobering assessment of preserving market share versus capturing new categories as Chinese consumer preferences shift decisively toward larger electric SUVs.",
+    "summary_zh": "本文深刻分析了丰田赛那在中国萎缩的MPV市场中如何保持领先地位的核心洞察。文章指出，赛那的生存优势源于其成本结构——基于丰田全球化的TNGA-K平台，研发成本已在全球数百万辆量产车型中摊销完毕，这使得广汽丰田生产赛那的边际成本极低，无需像国产新能源MPV那样通过高售价回收沉重的历史研发折旧。作者论证说，赛那的生存不是技术优势，而是在市场收缩期通过成本纪律实现的战略抉择。文中深入剖析了六座SUV如何替代传统MPV，以及赛那凭借油电混动结构在补能便利性上精准命中无固定充电条件用户的痛点。文章具有前瞻性地指出，丰田面临的真正挑战不再是守住MPV榜首，而是当家庭预算不可逆转地流向大型SUV时，能否在新品类中接住这笔钱。",
+    "best_quote_en": "The Sienna's product choices, precisely serve this low-cost structure. In physical space, large battery plug-in hybrid MPVs often have to compress trunk depth and vertical height to accommodate battery packs while maintaining rear seat posture. But the Sienna, with its oil-hybrid structure not requiring a large battery pack, saves tens of thousands in battery costs and creates space for a recessed trunk.",
+    "best_quote_zh": "赛那的产品取舍，恰好服务于这套低成本结构。在物理空间上，大电池插混MPV为了在底盘塞进电池包，同时保住第二排和第三排的坐姿，往往不得不压缩尾厢的纵深和垂直高度。而赛那油混结构不需要大电池包，不仅省下了数万元的电池成本，还顺势在底盘留出了空间做下沉式尾厢。"
+  },
+  {
+    "id": 910,
+    "title": "人一旦开始阅读，就很难停下来",
+    "title_zh": "人一旦开始阅读，就很难停下来",
+    "title_en": "Once a person starts reading, it is hard to stop",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "三联生活周刊",
+    "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E4%BA%BA%E4%B8%80%E6%97%A6%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB%EF%BC%8C%E5%B0%B1%E5%BE%88%E9%9A%BE%E5%81%9C%E4%B8%8B%E6%9D%A5",
+    "tags": [
+      "analyze",
+      "science",
+      "ai-research",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "科学研究",
+      "AI研究",
+      "未来预测"
+    ],
+    "date": "2026-12-11",
+    "summary_en": "This reflective essay explores the fragmented nature of adult life and the restorative power of reading. The author masterfully depicts the accelerating pressure of modern adulthood, where time is parcelled into rigid compartments dedicated to children, work, and family, leaving only fragmented moments for the self. Reading emerges not merely as entertainment, but as a rare and legitimate 'pause button'—a sanctuary where one can shed social roles and encounter authentic existence. Through engagements with Camus, Shakespeare, and Angela Carter, the text argues that literature provides permission, companionship in suffering, and the energy for resistance. The piece is a meditation on reclaiming agency in a life that often feels like running on a treadmill toward an unknown destination.",
+    "summary_zh": "这篇文章深刻反思了成年人的时间碎片化与阅读的救赎力量。作者生动描绘了现代成年人被切割成‘孩子时段、工作时段、家庭时段’的加速度过程，如同跑步机上的无止境奔跑。阅读被描述为少有的、光明正大的‘暂停键’，在这段属于自己的时间里，作者可以卸下员工、父母、伴侣的社会角色，回归纯粹的自我。通过阅读《局外人》《李尔王》和《焚舟纪》，文章论证了文学提供的三种价值：获得‘不热情也可以’的许可、在暴风雨中找到共鸣的陪伴，以及反击驯化的力量。这是一篇关于在碎片化生活中重获主体性的深刻沉思。",
+    "best_quote_en": "「You feel like you're running on a treadmill, running faster and faster, not knowing where the finish line is. Sometimes you even wish for a pause button, to catch your breath and see where you're actually running.」",
+    "best_quote_zh": "「人到中年，你会发现时间被切成了无数碎片……有时候甚至想，要是有个暂停键该多好，停下来喘口气，看看自己到底在往哪里跑。」"
+  },
+  {
+    "id": 911,
+    "title": "Change Your Name",
+    "title_zh": "更改你的名字",
+    "title_en": "Change Your Name",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/name.html",
+    "tags": [
+      "solve",
+      "startup-strategy"
+    ],
+    "tags_zh": [
+      "解决",
+      "创业策略"
+    ],
+    "date": "2026-12-11",
+    "summary_en": "This essay argues that a startup's domain name is a critical signal of credibility, with having the matching .com version serving as evidence of strength and professionalism. The author contends that founder attachment to their name stems from identity bias and limited imagination rather than intrinsic value, noting that 100% of top 20 YC companies by valuation own their .com domains. Practical solutions include acknowledging naming limitations, consulting external experts, or systematically exploring alternative domain options. The piece highlights that while some companies succeed without ideal domains, this particular oversight is particularly avoidable and reveals deeper issues in self-assessment among founders.",
+    "summary_zh": "这篇文章深刻剖析了创业者对公司名的执着如何因身份认同和想象力不足而产生认知偏差，指出拥有匹配的.com域名是企业可信度的重要信号。作者强调即使成功个体也可能陷入自我欺骗，而Stripe等公司的实践证明系统性寻找替代域名比依赖身份认同更有效。数据显示顶级YC公司几乎100%拥有理想域名，这揭示了创始人对自身认知局限的深层启示。",
+    "best_quote_en": "Having x.com signals strength even if it has no relation to what you do.",
+    "best_quote_zh": "拥有 x.com 即使与你所做的事无关，也能传递出力量感。"
   }
 ]
