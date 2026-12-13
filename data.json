@@ -1,128 +1,5 @@
 [
   {
-    "id": 817,
-    "title": "Great Travel Shorts/Last-minute Upgrades/Ski in Norway",
-    "title_zh": "超棒的旅行短裤/临时升级/挪威滑雪",
-    "title_en": "Great Travel Shorts/Last-minute Upgrades/Ski in Norway",
-    "model_used": "inclusionai/ling-3.2-flash:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/great-travel-shorts-last-minute-upgrades-ski-in-norway/",
-    "tags": [
-      "solve",
-      "lifestyle",
-      "design"
-    ],
-    "tags_zh": [
-      "解决",
-      "生活方式",
-      "设计创意"
-    ],
-    "date": "2026-11-19",
-    "summary_en": "This practical travel digest delivers four actionable insights that challenge conventional wisdom about travel costs and comfort. The Kuhl Suppressor Short recommendation emphasizes durability over novelty—100+ wears still looking new speaks to value-per-use economics. The airline credit card analysis reveals how fee structures have shifted the math: a $99 annual fee now pays for itself with just two checked bags, making these cards essential rather than optional. The Bangkok train upgrade story ($33 for first class) illustrates a broader principle: in-person flexibility often beats online convenience, a counterintuitive truth in our app-obsessed age. Most provocative is the Norway ski comparison—when Colorado lift tickets exceed $300/day, even Scandinavia becomes 'cheap.' This isn't just about skiing; it's about how domestic inflation has fundamentally altered the value proposition of international travel. The author's voice carries the authority of lived experience, not theoretical advice.",
-    "summary_zh": "这篇旅行实用指南颠覆了关于旅行成本和舒适度的传统认知。Kuhl短裤的推荐强调耐用性而非新鲜感——穿100多次仍如新，体现了单次使用价值的经济学。航空公司信用卡分析揭示了费用结构的转变：99美元年费只需两次托运就能回本。曼谷火车升级故事（33美元升头等舱）揭示了一个更广泛的原则：现场灵活性往往胜过在线便利。最引人深思的是挪威滑雪对比——当科罗拉多缆车票超过300美元/天时，连斯堪的纳维亚都变得'便宜'了。这不仅是滑雪问题，更是国内通胀如何根本改变国际旅行价值的深刻洞察。作者的声音带着亲身体验的权威性。",
-    "best_quote_en": "As airlines have cranked up fees and devalued the points earning potential of flying, a U.S. airline credit card has gone from a 'nice to have' item to something that's a no-brainer if you ever check a bag.",
-    "best_quote_zh": "随着航空公司不断提高费用并降低飞行积分赚取潜力，美国航空公司信用卡已从'可有可无'的东西变成了如果你要托运行李就显而易见的选择。"
-  },
-  {
-    "id": 818,
-    "title": "Essentials: Nicotine's Effects on the Brain & Body & How to Quit Smoking or Vaping",
-    "title_zh": "尼古丁对大脑与身体的影响及戒烟戒电子烟方法",
-    "title_en": "Nicotine's Effects on the Brain & Body & How to Quit Smoking or Vaping",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/essentials-nicotines-effects-on-the-brain-and-body-and-how-to-quit-smoking-or-vaping",
-    "tags": [
-      "solve",
-      "psychology"
-    ],
-    "tags_zh": [
-      "解决",
-      "心理学"
-    ],
-    "date": "2026-11-19",
-    "summary_en": "This Huberman Lab Essentials episode explains how nicotine boosts dopamine, acetylcholine, and norepinephrine to enhance motivation, focus, and alertness while suppressing appetite and raising heart rate and blood pressure. It distinguishes nicotine from delivery methods like smoking, vaping, dipping, and snuffing, detailing their health risks and why vaping is especially addictive. The episode also covers science-based quitting tools, including clinical hypnosis, bupropion, and nicotine replacement therapy, plus strategies for surviving the critical first week of withdrawal.",
-    "summary_zh": "本期节目讲解尼古丁如何提升多巴胺、乙酰胆碱和去甲肾上腺素，从而增强动力、专注与警觉，同时抑制食欲并升高心率和血压。节目区分尼古丁与吸烟、电子烟等摄入方式，说明其健康风险及电子烟为何更易成瘾，并介绍临床催眠、安非他酮和尼古丁替代疗法等科学戒烟工具，以及度过戒断第一周的策略。",
-    "best_quote_en": "Nicotine boosts dopamine, acetylcholine and norepinephrine to enhance motivation, focus and alertness.",
-    "best_quote_zh": "尼古丁提升多巴胺、乙酰胆碱和去甲肾上腺素，从而增强动力、专注与警觉。"
-  },
-  {
-    "id": 819,
-    "title": "Leila Fadel’s Remarks at the Second Annual Harper’s Magazine Awards Ceremony",
-    "title_zh": "利拉·法德在《哈珀斯》杂志第二届颁奖典礼上的讲话",
-    "title_en": "Leila Fadel’s Remarks at the Second Annual Harper’s Magazine Awards Ceremony",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Harper’s Magazine",
-    "link": "https://harpers.org/2026/11/leila-fadels-remarks-at-the-second-annual-harpers-magazine-awards-ceremony/",
-    "tags": [
-      "analyze",
-      "politics",
-      "controversial"
-    ],
-    "tags_zh": [
-      "分析",
-      "政治时事",
-      "争议观点"
-    ],
-    "date": "2026-11-04",
-    "summary_en": "Leila Fadel’s address at Harper’s 175th-anniversary awards ceremony powerfully framed Katherine Maher’s First Amendment award as a defense of intellectual independence and public media against rising authoritarian threats. Drawing from global experiences in Hungary, Egypt, Iraq, Syria, and Palestine, Fadel underscored how information control enables autocratic consolidation of power, while highlighting Maher’s legal victory against federal defunding of NPR as a critical precedent. The speech positioned journalism not merely as reporting but as democratic infrastructure requiring resources, courage, and resistance to bad-faith attacks. By linking Maher’s work to Harper’s legacy of intellectual independence and public good, Fadel elevated press freedom from professional concern to existential civic necessity—particularly poignant as the award coincides with NPR’s recent legal triumph affirming that journalism cannot be silenced through funding withdrawal alone.",
-    "summary_zh": "法德在哈珀斯175周年庆典上将马哈尔的言论自由奖定位为公共媒体在信息控制日益加剧的威胁中坚持独立性的象征。她从全球视角阐述信息垄断如何助长独裁，并强调马哈尔诉联邦政府争取NPR资金胜诉的胜利意义——证明即使经费被剥夺，新闻自由仍可通过法律斗争存续。此讲话将新闻业提升至民主基础设施层面，强调资源与勇气是维护公共利益的必要条件。面对政府对记者的攻击与法律压力，法德将马哈尔的作为与哈珀斯传统的智识独立精神相连接，凸显新闻作为公共良知的不可替代性。",
-    "best_quote_en": "We were defunded but not defeated. And we were not defeated in large part because of Katherine’s leadership, because when this all started with an executive order to end our federal funding, she chose to fight, to sue, challenging the government’s use of funding to retaliate against journalism it didn’t like.",
-    "best_quote_zh": "我们虽被削减经费，但并未溃败。而这主要得益于 Katherine 的领导——当联邦资金被削减的行政命令提出时，她选择抗争、提起诉讼，挑战政府利用经费报复讨厌的新闻报道。"
-  },
-  {
-    "id": 820,
-    "title": "What’s in my NOW? — Michael Downs",
-    "title_zh": "我的现在是什么？ — Michael Downs",
-    "title_en": "What’s in my NOW? — Michael Downs",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/whats-in-my-now-michael-downs/",
-    "tags": [
-      "guide",
-      "design",
-      "ai-research",
-      "beginner-friendly"
-    ],
-    "tags_zh": [
-      "指导",
-      "设计创意",
-      "AI研究",
-      "新手友好"
-    ],
-    "date": "2026-11-18",
-    "summary_en": "Michael Downs, a retired architect in the Berkeley Hills, presents a thoughtful curation of tools and practices that enhance his daily life across physical, digital, and invisible domains. From a CPAP machine that transformed his sleep health to an electronic flosser solving a lifelong dental hygiene struggle, and Anytime Fitness accommodating his insomnia schedule, the physical selections prioritize practical wellbeing. Digitally, his embrace of Apple Keynote for creating custom postcards reveals a creative application of AI-assisted design. The Plane Finder App satisfies a retiree's curiosity about overhead traffic, while a 50-year meditation practice offers a profound 'pure peace' as his invisible daily practice. What emerges is not merely a list of recommendations, but a philosophy of intentional living where technology and habit serve to enrich rather than complicate the later chapters of life, emphasizing that meaningful improvement often comes from simple, well-chosen interventions.",
-    "summary_zh": "迈克尔·唐斯是一位退休建筑师，居住在伯克利山丘。他精心挑选了跨物理、数字和隐形三个领域的工具和实践，以提升日常生活质量。从改善睡眠健康的CPAP机器，到解决终身牙线困扰的电动冲牙器，再适配失眠作息的健身房，物理选择都优先考虑实际的福祉。在数字领域，他对使用Apple Keynote制作贺卡的拥抱展示了AI辅助设计的创造性应用。Plane Finder App满足了退休人对上空飞机的好奇，而每天两次的50年冥想实践则带来了深刻的「纯粹平静」。这不仅仅是一份推荐清单，更是一种有意识的生活哲学，其中技术和习惯服务于丰富生命的后章，强调有意义的改进往往来自简单、精心挑选的干预。",
-    "best_quote_en": "\"I get nocturnal free flow breathing through my nasal cavities plus an added bonus of the cessation of my loud snoring in exchange for complete visual humiliation. Fair trade.\"",
-    "best_quote_zh": "\"我通过鼻腔获得夜间自由流通的呼吸，额外的奖励是彻底停止了大声打呼噜，以换取完全的视觉羞耻。这笔交易很公平。\""
-  },
-  {
-    "id": 821,
-    "title": "Essentials: Using Meditation to Focus, View Consciousness & Expand Your Mind | Dr. Sam Harris",
-    "title_zh": "Essentials：通过冥想专注、观察意识并拓展心智 | Dr. Sam Harris",
-    "title_en": "Essentials: Using Meditation to Focus, View Consciousness & Expand Your Mind | Dr. Sam Harris",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": "baidu/ernie-5.5-flash-preview:free",
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/essentials-using-meditation-to-focus-view-consciousness-and-expand-your-mind-sam-harris",
-    "tags": [
-      "learn",
-      "ai-research"
-    ],
-    "tags_zh": [
-      "学习",
-      "AI研究"
-    ],
-    "date": "2026-07-23",
-    "summary_en": "This episode featuring Dr. Sam Harris bridges the gap between contemplative practice and neuroscience, offering a rigorous examination of how meditation functions as a tool for understanding consciousness. Rather than presenting meditation as mere relaxation, Harris frames it as a methodological approach to examining the nature of self, directly addressing universal struggles with distractibility and mental chatter. A key insight is the distinction between pursuing goals and finding fulfillment in the present moment, suggesting that true transformation comes from altering one's relationship to experience rather than achieving specific states. The discussion is particularly valuable for its practical framing of meditation techniques like the 'sky-like mind' as means to cultivate freedom and observational distance from thought patterns.",
-    "summary_zh": "这期节目将冥想框架与脑科学结构相结合，将冥想定位为探究意识本质的方法论工具，而非单纯的放松手段。哈里斯深刻阐释了从目标导向转向当下体验的转变，认为真正的转化源于重塑与经验的关系而非追求特定状态。'如空一样的心'等技巧被框定为培养自由与思维观察距离的手段，对于面对普遍的注意力分散和内心杂念具有极高的实践价值，提供了重新审视自我与当下的切入点。",
-    "best_quote_en": "The purpose of meditation is not to achieve a particular state, but to see the mechanisms of the mind clearly enough that we can choose how to respond rather than react.",
-    "best_quote_zh": "冥想的目的不是达到某种状态，而是清晰地看到心的机制，从而选择如何回应而不是本能反应。"
-  },
-  {
     "id": 822,
     "title": "Justice, Cardi B and Travis Scott give ‘Grand Theft Auto 6’ anthems their live debut at festival launch event",
     "title_zh": "Justice、Cardi B 和 Travis Scott 首次现场演绎《侠盗猎车手 6》主题曲",
@@ -2526,5 +2403,134 @@
     "summary_zh": "这篇深度调查报道撕开了家庭暴力的解剖结构：一个男人的成瘾与暴力如何在家庭庇护、系统失灵、枪支易得的三重纵容下，毁灭了一个家庭，留下三个终身受创的孩子。最令人战栗的不是谋杀本身，而是汉娜遭受的性虐待——凯蒂至死不知，揭示施暴者对叙事的绝对控制。孩子们的遗言般对话：托马斯想回到过去开枪打死父亲，梅贝尔记得父亲临终前只说了声\"Sorry\"，赤裸裸展示了创伤的代际传递。康妮那句\"男人为所欲为，女人承担后果\"，道出了结构性性别暴力的残酷真相。这不是新闻，是道德见证。",
     "best_quote_en": "\"I guess that's what happens to women, right? Men do what they want, and women deal with it.\"",
     "best_quote_zh": "\"我想这就是女人会发生的事，对吧？男人为所欲为，女人承担后果。\""
+  },
+  {
+    "id": 917,
+    "title": "Quiet coffee grinder / M+ Museum / Who owns the word",
+    "title_zh": "安静的咖啡研磨机 / M+ 博物馆 / 谁拥有这个词",
+    "title_en": "Quiet coffee grinder / M+ Museum / Who owns the word",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/quiet-coffee-grinder-m-museum-who-owns-the-word/",
+    "tags": [
+      "guide",
+      "lifestyle",
+      "music-arts",
+      "case-study"
+    ],
+    "tags_zh": [
+      "指导",
+      "生活方式",
+      "音乐艺术",
+      "案例研究"
+    ],
+    "date": "2026-12-13",
+    "summary_en": "This Recomendo issue curates six distinct recommendations spanning product reviews, cultural destinations, linguistic analysis, film appreciation, culinary discovery, and creative tools. The common thread is thoughtful curation of things that elevate daily life — whether through superior craftsmanship (the Geimori grinder), cultural immersion (M+ Museum's contemporary Chinese art), intellectual playfulness (Deduplication.tech's word ownership tracking), artistic dedication (Wildwood's 16-year stop-motion labor), accessible authenticity (Japanese sesame dressing recipe), or creative empowerment (Dirty Little Zine's browser-based zine maker). Each recommendation reflects a deep appreciation for craft, intentionality, and the quiet joy of discovering something that simply works better or means more. The issue demonstrates how diverse interests can coexist under a unifying philosophy of mindful consumption and creative engagement.",
+    "summary_zh": "这一期 Recomendo 精选了六个跨领域的推荐：从产品测评到文化地标、语言学分析、电影艺术、烹饪复刻到创意工具。共同点在于对提升日常生活品质的深思熟虑 —— 无论是工艺卓越的研磨机、沉浸式的当代中式艺术馆、充满智趣的词义归属追踪、耗时16年的定格动画匠心、还原地道的日式芝麻酱，还是赋能创作的微型杂志工具。每个推荐都折射出对匠心、意图性和发现之乐的珍视。这期内容展示了多元兴趣如何在「有意识的消费与创造」哲学下和谐共存。",
+    "best_quote_en": "When a word has to carry too many meanings, it loses some of its power, and I think that loss is worth grieving and remembering.",
+    "best_quote_zh": "当一个词必须承载太多含义时，它会失去部分力量，我认为这种失落值得哀悼和铭记。"
+  },
+  {
+    "id": 918,
+    "title": "Essentials: How Meditation Works & Science-Based Effective Meditations",
+    "title_zh": "要点：冥想如何运作及科学有效的冥想",
+    "title_en": "Essentials: How Meditation Works & Science-Based Effective Meditations",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
+    "tags": [
+      "guide",
+      "psychology",
+      "health-wellness"
+    ],
+    "tags_zh": [
+      "指导",
+      "心理学",
+      "健康养生"
+    ],
+    "date": "2026-12-10",
+    "summary_en": "This Huberman Lab Essentials episode provides a neuroscientific framework for understanding meditation as a tool for regulating attention and emotional states. Dr. Huberman distinguishes between interoceptive and exteroceptive awareness, explaining how different meditation practices target specific brain networks like the Default Mode Network. The content offers actionable protocols including breathwork, Yoga Nidra, NSDR, and Space-Time Bridging, allowing users to select practices based on goals such as focus, sleep, or mood regulation. The value lies in translating complex neuroscience into practical, evidence-based tools that can be immediately implemented for mental and physical well-being.",
+    "summary_zh": "这期Huberman Lab精要节目从神经科学角度解析冥想如何调节注意力与情绪状态。Huberman博士区分了内感受与外感受意识，解释不同冥想练习如何作用于大脑默认模式网络等特定网络。内容提供了包括呼吸法、瑜伽睡眠、NSDR和空间-时间桥接在内的可操作方案，使用户可根据专注、睡眠或情绪调节等目标选择练习。其价值在于将复杂神经科学转化为可立即实践的循证工具，助力身心健康。",
+    "best_quote_en": "Different meditation practices serve different goals—selecting the right practice depends on whether you want to increase alertness, promote relaxation, improve focus, or enhance sleep.",
+    "best_quote_zh": "不同的冥想练习服务于不同目标——选择合适的练习取决于你是想提高警觉性、促进放松、改善专注力还是增强睡眠。"
+  },
+  {
+    "id": 919,
+    "title": "Rosanna Warren with Sigrid Nunez: The Fair Fields",
+    "title_zh": "Rosanna Warren 与 Sigrid Nunez：《美丽的田野》",
+    "title_en": "Rosanna Warren with Sigrid Nunez: The Fair Fields",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Harper’s Magazine",
+    "link": "https://harpers.org/2026/12/rosanna-warren-with-sigrid-nunez-the-fair-fields/",
+    "tags": [
+      "analyze",
+      "writing-content",
+      "music-arts",
+      "case-study"
+    ],
+    "tags_zh": [
+      "分析",
+      "写作内容",
+      "音乐艺术",
+      "案例研究"
+    ],
+    "date": "2026-12-08",
+    "summary_en": "This content announces a literary event featuring poet Rosanna Warren and novelist Sigrid Nunez discussing Warren's memoir The Fair Fields. The analysis reveals a rich exploration of postwar American intellectual life through the lens of a literary family legacy. Warren, daughter of Robert Penn Warren and Eleanor Clark, transforms her inheritance into original work blending philosophy, history, and visual arts with memory. The conversation centers on poetry's relationship to memory and inheritance, and the lifelong process of becoming an artist. Beyond mere promotion, the piece offers insight into how artistic identity forms within influential literary circles, suggesting value for readers interested in creative development, artistic mentorship, and the intergenerational transmission of cultural capital.",
+    "summary_zh": "这则内容宣布诗人Rosanna Warren与小说家Sigrid Nunez就Warren的回忆录《美丽的田野》进行对谈的文学活动。文本揭示了通过文学世家视角对战后美国知识生活的丰富探索。Warren是Robert Penn Warren和Eleanor Clark的女儿，她将哲学、历史与视觉艺术融入记忆，将文学遗产转化为独创性作品。对谈聚焦诗歌与记忆、继承的关系，以及成为艺术家的终身过程。这不仅是活动宣传，更提供了关于艺术身份如何在有影响力的文学圈中形成的洞见，对创意发展、艺术指导及文化资本代际传递感兴趣的读者具有参考价值。",
+    "best_quote_en": "Among the best portraits of an artist coming of age I have ever read.",
+    "best_quote_zh": "我读过的关于艺术家成长过程的最佳肖像之一。"
+  },
+  {
+    "id": 920,
+    "title": "Reader Recomendo: Making and Tinkering",
+    "title_zh": "读者推荐：制作与摆弄",
+    "title_en": "Reader Recomendo: Making and Tinkering",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/reader-recomendo-making-and-tinkering/",
+    "tags": [
+      "analyze",
+      "general",
+      "beginner-friendly"
+    ],
+    "tags_zh": [
+      "分析",
+      "general",
+      "新手友好"
+    ],
+    "date": "2026-12-11",
+    "summary_en": "This crowdsourced collection from Recomendo readers reveals a quiet revolution in personal fabrication. The standout insight isn't just that 3D printing has become accessible—it's that the barrier to entry has collapsed to near-zero. A $249 Bambu Lab A1 Mini, combined with free community knowledge on Reddit and YouTube, enables complete novices to design and produce functional household objects within days. This mirrors the DJI moment for drones: a complex technology suddenly made reliable enough for mainstream adoption. The Ryobi Speed Bench recommendation reinforces a parallel trend—space-efficient tooling for urban makers. What's compelling is how these readers aren't just consuming; they're solving specific, personal problems (classroom aids, flowerpot transport) with custom solutions. The assembly challenges mentioned (overtightened nuts, YouTube-guided builds) highlight that the learning curve has shifted from 'can I make this work?' to 'can I follow community wisdom?' This democratization of manufacturing capability at the desktop level may prove as transformative as personal computing was decades ago.",
+    "summary_zh": "这份读者众包清单揭示了个人制造的静默革命：3D打印门槛已降至近零。249美元的Bambu Lab A1 Mini加上Reddit/YouTube的免费社区知识，让零基础新手几天内就能设计制作实用物品——这如同当年的DJI让无人机走向大众。折叠工作台推荐则呼应了都市制造者对空间效率的需求。最动人的是读者们解决具体私人问题（教具、搬花盆）的定制方案，学习曲线已从“能不能跑通”转向“能不能跟上社区智慧”。桌面级制造能力的普及，或将如同当年的个人计算机般改变世界。",
+    "best_quote_en": "3D printing has never been easier to get into, and it's not as expensive as people think.",
+    "best_quote_zh": "3D打印从未如此容易上手，而且没人们想象的那么贵。"
+  },
+  {
+    "id": 921,
+    "title": "Essentials: Diet & Nutrition for Mental Health | Dr. Chris Palmer",
+    "title_zh": "核心要点：饮食与营养对心理健康的影响 | 克里斯·帕尔默博士",
+    "title_en": "Essentials: Diet & Nutrition for Mental Health | Dr. Chris Palmer",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/essentials-diet-and-nutrition-for-mental-health-chris-palmer",
+    "tags": [
+      "solve",
+      "health-wellness",
+      "medicine"
+    ],
+    "tags_zh": [
+      "解决",
+      "健康养生",
+      "医学健康"
+    ],
+    "date": "2026-08-27",
+    "summary_en": "This Huberman Lab Essentials episode features Harvard psychiatrist Dr. Chris Palmer presenting a paradigm-shifting framework: mental disorders are fundamentally metabolic disorders of the brain. The conversation traces a compelling arc from a single patient's dramatic recovery from treatment-resistant schizoaffective disorder on a ketogenic diet, to the deep mitochondrial mechanisms linking energy metabolism to psychiatric symptoms. Palmer's 'brain energy theory' reframes conditions like depression, bipolar, and schizophrenia not as neurotransmitter imbalances but as mitochondrial dysfunction impairing neurons' ability to meet metabolic demands. What makes this particularly striking is the clinical pragmatism—ketogenic diets, originally developed for epilepsy, are being repurposed as metabolic therapy for psychiatry. The discussion of mitophagy and mitochondrial biogenesis as mechanisms for how fasting and carb restriction 'clean up' cellular energetics offers a rare bridge between molecular biology and clinical psychiatry. However, the episode wisely acknowledges this isn't a universal cure—medication interactions, individual variation, and the need for medical supervision are emphasized. For anyone frustrated by the stagnation in psychiatric treatment outcomes over decades, this represents a genuinely novel therapeutic avenue worth serious investigation.",
+    "summary_zh": "哈佛精神科医生帕尔默提出颠覆性观点：精神疾病本质是大脑的代谢障碍。从一位顽固性分裂情感性障碍患者靠生酮饮食康复，到线粒体功能障碍如何导致抑郁、双相、精神分裂症状——这套'大脑能量理论'将精神病学从神经递质失衡重构为能量危机。最震撼的是临床实用性：原为癫痫设计的生酮饮食，正被重新定位为精神科的代谢疗法。自噬与线粒体新生机制解释了断食和低碳如何'清理'细胞能量。但节目诚实提醒：这非万能药，需医疗监督、注意药物相互作用。对几十年精神科疗效停滞感到失望者，这开辟了值得严肃探索的新路径。",
+    "best_quote_en": "Mental disorders are metabolic disorders of the brain. When you understand that, you realize that diet and nutrition aren't just 'lifestyle factors'—they are direct metabolic interventions that can change the trajectory of psychiatric illness.",
+    "best_quote_zh": "精神疾病是大脑的代谢障碍。一旦理解这一点，你就会意识到饮食营养不仅仅是'生活方式因素'——它们是能直接改变精神疾病轨迹的代谢干预。"
   }
 ]
