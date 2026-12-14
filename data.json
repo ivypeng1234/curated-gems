@@ -1,134 +1,5 @@
 [
   {
-    "id": 822,
-    "title": "Justice, Cardi B and Travis Scott give ‘Grand Theft Auto 6’ anthems their live debut at festival launch event",
-    "title_zh": "Justice、Cardi B 和 Travis Scott 首次现场演绎《侠盗猎车手 6》主题曲",
-    "title_en": "Justice, Cardi B and Travis Scott give ‘Grand Theft Auto 6’ anthems their live debut at festival launch event",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "NME",
-    "link": "https://www.nme.com/news/gaming-news/justice-cardi-b-travis-scott-grand-theft-auto-6-the-festival-footage-3976701",
-    "tags": [
-      "update",
-      "music-arts"
-    ],
-    "tags_zh": [
-      "动态",
-      "音乐艺术"
-    ],
-    "date": "2026-11-23",
-    "summary_en": "At the Grand Theft Auto 6 Festival in Miami, Justice performed new tracks from the game’s soundtrack, including ‘Flower In A Hurricane’ and ‘Starting From Zero’, alongside Cardi B’s debut of ‘Don’t Chart’ and Travis Scott’s live debut of ‘RHYNO’, ‘Ya Hit’ and ‘GASS’, celebrating the game and its 34‑track companion album.",
-    "summary_zh": "在迈阿密的《侠盗猎车手 6》节日中，Justice 首次现场演绎《Flower In A Hurricane》和《Starting From Zero》，Cardi B 首次表演《Don’t Chart》，Travis Scott 首次演绎《RHYNO》、《Ya Hit》和《GASS》，庆祝游戏及其 34 首专辑。",
-    "best_quote_en": "Justice just played “Flower In A Hurricane” live for the first time ever at GTA 6: The Festival in Miami tonight.",
-    "best_quote_zh": "Justice 首次在迈阿密的 GTA 6 节日现场演绎了《Flower In A Hurricane》。"
-  },
-  {
-    "id": 823,
-    "title": "CIFF 2026: In “Once Upon a Time in Harlem,” a Documentary’s Multigenerational Co-Creation Opens Meaningful Dialogue",
-    "title_zh": "CIFF 2026：在《从前在哈莱姆》中，一部纪录片的跨世代共创开启了有意义的对话",
-    "title_en": "CIFF 2026: In “Once Upon a Time in Harlem,” a Documentary’s Multigenerational Co-Creation Opens Meaningful Dialogue",
-    "model_used": "dots-studio/dots-3-note-preview:free",
-    "translation_model_used": null,
-    "source": "RogerEbert.com",
-    "link": "https://www.rogerebert.com/festivals/ciff-2026-in-once-upon-a-time-in-harlem-a-documentarys-multigenerational-co-creation-opens-meaningful-dialogue",
-    "tags": [
-      "learn",
-      "education",
-      "music-arts",
-      "case-study"
-    ],
-    "tags_zh": [
-      "学习",
-      "教育学习",
-      "音乐艺术",
-      "案例研究"
-    ],
-    "date": "2026-11-20",
-    "summary_en": "This dispatch from the Chicago International Film Festival, authored by Roger Ebert Fellow Ciel Baptiste, offers a deeply reflective analysis of William Greaves’ long-awaited documentary *Once Upon a Time in Harlem*. The film captures a rare 1972 gathering of Harlem Renaissance luminaries—artists, writers, and intellectuals—preserved through Greaves’ lens as both historical record and living dialogue. Baptiste frames the documentary not merely as archival footage, but as a multigenerational act of cultural preservation and co-creation, completed decades later by Greaves’ son David and granddaughter Liani. The analysis highlights the film’s emphasis on listening, collaboration, and intergenerational continuity, drawing parallels to Greaves’ earlier experimental work *Symbiopsychotaxiplasm* and other underappreciated documentaries like *Say Amen, Somebody*. Baptiste’s personal engagement—her emotional response to the screening, the Q&A with the Greaves family, and the audience’s collective awe—underscores the film’s power to bridge past and present. She argues that the documentary resists passive consumption, instead inviting viewers to become participants in an ongoing cultural conversation. The film’s closing poem, “I live,” serves as a defiant affirmation of Black artistic existence and a call to action: to preserve, amplify, and build upon the legacy of the Harlem Renaissance. This is not just a review—it is a meditation on how art, memory, and community can be reclaimed and reimagined across time.",
-    "summary_zh": "这篇由罗伯特·埃伯特研究员Ciel Baptiste撰写的影评，深刻剖析了威廉·格里夫斯（William Greaves）尘封数十年的纪录片《从前在哈莱姆》。影片记录了1972年哈莱姆文艺复兴时期巨匠们的罕见聚会，不仅是历史影像的保存，更是一场跨越世代的文化对话与共创实践。Baptiste指出，这部作品由格里夫斯的儿子David与孙女Liani历经数十年精心修复与剪辑完成，其核心精神是“倾听”与“协作”——它拒绝被动观看，邀请观众成为文化记忆的共同建构者。影片通过诗性独白、互动式镜头语言与现场Q&A的沉浸式体验，将1972年的沙龙与2026年的影院空间缝合，使观众在笑声、泪水与沉思中感受到“我活着”的艺术宣言。Baptiste以个人情感为切入点，强调影片不仅是对文艺复兴的致敬，更是对当代文化责任的召唤：我们有义务延续、传播并创新这份属于全人类的精神遗产。这不仅是一篇影评，更是一次关于记忆、身份与集体创造力的哲学沉思。",
-    "best_quote_en": "The treasured prize of our survival is the joy of self-expression; in all those unique thoughts and actions that each person has to tell himself and all the world: I live.",
-    "best_quote_zh": "我们生存的珍贵奖赏，是自我表达的喜悦；在每个人向自己与世界诉说的独特思想与行动中：我活着。"
-  },
-  {
-    "id": 824,
-    "title": "The Most Powerful Attitude You Can Take Toward Your Life and the Life of the World",
-    "title_zh": "你能对待自己生命和世界生命的最有力态度",
-    "title_en": "The Most Powerful Attitude You Can Take Toward Your Life and the Life of the World",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "The Marginalian",
-    "link": "https://www.themarginalian.org/2026/11/22/richard-powers-advice/",
-    "tags": [
-      "solve",
-      "education",
-      "writing-content",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "解决",
-      "教育学习",
-      "写作内容",
-      "未来预测"
-    ],
-    "date": "2026-11-22",
-    "summary_en": "This essay argues that true courage lies in rejecting the illusion of a fixed world and embracing the radical belief that even small, purposeful actions can reshape reality. Drawing on James Baldwin, Hannah Arendt, and Richard Powers, it frames life as a 'thermodynamic experiment' still in its embryonic stage, demanding active participation rather than passive acceptance. The author critiques how the internet, by optimizing for algorithmic convenience, has dulled our curiosity and made discovery passive, sacrificing the 'wondrous encyclopedic feeling' of learning for the comfort of predictable content. Powers' call to 'take in more, consume less' and 'jump in' at the smallest scale presents a practical ethic of resistance: lucid acknowledgment of global crises followed by immediate, tangible action. This is not mere inspiration but a call for sustained, vulnerable engagement as the only viable response to an unstable world.",
-    "summary_zh": "这篇文章揭示了敢于相信世界并非定固、敢于认为微小行动能改变现实的深刻勇气。它引用鲍尔德温、阿伦特与理查德·帕金斯，将生命比作仍在胚胎阶段的热力学实验，批判互联网算法削弱了真正的好奇心，使探索变得被动。帕金斯提出的\"多看更多，少消费，立即投入\"的实践伦理，是面对生态危机与社会动荡时，以清醒承认现实并采取微小但坚定行动的唯一出路。",
-    "best_quote_en": "Never forget what you were born knowing. That this fluke, single, huge, cross-indexed, thermodynamic experiment of a story that the world has been inventing to tell itself at bedtime is still in embryo. It's not even the outline of a synopsis of notes toward a rough draft yet. Buy the plot some time.",
-    "best_quote_zh": "别忘了你出生时就知道的事。这个被世界在讲睡觉时编织的、单一巨大、交叉索引的热力学实验故事，至今仍在胚胎状态，甚至还不是写提纲或粗稿的轮廓。多花点时间买下这个故事吧。"
-  },
-  {
-    "id": 825,
-    "title": "Manchester Co-op Live arena evacuated with more than 50 hurt after “unknown substance” was released at Don Toliver show as police declare major incident",
-    "title_zh": "曼彻斯特Co-op Live竞技场因“不明物质”释放疏散，50余人受伤，警方宣布重大事件",
-    "title_en": "Manchester Co-op Live arena evacuated with more than 50 hurt after “unknown substance” was released at Don Toliver show as police declare major incident",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "NME",
-    "link": "https://www.nme.com/news/music/manchester-co-op-live-arena-evacuated-with-more-than-50-hurt-after-unknown-substance-was-released-at-don-toliver-show-as-police-declare-major-incident-3976684",
-    "tags": [
-      "update",
-      "medicine",
-      "society",
-      "controversial"
-    ],
-    "tags_zh": [
-      "动态",
-      "医学健康",
-      "社会议题",
-      "争议观点"
-    ],
-    "date": "2026-11-23",
-    "summary_en": "This incident at Manchester's Co-op Live arena, during a Don Toliver concert, raises urgent questions about crowd safety and emergency preparedness at large-scale events. The release of an unknown substance, initially suspected to be tear gas, led to over 50 people requiring treatment and a full evacuation of 12,000 attendees. While authorities acted swiftly, the lack of immediate clarity on the substance's origin—whether accidental or deliberate—underscores vulnerabilities in venue security protocols. The event also highlights the psychological impact on concertgoers and the logistical challenges of managing mass evacuations. As investigations begin, the focus must shift to preventive measures and transparent communication to restore public confidence in live entertainment safety. This case serves as a critical reminder that even in spaces of joy, vigilance is paramount.",
-    "summary_zh": "曼彻斯特Co-op Live竞技场在Don Toliver演唱会期间发生不明物质释放事件，导致50余人受伤、1.2万人疏散，警方宣布重大事件。初步怀疑为催泪瓦斯，但具体来源仍在调查。此次事件不仅暴露了大型场馆安全管理的潜在漏洞，也引发了对公共活动应急响应机制的审视。尽管当局迅速采取行动，但物质性质不明、疏散过程中的混乱以及后续心理影响，都值得深思。在享受现场娱乐的同时，如何平衡安全与体验，成为主办方和监管部门亟待解决的课题。此事件提醒我们，人群密集场所的安保措施需更加严密，而透明的信息发布对安抚公众情绪至关重要。",
-    "best_quote_en": "We will now begin to fully understand what this substance was and how this incident came about.",
-    "best_quote_zh": "我们现在将开始全面了解这种物质是什么以及这起事件是如何发生的。"
-  },
-  {
-    "id": 826,
-    "title": "CIFF 2026: With “The Man I Love,” Ira Sachs Plumbs the Pleasure and Anguish of Queer Existence",
-    "title_zh": "《我所爱的人》",
-    "title_en": "The Man I Love",
-    "model_used": "recursive/flint-v1.0:free",
-    "translation_model_used": null,
-    "source": "RogerEbert.com",
-    "link": "https://www.rogerebert.com/festivals/ciff-2026-with-the-man-i-love-ira-sachs-plumbs-the-pleasure-and-anguish-of-queer-existence",
-    "tags": [
-      "learn",
-      "music-arts",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "学习",
-      "音乐艺术",
-      "未来预测"
-    ],
-    "date": "2026-11-20",
-    "summary_en": "At the 62nd Chicago International Film Festival, Ira Sachs presented his latest film, The Man I Love, which follows cabaret performer Jimmy George after an AIDS diagnosis. Returning to his New York apartment with partner Dennis, Jimmy reenters hedonistic theatrical life while confronting illness. Rami Malek gives a transformative performance, complicating victimhood with lust, artistry, and selfishness. The film explores queer love, mortality, performance, and memory during the AIDS epidemic. Sachs discussed inspirations from The Man I Love, Van Gogh, Beau Travail, and archival gay cinema. The story balances raw emotion, restraint, and musical confession, examining love, art, and pain.",
-    "summary_zh": "伊拉·萨克斯携新作《我所爱的人》登上芝加哥电影节，讲述男伎回应艾滋病诊断、重返舞台与欲望生活。拉米·马利克演技突破，影片探讨同性恋、死亡、表演与记忆，融合《泰》《星夜》等灵感，在痛苦与美好中展现人性。",
-    "best_quote_en": "A concentration in making the film on all the things I would miss when I was dead: light, cinema, sex, skin, emotion, and pain.",
-    "best_quote_zh": "一种专注，把电影放在我死前会错过的所有事物上：光、电影、性、皮肤、情感和痛苦。"
-  },
-  {
     "id": 827,
     "title": "The Giant Thanksgiving Balloons",
     "title_zh": "巨型感恩节气球",
@@ -2532,5 +2403,132 @@
     "summary_zh": "哈佛精神科医生帕尔默提出颠覆性观点：精神疾病本质是大脑的代谢障碍。从一位顽固性分裂情感性障碍患者靠生酮饮食康复，到线粒体功能障碍如何导致抑郁、双相、精神分裂症状——这套'大脑能量理论'将精神病学从神经递质失衡重构为能量危机。最震撼的是临床实用性：原为癫痫设计的生酮饮食，正被重新定位为精神科的代谢疗法。自噬与线粒体新生机制解释了断食和低碳如何'清理'细胞能量。但节目诚实提醒：这非万能药，需医疗监督、注意药物相互作用。对几十年精神科疗效停滞感到失望者，这开辟了值得严肃探索的新路径。",
     "best_quote_en": "Mental disorders are metabolic disorders of the brain. When you understand that, you realize that diet and nutrition aren't just 'lifestyle factors'—they are direct metabolic interventions that can change the trajectory of psychiatric illness.",
     "best_quote_zh": "精神疾病是大脑的代谢障碍。一旦理解这一点，你就会意识到饮食营养不仅仅是'生活方式因素'——它们是能直接改变精神疾病轨迹的代谢干预。"
+  },
+  {
+    "id": 922,
+    "title": "Even the Small Things Affect the Whole: Ryusuke Hamaguchi and Tao Okamoto on “All of a Sudden”",
+    "title_zh": "即使是最小的事物也影响整体：龟冈达和桃井未来关于《突然之间》的对话",
+    "title_en": "Even the Small Things Affect the Whole: Ryusuke Hamaguchi and Tao Okamoto on \"All of a Sudden\"",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "RogerEbert.com",
+    "link": "https://www.rogerebert.com/interviews/all-of-a-sudden-ryusuke-hamaguchi-tao-okamoto-interview",
+    "tags": [
+      "learn",
+      "music-arts",
+      "education"
+    ],
+    "tags_zh": [
+      "学习",
+      "音乐艺术",
+      "教育学习"
+    ],
+    "date": "2026-12-14",
+    "summary_en": "This interview with Ryusuke Hamaguchi and Tao Okamoto reveals a profound meditation on human connection, dignity, and the transformative power of ordinary moments. The conversation explores how their film \"All of a Sudden\" approaches end-of-life care not as a somber inevitability but as a space for genuine encounter and growth. Hamaguchi's commitment to saying \"no\" to promotional demands that compromise his integrity, and Okamoto's unexpected freedom from burnout despite her intense dedication, both illustrate the film's core thesis: that protecting one's dignity requires honest boundaries. Their discussion about death reframes fear into a question of how to live, suggesting that conversation itself becomes a refuge. The interview ultimately posits that the film's true achievement lies in its ability to find the extraordinary in the mundane - the cup noodles, whiteboard discussions about capitalism, and quiet theatrical interventions that model alternative ways of being with others.",
+    "summary_zh": "这篇与龟冈达和桃井未来的访谈揭示了关于人类连接、尊严和普通时刻转化力量的深刻沉思。关于他们电影《突然之间》的对话探讨了如何将临终护理不视为悲剧的 inevitability，而视为真正邂逅和成长的空间。龟冈对那些损害他完整性的宣传要求说“不”的承诺，和桃井即使投入巨大却意外避免 burnout 的经历，都印证了电影的核心论点：保护尊严需要诚实的边界。他们关于死亡的讨论将恐惧重新定义为如何生活的问题，暗示对话本身成为避风港。访谈最后指出，电影真正的成就在于在琐碎中寻找非凡——咖啡面包、关于资本主义的白板讨论以及安静的戏剧干预，这些都模拟了与他人相处的替代方式。",
+    "best_quote_en": "\"Do not underestimate conversation as a way to stave off death,\" says Hamaguchi, elevating dialogue to a radical act of resistance against mortality.",
+    "best_quote_zh": "\"不要低估对话作为驱魔死亡的力量\"——龟冈将对话提升为对死亡的激进抵抗。"
+  },
+  {
+    "id": 923,
+    "title": "5 Uncommon Gifts to Bring Unabashed Delight",
+    "title_zh": "5 非常规的礼物，带来无保留的喜悦",
+    "title_en": "5 Uncommon Gifts to Bring Unabashed Delight",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "The Marginalian",
+    "link": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
+    "tags": [
+      "analyze",
+      "education",
+      "ai-research",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "教育学习",
+      "AI研究",
+      "未来预测"
+    ],
+    "date": "2026-12-12",
+    "summary_en": "This essay redefines delight as the essential antidote to modern productivity culture, arguing that our capacity for unstructured, purposeless joy is what makes us human. The author presents five gifts—Euler's Disk, Cloud Appreciation Society membership, rock tumbler, portable planetarium, and her own Almanac of Birds—that serve as tangible vessels for experiencing this primal form of consciousness. Each item demonstrates how delight emerges when we engage with the world not for utility but for pure sensory and emotional resonance, whether through physics demonstrations, cosmic observation, geological transformation, or artistic curation. The piece critiques how education systematically erodes our innate capacity for delight in favor of achievement metrics, positioning these gifts as acts of resistance against workaholism and the 'trap of teleology.'",
+    "summary_zh": "这篇文章将纯粹的喜悦视为人类意识的核心能力，是对抗生产主义文化的解药。作者回忆与孩子无目的地玩耍的瞬间，指出我们从小就被教育训练放弃这种原始的快乐，转而追求成就与认可。文章推荐五个看似毫无实际用途的礼物——欧拉盘、云赏识学会会员、摇石机、便携式星空仪和《不确定日子的鸟类手册》——这些物品通过触觉、视觉与时间感的沉浸，让人重新体验纯粹的快乐。这些看似荒诞的礼物实则是对抗职业倦怠、科技驱动的功利主义的温柔叛逆，证明了通过无目的的感官体验重建与世界连接的珍贵性。",
+    "best_quote_en": "The tragedy of our culture is that, somewhere along the way to adulthood, we are schooled out of it, trained to trade it for achievement and approval.",
+    "best_quote_zh": "我们文化的悲剧在于，在成长为成年人的过程中，我们被教导放弃它，被训练去用成就和认可来交换它。"
+  },
+  {
+    "id": 924,
+    "title": "Sharon Osbourne calls John Legend the “biggest piece of shit” and a “fucking asshole” for apparent Ozzy diss",
+    "title_zh": "Sharon Osbourne因疑似对Ozzy无礼而称John Legend为“最大的烂人”和“该死的混蛋”",
+    "title_en": "Sharon Osbourne calls John Legend the “biggest piece of shit” and a “fucking asshole” for apparent Ozzy diss",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "NME",
+    "link": "https://www.nme.com/news/music/sharon-osbourne-calls-john-legend-fucking-asshole-for-apparent-ozzy-diss-3978812",
+    "tags": [
+      "update",
+      "music-arts",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "动态",
+      "音乐艺术",
+      "未来预测"
+    ],
+    "date": "2026-12-14",
+    "summary_en": "This celebrity gossip piece centers on Sharon Osbourne's explosive podcast comments calling John Legend an 'asshole' for allegedly refusing to shake Ozzy Osbourne's hand at the 2020 Grammys. Beyond the surface drama, the article reveals deeper tensions rooted in Sharon's past criticism of Legend's 'Baby, It's Cold Outside' cover, which she dismissed as 'a woke piece of shit.' The content juxtaposes personal vendettas with music industry etiquette, while contextualizing the feud within Ozzy's recent passing and Ozzfest's return. Though primarily entertainment news, it offers insight into how generational and cultural clashes play out publicly, and how legacy artists' families protect their narratives after death.",
+    "summary_zh": "这篇八卦新闻表面是Sharon Osbourne对John Legend的愤怒抨击，实则揭示了音乐圈代际冲突与文化分歧。Sharon因Legend疑似拒绝与已故丈夫Ozzy握手而公开辱骂，更追溯至她对Legend翻唱《Baby, It's Cold Outside》改编歌词的不满，称其为“觉醒的烂东西”。文章将私人恩怨置于Ozzy离世及Ozzfest复办的背景下，展现遗属如何维护逝者形象。虽属娱乐新闻，却折射出名人圈中公开谴责与私人怨恨的模糊边界，值得思考。",
+    "best_quote_en": "They were the biggest pieces of shit. John Legend… you asshole, you fucking asshole!",
+    "best_quote_zh": "他们是最大的烂人。John Legend……你这个混蛋，你这个该死的混蛋！"
+  },
+  {
+    "id": 925,
+    "title": "The 12 Best Documentaries of 2026",
+    "title_zh": "2026 年最佳纪录片合集",
+    "title_en": "The 12 Best Documentaries of 2026",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "RogerEbert.com",
+    "link": "https://www.rogerebert.com/features/the-12-best-documentaries-of-2026",
+    "tags": [
+      "learn",
+      "music-arts",
+      "case-study"
+    ],
+    "tags_zh": [
+      "学习",
+      "音乐艺术",
+      "案例研究"
+    ],
+    "date": "2026-12-14",
+    "summary_en": "This feature presents a curated list of 12 standout documentaries from 2026, highlighting the genre's evolving diversity and thematic depth. It examines how films like 'Closure' and 'Seeds' use intimate storytelling to address profound human struggles—grief and systemic injustice—while 'EPiC' and 'Mary Oliver' showcase artistic dedication across music and poetry. The selection balances emotional resonance with social commentary, offering viewers both personal catharsis and critical reflection on societal structures. By focusing on underrepresented narratives and innovative formats, these documentaries redefine the genre's capacity for empathy and insight, making 2026 a pivotal year for documentary filmmaking.",
+    "summary_zh": "2026 年纪录片领域因内容深度与形式创新而异彩纷呈。从《Closure》中父亲的悲痛与疗愈，到《Seeds》里黑人农民的抗争与尊严，这些影片以私人叙事折射公共议题，以艺术探索超越时间与空间的共情。它们不仅是视听盛宴，更是对生命、社会与自然秩序的深度省思，标志着纪录片正成为连接个人与集体记忆的重要载体。",
+    "best_quote_en": "Closure is mesmerizing in its focus on Daniel’s anguish and the way it ripples out into the rest of his family and community. He throws himself into the case with the zeal of an obsessive, chasing down every lead that he comes across, spends loads of money on technology and gear that allow him to lose himself in this crusade. Sure, Marczak allows us to indulge in the forensic excitement of Daniel’s search, but all that does is implicate us in the prolonging of his grief (and, perhaps, gives us pause to consider why we hunger so much for entertainment about the suffering of others).",
+    "best_quote_zh": "Closure 在聚焦 Daniel 的痛苦以及其对家庭与社区的影响时令人震撼。他以执着的毅力投入案件，追逐每一个线索，花费巨额金钱购买设备，让自己沉浸在追寻中——这些努力虽为他带来希望，却也延缓了他的疗愈。"
+  },
+  {
+    "id": 926,
+    "title": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
+    "title_zh": "通往宇宙意识的六个阶段：19世纪精神病学家兼探险家莫里斯·巴克的超越先驱理论",
+    "title_en": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "The Marginalian",
+    "link": "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/",
+    "tags": [
+      "inspire",
+      "writing-content",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "启发",
+      "写作内容",
+      "未来预测"
+    ],
+    "date": "2026-12-12",
+    "summary_en": "Maria Popova's exploration of Maurice Bucke's 1901 masterwork reveals a fascinating intersection of psychiatry, mysticism, and evolutionary theory. Bucke's personal illumination—triggered by reading Whitman under starlit skies—produced a taxonomy of consciousness that anticipates modern neuroscience's interest in altered states. His three-tier model (simple, self, cosmic consciousness) frames transcendence not as supernatural escape but as evolutionary advancement. The six-stage progression from fear to cosmic realization mirrors both hero's journey and psychological development models. What strikes me most is Bucke's radical reframing: death as 'relative death in an infinite ocean of life' inverts our existential terror. His vision of religion dissolving into immediate, embodied spirituality—'immortality and all glory will exist in the here and now'—resonates with contemporary secular mindfulness movements. That Einstein, Maslow, and Jobs all engaged with this work suggests it bridges scientific rigor and spiritual insight in ways we're still unpacking. Bucke's own life—farm boy, near-death survivor, self-taught polymath—embodies the very evolution he theorized.",
+    "summary_zh": "波波娃深度剖析巴克1901年巨著，揭示精神医学、神秘主义与进化论的奇妙交汇。巴克因读惠特曼诗作而顿悟，构建的三层意识模型（简单、自我、宇宙意识）竟预见现代神经科学对意识状态的研究。六阶段从恐惧到宇宙实相的跃迁，既呼应英雄之旅也对应心理发展。最震撼的是他对死亡的重构：非「非生命海中的生命斑块」而是「无限生命海中的相对死亡斑点」，彻底翻转存在主义恐惧。他预言宗教将溶解为即时具身的灵性——「不朽与荣耀皆存在于当下」——与当代世俗正念运动不谋而合。爱因斯坦、马斯洛、乔布斯皆受其影响，印证此作跨越科学严谨与灵性洞见。巴克本人——农场少年、九死一生者、自学成才的博学者——即是他理论的活体现。",
+    "best_quote_en": "We are not 'patches of life scattered through an infinite sea of non-living substance' but 'specks of relative death in an infinite ocean of life.'",
+    "best_quote_zh": "我们不是「散布于无限非生命物质之海中的生命碎片」，而是「无限生命之海中的相对死亡微粒」。"
   }
 ]
