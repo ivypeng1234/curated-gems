@@ -1,126 +1,5 @@
 [
   {
-    "id": 827,
-    "title": "The Giant Thanksgiving Balloons",
-    "title_zh": "巨型感恩节气球",
-    "title_en": "The Giant Thanksgiving Balloons",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/693-the-giant-thanksgiving-balloons/",
-    "tags": [
-      "guide",
-      "design",
-      "case-study"
-    ],
-    "tags_zh": [
-      "指导",
-      "设计创意",
-      "案例研究"
-    ],
-    "date": "2026-11-24",
-    "summary_en": "This story explores the history of Macy's Thanksgiving Day Parade balloons, from their origins as live zoo animals to the iconic helium-filled rubber balloons seen today. It details the logistical challenges, safety incidents like the 1997 accident, and the volunteer experience of guiding these massive structures through New York City streets, highlighting their evolution into a cherished holiday tradition.",
-    "summary_zh": "本故事探索麦西感恩节大游行气球的历史，从最初的真实动物起源到如今标志性的氦气充填橡胶气球。它详述了后勤挑战、如1997年事故等安全事件，以及志愿者引导这些巨型结构穿越纽约街道的体验，突显它们如何演变为珍贵的节日传统。",
-    "best_quote_en": "It was more like I do not want to screw this up for everybody else.",
-    "best_quote_zh": "更多的是我不想把事情搞砸给大家"
-  },
-  {
-    "id": 828,
-    "title": "Where to begin with Fritz Lang",
-    "title_zh": "如何开始了解弗里茨·朗",
-    "title_en": "Where to begin with Fritz Lang",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/features/where-begin-with-fritz-lang",
-    "tags": [
-      "analyze",
-      "music-arts",
-      "deep-dive"
-    ],
-    "tags_zh": [
-      "分析",
-      "音乐艺术",
-      "深度分析"
-    ],
-    "date": "2026-11-23",
-    "summary_en": "This article provides a thoughtful guide for newcomers to Fritz Lang's filmography, emphasizing his distinctive approach to socially conscious cinema that prioritizes intellectual engagement over moralizing. The author highlights Lang's signature style—using ambiguous moral frameworks, psychological depth, and stylized violence—to explore 'social evils' and 'eternal problems' rather than deliver didactic messages. Key insights include Lang's Berlin period (particularly M) establishing his realist technique and thematic concerns, followed by his Hollywood era where he continued social critique through films like Fury and Hangmen Also Die. The piece argues that Scarlet Street represents an ideal entry point, demonstrating his mastery of noir's exploration of guilt, victimhood, and moral ambiguity through its portrayal of a photographer's descent into paranoia and self-destruction. Lang's work consistently challenges binary thinking by blurring lines between criminal/cop, good/evil, and victim/perpetrator, making his films particularly relevant for examining complex ethical questions like capital punishment. The article positions Lang as a filmmaker whose work remains powerfully relevant for understanding how individuals navigate systems of power and moral compromise.",
-    "summary_zh": "这篇文章为弗里茨·朗的电影新手提供了极具启发性的入门指南，突出了他超越简单道德说教的创作风格——通过含糊的道德框架、心理深度和风格化暴力来探讨社会恶和永恒课题。文章指出《M》奠定了其柏林时期的写实主义美学与主题基础，而好莱坞阶段则延续了社会批判传统，如《Fury》批判集体暴力。《斯卡ار莱特街》被推荐为最佳起点，展现了他精湛的侘寂美学与对罪恶、偏执、德国浪漫主义与心理分析的融合，其暴力呈隐晦形式迫使观众主动想象恐怖。朗作品的核心价值在于不断模糊善恶边界，将个体命运与制度性权力联系起来，使其影片对当代伦理困境（如死刑正当性）具有深刻现实意义。",
-    "best_quote_en": "messages should be conveyed by telegrams, rather than by films",
-    "best_quote_zh": "信息应通过电报传递，而非通过电影"
-  },
-  {
-    "id": 829,
-    "title": "“Rural Veterinarian” by Photographer Timur Mansurov",
-    "title_zh": "乡村兽医",
-    "title_en": "Rural Veterinarian",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "BOOOOOOOM",
-    "link": "https://www.booooooom.com/2026/11/23/rural-veterinarian-by-photographer-timur-mansurov/",
-    "tags": [
-      "analyze",
-      "ai-research"
-    ],
-    "tags_zh": [
-      "分析",
-      "AI研究"
-    ],
-    "date": "2026-11-23",
-    "summary_en": "Timur Mansurov's photographic series offers a profound visual meditation on the often-invisible labor of rural veterinarians. Through 24 striking black-and-white and color images, the project documents the intimate, challenging, and deeply human connection between practitioners and the animals they serve in remote communities. Beyond mere documentation, Mansurov captures the quiet dignity of this profession, revealing how these individuals navigate vast landscapes and limited resources to provide care. The work serves as a compelling testament to the unsung heroes of agricultural health, prompting viewers to reconsider the spatial and emotional geography of veterinary medicine. It is a powerful exploration of stewardship, isolation, and the quiet resilience found in the periphery of professional care.",
-    "summary_zh": "Timur Mansurov的摄影系列对乡村兽医这一常被忽视的劳动进行了深刻的视觉沉思。通过24张 striking 的黑白和彩色图像，该项目记录了执业者与服务的动物之间亲密、艰难且深刻的人文连接。在Mansurov的镜头下，我们看到了这些从业者在偏远社区中如何在广阔的景观和有限的资源中穿行，提供护理。这项作品是对农业健康默默无闻的英雄的有力见证，促使观众重新考虑兽医医学的空间和情感地理。它是对责任感、孤立感以及专业护理边缘地区发现的安静韧性的有力探索。",
-    "best_quote_en": "\"The camera allows me to honor the quiet work that often goes unnoticed,\" Mansurov reflects on his approach to documenting rural veterinary life.",
-    "best_quote_zh": "\"相机让我能够荣耀那些常被忽视的安静工作。\" Mansurov 对记录乡村兽医生活的态度这样反思。"
-  },
-  {
-    "id": 830,
-    "title": "100 Objects #25: Beaded Moccasin",
-    "title_zh": "100件物品中的美国历史 #25：珠饰软靴",
-    "title_en": "100 Objects #25: Beaded Moccasin",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/100-objects-025-beaded-moccasin/",
-    "tags": [
-      "update",
-      "education"
-    ],
-    "tags_zh": [
-      "动态",
-      "教育学习"
-    ],
-    "date": "2026-11-20",
-    "summary_en": "Poet Sarah Kay investigates a pair of beaded moccasins gifted to her grandmother June Suzuki, who taught at a Native American boarding school after her release from a Japanese-American internment camp during WWII. The object reveals a hidden connection between two marginalized communities and exposes a surprising family secret, illustrating how personal artifacts can illuminate broader historical injustices.",
-    "summary_zh": "诗人莎拉·凯调查了一双珠饰软靴，这是送给她祖母铃木纯的礼物。纯在二战日裔集中营获释后，在美洲原住民寄宿学校任教。这件物品揭示了两个边缘群体间隐秘的历史关联，并暴露了一个惊人的家族秘密，展示了个人文物如何照亮更广泛的历史不公。",
-    "best_quote_en": "Objects carry stories that history books often silence.",
-    "best_quote_zh": "物品承载着历史书往往沉默的故事。"
-  },
-  {
-    "id": 831,
-    "title": "“Stravaig” by Photographer James Parker",
-    "title_zh": "《Stravaig》——摄影师詹姆斯·帕克",
-    "title_en": "Stravaig by James Parker",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "source": "BOOOOOOOM",
-    "link": "https://www.booooooom.com/2026/11/20/stravaig-by-photographer-james-parker/",
-    "tags": [
-      "analyze",
-      "music-arts",
-      "design"
-    ],
-    "tags_zh": [
-      "分析",
-      "音乐艺术",
-      "设计创意"
-    ],
-    "date": "2026-11-20",
-    "summary_en": "This portfolio piece 'Stravaig' by photographer James Parker represents a curated collection of striking visual narratives rather than a traditional article with explicit textual content. The work showcases Parker's artistic vision through a series of 18 professionally captured photographs, each presented with consistent high-quality composition and aesthetic sensibility. The images appear to explore themes of human presence, spatial relationships, and environmental interaction through carefully framed perspectives. As a visual portfolio rather than analytical content, its primary value lies in inspiring creative thought and demonstrating technical mastery in photography. The work invites viewers to engage in visual analysis and emotional interpretation, making it particularly valuable for photography enthusiasts, art students, and creative professionals seeking inspiration. The consistent aesthetic across the collection suggests a deliberate exploration of visual storytelling techniques and compositional strategies.",
-    "summary_zh": "「Stravaig」是摄影师詹姆斯·帕克的一个视觉作品集，而非文章。通过18张精心构图的高质量照片，它展现了人与环境的关系、空间感知和视觉叙事。这套作品对摄影爱好者、艺术学生和创意专业人士极具启发价值，强调通过构图和光影进行视觉表达的探索。其价值在于激发观众的视觉分析与情感共鸣，而非提供文字叙事。",
-    "best_quote_en": "This work is about creating moments that feel both intimate and universal, capturing the quiet poetry of everyday existence through the lens.",
-    "best_quote_zh": "这些作品旨在捕捉既亲密又普遍的时刻，通过镜头展现日常存在的静谧诗意。"
-  },
-  {
     "id": 832,
     "title": "Life is Short",
     "title_zh": "人生苦短",
@@ -2530,5 +2409,130 @@
     "summary_zh": "波波娃深度剖析巴克1901年巨著，揭示精神医学、神秘主义与进化论的奇妙交汇。巴克因读惠特曼诗作而顿悟，构建的三层意识模型（简单、自我、宇宙意识）竟预见现代神经科学对意识状态的研究。六阶段从恐惧到宇宙实相的跃迁，既呼应英雄之旅也对应心理发展。最震撼的是他对死亡的重构：非「非生命海中的生命斑块」而是「无限生命海中的相对死亡斑点」，彻底翻转存在主义恐惧。他预言宗教将溶解为即时具身的灵性——「不朽与荣耀皆存在于当下」——与当代世俗正念运动不谋而合。爱因斯坦、马斯洛、乔布斯皆受其影响，印证此作跨越科学严谨与灵性洞见。巴克本人——农场少年、九死一生者、自学成才的博学者——即是他理论的活体现。",
     "best_quote_en": "We are not 'patches of life scattered through an infinite sea of non-living substance' but 'specks of relative death in an infinite ocean of life.'",
     "best_quote_zh": "我们不是「散布于无限非生命物质之海中的生命碎片」，而是「无限生命之海中的相对死亡微粒」。"
+  },
+  {
+    "id": 927,
+    "title": "Ferry Tales",
+    "title_zh": "渡轮故事",
+    "title_en": "Ferry Tales",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "99% Invisible",
+    "link": "https://99percentinvisible.org/episode/696-ferry-tales/",
+    "tags": [
+      "solve",
+      "writing-content",
+      "case-study"
+    ],
+    "tags_zh": [
+      "解决",
+      "写作内容",
+      "案例研究"
+    ],
+    "date": "2026-12-15",
+    "summary_en": "This 99% Invisible episode presents two compelling stories about ferries as elegant solutions to complex transportation challenges. From Oakland's dangerous pedestrian walkway rescued by a tiny ferry ride, to a legendary overnight Caribbean ferry serving as a vital lifeline between sister islands, the content explores how water-based transit solves seemingly intractable urban and geographic problems. The narratives highlight the intersection of infrastructure design, community needs, and creative problem-solving. Beyond the specific ferry examples, the episode invites reflection on how overlooked or unconventional solutions can address pressing mobility issues. The storytelling approach, blending personal narrative with urban design insight, exemplifies 99% Invisible's signature style of revealing the hidden thought behind everyday systems.",
+    "summary_zh": "这期99% Invisible节目通过两个渡轮故事，探讨了水路交通如何成为解决复杂运输难题的巧妙方案。从奥克兰危险人行步道被微型渡轮拯救，到加勒比海传奇过夜渡轮成为姐妹岛屿的生命线，内容展现了基础设施设计与社区需求的交汇。这些叙述超越了具体的渡轮案例，引发人们对被忽视或非传统解决方案如何应对紧迫移动性问题的思考。节目将个人叙事与城市设计洞察相结合，体现了99% Invisible揭示日常系统背后隐藏思考的标志性风格。",
+    "best_quote_en": "those sensible, delightful solutions to some of the world's thorniest transportation puzzles",
+    "best_quote_zh": "那些解决世界上最棘手运输难题的明智而令人愉悦的方案"
+  },
+  {
+    "id": 928,
+    "title": "“Poetry is the opposite of fascism”: Los Javis on La bola negra",
+    "title_zh": "“诗歌是法西斯主义的对立面”：洛哈维斯谈《黑球》",
+    "title_en": "“Poetry is the opposite of fascism”: Los Javis on La bola negra",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/sight-and-sound/interviews/poetry-opposite-fascism-los-javis-la-bola-negra",
+    "tags": [
+      "update",
+      "music-arts",
+      "writing-content",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "动态",
+      "音乐艺术",
+      "写作内容",
+      "未来预测"
+    ],
+    "date": "2026-12-14",
+    "summary_en": "Directors Javier Ambrossi and Javier Calvo, known as Los Javis, discuss their audacious queer melodrama La bola negra. Spanning three eras of Spanish history, the film draws on an unfinished Lorca play to explore forbidden desire, multigenerational trauma, and the legacy of the Civil War. In this interview, they reflect on poetry, fascism, Catholicism, inheritance, and their creative partnership.",
+    "summary_zh": "导演哈维尔·安布罗西和哈维尔·卡尔沃（即洛哈维斯）讨论他们大胆的酷儿情色剧《黑球》。影片横跨西班牙历史三个时期，以洛尔卡未完成的剧本为蓝本，探讨禁忌欲望、跨代创伤及内战遗产。他们在采访中谈及诗歌、法西斯主义、天主教、遗产与创作伙伴关系。",
+    "best_quote_en": "Poetry is the opposite of fascism.",
+    "best_quote_zh": "诗歌是法西斯主义的对立面。"
+  },
+  {
+    "id": 929,
+    "title": "Illustrator Spotlight: Celine Ka Wing Lau",
+    "title_zh": "插画师聚光灯：Celine Ka Wing Lau",
+    "title_en": "Illustrator Spotlight: Celine Ka Wing Lau",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "BOOOOOOOM",
+    "link": "https://www.booooooom.com/2026/12/14/illustrator-spotlight-celine-ka-wing-lau/",
+    "tags": [
+      "update",
+      "design",
+      "deep-dive"
+    ],
+    "tags_zh": [
+      "动态",
+      "设计创意",
+      "深度分析"
+    ],
+    "date": "2026-12-14",
+    "summary_en": "Celine Ka Wing Lau's portfolio presents a compelling study in visual storytelling through illustration. The collection reveals a distinctive artistic voice that balances technical precision with emotional resonance. Each piece functions as both standalone artwork and narrative fragment, suggesting a deliberate approach to composition and mood. The work demonstrates particular strength in character design and environmental atmosphere, with a color palette that feels both intentional and expressive. What emerges is not merely a gallery of images but a cohesive artistic practice that rewards close observation. For fellow illustrators and visual artists, Lau's work offers valuable insights into developing a personal visual language while maintaining technical versatility across diverse subject matter.",
+    "summary_zh": "Celine Ka Wing Lau的作品集展现了通过插画进行视觉叙事的引人入胜的研究。该系列揭示了独特的艺术声音，平衡了技术精确性与情感共鸣。每件作品既作为独立艺术品，也作为叙事片段，暗示了对构图和情绪的刻意处理。作品在人物设计和环境氛围方面表现出 particular 的优势，色彩调色板既刻意为之又富有表现力。浮现出的不仅是图像画廊，而是一种值得仔细观察的连贯艺术实践。对于同行插画师和视觉艺术家而言，Lau的作品提供了关于发展个人视觉语言同时保持跨主题技术多功能性的宝贵见解。",
+    "best_quote_en": "\"Illustration is about finding the story in the image and the image in the story,\" reflects Lau's approach to visual narrative.",
+    "best_quote_zh": "\"插画就是在图像中寻找故事，在故事中寻找图像\"——反映了Lau对视觉叙事的处理方式。"
+  },
+  {
+    "id": 930,
+    "title": "100 Objects #28: Original Johnny Appleseed Tree",
+    "title_zh": "100 Objects #28: 原始的约翰尼苹果种子树",
+    "title_en": "100 Objects #28: Original Johnny Appleseed Tree",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "99% Invisible",
+    "link": "https://99percentinvisible.org/episode/100-objects-028-original-johnny-appleseed-tree/",
+    "tags": [
+      "analyze",
+      "ai-research"
+    ],
+    "tags_zh": [
+      "分析",
+      "AI研究"
+    ],
+    "date": "2026-12-11",
+    "summary_en": "This episode of 99% Invisible reveals the surprising humanity behind the Johnny Appleseed myth, uncovering a real man whose motivations were far stranger than the folklore suggests. Rather than simple philanthropy, the narrative exposes the complex, profit-driven motives of John Chapman, who strategically planted orchards to claim land under early American homesteading laws. The story serves as a fascinating case study in how historical myths are constructed and the often pragmatic realities hidden beneath romanticized narratives. It challenges listeners to question the gap between popular legend and documented history, offering a nuanced look at how individual actions can become enshrined in national folklore.",
+    "summary_zh": "这一集99% Invisible揭穿了约翰尼苹果种子背后的人性真相，挖出了一个真实人物，他的动机比流传的民间传说要复杂得多。约翰·查普曼并非单纯的慈善家，而是精明地种植果园以争取土地，这得益于早期美国的宅地法。这个故事是一个引人入胜的案例研究，探讨历史神话是如何被构建的，以及隐藏在浪漫叙事背下的往往是实际利益。它挑战听众去质疑流行传说与记录之间的差距，提供了一个细致入微的视角，看个人行为如何成为国家民间传说的一部分。",
+    "best_quote_en": "\"The only way to make sense out of change is to plunge into it, move with it, and join the dance.\"",
+    "best_quote_zh": "\"改变的唯一意义在于投入其中，随之而动，加入这场舞蹈。\""
+  },
+  {
+    "id": 931,
+    "title": "Tutu: Engaging documentary portrait of anti-apartheid activist Desmond Tutu",
+    "title_zh": "图图：反种族隔离活动家德斯蒙德·图图的引人入胜的纪录片肖像",
+    "title_en": "Tutu: Engaging documentary portrait of anti-apartheid activist Desmond Tutu",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/sight-and-sound/reviews/tutu-engaging-documentary-portrait-anti-apartheid-activist-desmond-tutu",
+    "tags": [
+      "update",
+      "music-arts",
+      "cybersecurity"
+    ],
+    "tags_zh": [
+      "动态",
+      "音乐艺术",
+      "网络安全"
+    ],
+    "date": "2026-12-14",
+    "summary_en": "Sam Pollard's documentary Tutu draws on rich archive footage and interviews to explore Archbishop Desmond Tutu's life and role in uniting post-apartheid South Africa. The film balances intimate family moments with his confrontations against political leaders, examining the personal costs of his activism. Through stories from his wife and comrades, it portrays Tutu as both a mischievous jester and an uncompromising figure. The documentary highlights his internal conflicts, vulnerability, and philosophy of peace without passivity, culminating in his emotional leadership of the Truth and Reconciliation Commission.",
+    "summary_zh": "萨姆·波拉德的纪录片《图图》利用丰富的档案影像和访谈，探讨德斯蒙德·图图大主教的生平及其在团结后种族隔离南非中的作用。影片在家庭温馨时刻与他与政界领袖的对抗之间取得平衡，审视其活动主义的个人代价。通过其妻子和战友的故事，将图图描绘为既是调皮的小丑，也是妥协的人物。纪录片突显了他的内心冲突、脆弱性以及非被动的和平哲学，最终体现在他领导真相与和解委员会时的情感时刻。",
+    "best_quote_en": "I am a man of peace, not passivity.",
+    "best_quote_zh": "我是一个和平的人，而不是消极的人。"
   }
 ]
