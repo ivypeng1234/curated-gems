@@ -1,130 +1,5 @@
 [
   {
-    "id": 832,
-    "title": "Life is Short",
-    "title_zh": "人生苦短",
-    "title_en": "Life is Short",
-    "model_used": "baidu/ernie-5.5-flash-preview:free",
-    "translation_model_used": null,
-    "source": "Paul Graham",
-    "link": "http://www.paulgraham.com/vb.html",
-    "tags": [
-      "solve",
-      "general",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "解决",
-      "general",
-      "未来预测"
-    ],
-    "date": "2026-11-25",
-    "summary_en": "Paul Graham’s essay turns a familiar cliché into a practical ethic. By using his children to convert time into countable units—fifty-two weekends, eight Christmases—he makes finitude feel concrete rather than abstract. The insight is not merely that life is short, but that shortness becomes actionable when we identify what is “bullshit”: meetings, status games, online fights, and addictive distractions that trick us into surrendering attention. What impresses me is the essay’s refusal to moralize; it treats avoidance as a design problem, requiring conscious choices about employers, customers, and habits. The most moving section links regret to unlived possibilities, especially after his mother’s death, suggesting that presence is not passive but a form of respect. Ultimately, the piece is a compact philosophy of attention: prune the fake, do not postpone what matters, and savor ordinary moments before they disappear. It also warns that technological progress will make distraction more potent, demanding deliberate resistance.",
-    "summary_zh": "这篇文章把“人生苦短”从感慨变成一种生活策略。作者用孩子的周末和圣诞节把时间量化，让人意识到真正有限的是可经历的次数。他主张无情剔除无意义的会议、争执和网络消耗，并把注意力投向值得的人和事。最打动我的是，他把遗憾理解为未充分活过的可能，提醒我们不要等待。生命的意义不在宏大，而在专注与珍惜。这种清醒让人更主动地选择生活，并珍惜当下。",
-    "best_quote_en": "Relentlessly prune bullshit, don't wait to do things that matter, and savor the time you have.",
-    "best_quote_zh": "无情地清除无意义之事，不要拖延真正重要的事，珍惜所拥有的时间。"
-  },
-  {
-    "id": 833,
-    "title": "The Tim Ferriss Show Transcripts: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading (#890)",
-    "title_zh": "特伦特·费尔里斯秀转录稿：在快速变革时代，非对称投注、效率优于效率、身份多元化以及我最常重读的书籍（第890期）",
-    "title_en": "The Tim Ferriss Show Transcripts: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading (#890)",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Tim Ferriss",
-    "link": "https://tim.blog/2026/11/21/timeless-principles-transcript/",
-    "tags": [
-      "solve",
-      "writing-content"
-    ],
-    "tags_zh": [
-      "解决",
-      "写作内容"
-    ],
-    "date": "2026-11-21",
-    "summary_en": "This episode of The Tim Ferriss Show features Tim Ferriss in conversation with Zuhairah Washington, offering timeless principles for navigating rapid societal and technological change. Ferriss applies the 80/20 framework from The 4-Hour Workweek to business strategy, emphasizing definition, elimination, and automation to achieve liberation. Key insights include focusing on high-impact customers (the 'critical few'), automating supply chain processes, and using tools like Dreamlining to define target monthly income. He stresses that AI amplifies both productivity and meaningless work, requiring deliberate focus on enduring values. The discussion highlights identity diversification, rereading foundational books like The Effective Executive, and the importance of building robust systems through mini-retirements. While the content is broadly applicable beyond real estate, its core value lies in actionable systems thinking for personal and professional resilience in volatile times.",
-    "summary_zh": "特伦特·费尔里斯在与扎胡拉·华盛顿的对话中强调，在快速变革时代，通过定义人生目标、消除低价值任务、自动化供应链流程，实现系统性解放。他以80/20原则为核心，指出应专注于高价值客户而非低效工作，借助'Dreamlining'明确财务目标，并警惕AI放大无意义劳动的风险。节目提供身份多元化、重读经典管理著作等永恒原则，为跨领域用户提供构建韧性系统的实用框架，超越了房地产话题的局限性。",
-    "best_quote_en": "Doing the right things matters a lot more than doing things well.",
-    "best_quote_zh": "做对的事比做得好更重要。"
-  },
-  {
-    "id": 834,
-    "title": "实测豆包小豆：眼里有活儿，还得心里有数",
-    "title_zh": "实测豆包小豆：眼里有活儿，还得心里有数",
-    "title_en": "Field Test of ByteDance's Dou Bao Xiaodou: Eyes Have Life, But Mind Must Keep Count",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "虎嗅",
-    "link": "https://www.huxiu.com/article/4908449.html?f=rss",
-    "tags": [
-      "update",
-      "writing-content",
-      "design"
-    ],
-    "tags_zh": [
-      "动态",
-      "写作内容",
-      "设计创意"
-    ],
-    "date": "2026-11-25",
-    "summary_en": "This field test of ByteDance's new Personal Agent 'Xiaodou' reveals significant potential alongside notable limitations. While Xiaodou demonstrates impressive cross-platform task automation through its extensive plugin ecosystem (including third-party services like Alipay, DingTalk, and GitHub) and proactive 'active vision' capabilities, its core challenge lies in information overload and lack of contextual judgment. The review shows Xiaodou excels at simple, well-defined tasks like price monitoring and automated reminders, but struggles with complex, multi-step processes requiring human-like adaptability (e.g., restaurant reservations when phone lines are busy). Crucially, Xiaodou's strength in gathering user context from Dou Bao creates a privacy paradox - it knows more than users intend. The analysis concludes that while Xiaodou represents a significant leap in AI agent functionality, its current implementation makes it less convenient than dedicated apps for most daily tasks, suggesting Personal Agents remain more viable in markets with weaker digital service ecosystems than China's highly developed internet landscape.",
-    "summary_zh": "这篇实测豆包小豆的文章揭示了AI个人助理的巨大潜力与现实局限。小豆凭借跨平台插件生态（覆盖阿里、腾讯、字节系等）和主动式「眼里有活儿」的特性，在价格监测、任务提醒等场景表现不俗，但核心痛点在于信息过载和缺乏情境判断——比如在餐厅电话无法接通时仍尝试代拨，或直接推送高价商品导致用户损失。更关键的是隐私争议：小豆通过豆包账号同步用户数据，甚至发现了用户极度私密的出行计划。文章指出，中国用户已习惯用美团、抖音等专业App解决此类场景，小豆的便捷性被其信息混乱和逻辑局限所抵消。尽管字节给予充足资源扶持，但小豆距离成为「非用不可」仍有较大距离，Personal Agent赛道在中国市场的适配性受多重挑战限制。",
-    "best_quote_en": "It's like a capable, enthusiastic but boundary-less junior colleague who needs human understanding and tolerance.",
-    "best_quote_zh": "它就像一个有能力、有热情、却又缺乏边界感的职场新人，格外需要人类的理解和包容。"
-  },
-  {
-    "id": 835,
-    "title": "父辈之外的人生",
-    "title_zh": "父辈之外的人生",
-    "title_en": "Life Beyond the Generations",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "三联生活周刊",
-    "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E7%88%B6%E8%BE%88%E4%B9%8B%E5%A4%96%E7%9A%84%E4%BA%BA%E7%94%9F",
-    "tags": [
-      "inspire",
-      "education",
-      "case-study"
-    ],
-    "tags_zh": [
-      "启发",
-      "教育学习",
-      "案例研究"
-    ],
-    "date": "2026-11-25",
-    "summary_en": "This article explores the lives of two educators in rural Guizhou, Pan Deming and Principal Yang Suibo, who returned home after working in Guangdong. It examines how economic shifts, improved transportation, and educational reforms are reshaping rural youth's aspirations, challenging the traditional path of leaving home to work, and advocating for expanded horizons beyond parental expectations.",
-    "summary_zh": "文章探讨了贵州两位教育工作者潘德标和阳速波的经历，他们返回家乡后见证了交通便利与教育改革如何改变农村青年的职业选择，打破传父辈留工的固定模式，拓宽了留守儿童和乡村学生的未来可能性。",
-    "best_quote_en": "The railway opened, but children's imagination remained stuck in old patterns.",
-    "best_quote_zh": "路修通了，孩子们对未来的想象仍在旧模式里打转。"
-  },
-  {
-    "id": 836,
-    "title": "The Refragmentation",
-    "title_zh": "碎片化现象",
-    "title_en": "The Refragmentation",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Paul Graham",
-    "link": "http://www.paulgraham.com/re.html",
-    "tags": [
-      "solve",
-      "leadership",
-      "startup-strategy",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "解决",
-      "领导管理",
-      "创业策略",
-      "未来预测"
-    ],
-    "date": "2026-11-25",
-    "summary_en": "The article argues that recent societal fragmentation—political polarization, cultural homogeneity in 'happy cities,' and rising inequality—is not driven by forces pulling people apart but by the erosion of unifying forces from mid-20th century America, particularly World War II and large national corporations. WWII created temporary economic and social cohesion through wage controls, high taxes on top earners, and mass mobilization, while large corporations fostered uniformity in work culture and consumer choices. The author suggests this era of 'the big, national corporation' created an artificial middle ground that is now collapsing, with modern fragmentation emerging as the system reverts to pre-war diversity. The piece frames contemporary trends as a re-fragmentation rather than new fragmentation, noting global trends toward less fragmentation while the US experiences unique disintegration.",
-    "summary_zh": "文章认为当代碎片化（政治极化、城市同质化、经济不平等）并非由外部力量导致，而是因消解了二战及大企业带来的短暂统一力量。二战通过 wage controls、高税率及大规模动员实现经济与社会均等化，而大企业则通过标准化工作文化与消费选择维持统一。作者指出当代碎片化是系统回归多元化而非新碎片化，全球趋势更趋向融合，而美国因特殊历史背景正经历独特解体。",
-    "best_quote_en": "The forces that pushed us together were an anomaly, a one-time combination of circumstances unlikely to be repeated.",
-    "best_quote_zh": "推动我们走向一致的力量是罕见的偶然现象，不太可能重复出现。"
-  },
-  {
     "id": 837,
     "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
     "title_zh": "新实验拓展了对“超轻”暗物质的搜寻",
@@ -2534,5 +2409,130 @@
     "summary_zh": "萨姆·波拉德的纪录片《图图》利用丰富的档案影像和访谈，探讨德斯蒙德·图图大主教的生平及其在团结后种族隔离南非中的作用。影片在家庭温馨时刻与他与政界领袖的对抗之间取得平衡，审视其活动主义的个人代价。通过其妻子和战友的故事，将图图描绘为既是调皮的小丑，也是妥协的人物。纪录片突显了他的内心冲突、脆弱性以及非被动的和平哲学，最终体现在他领导真相与和解委员会时的情感时刻。",
     "best_quote_en": "I am a man of peace, not passivity.",
     "best_quote_zh": "我是一个和平的人，而不是消极的人。"
+  },
+  {
+    "id": 932,
+    "title": "What Microsoft Is this the Altair Basic of?",
+    "title_zh": "微软是什么的Altair Basic？",
+    "title_en": "What Microsoft Is this the Altair Basic of?",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/altair.html",
+    "tags": [
+      "learn",
+      "startup-strategy"
+    ],
+    "tags_zh": [
+      "学习",
+      "创业策略"
+    ],
+    "date": "2026-12-16",
+    "summary_en": "Paul Graham challenges readers to reconsider seemingly insignificant startup ideas through a powerful mental model: asking what future giant a modest beginning might become. Using historical examples like Microsoft's Altair Basic interpreter and Facebook's early social network, Graham demonstrates how transformative companies often appear trivial or even ridiculous at inception. The core insight centers on founders 'living in the future' and sensing missing pieces before they can articulate them. This framework shifts evaluation from immediate impressiveness to latent potential, encouraging both investors and founders to trust instinct over conventional wisdom while acknowledging the unpredictable scale of eventual success.",
+    "summary_zh": "保罗·格雷厄姆通过一个强大的思维模型挑战读者重新审视看似微不足道的创业点子：问问这个初始版本可能成长为哪家未来的巨头。通过微软Altair Basic解释器和早期Facebook等历史案例，格雷厄姆展示了颠覆性公司往往在起步阶段显得平庸甚至可笑。核心洞察在于创始人“生活在未来中”，能在无法清晰表达之前就感知到缺失的部分。这个框架将评估标准从眼前的惊艳转向潜在潜力，鼓励投资者和创始人信任直觉而非常规智慧，同时承认最终成功规模的不可预测性。",
+    "best_quote_en": "When I encounter a startup with a lame-sounding idea, I ask 'What Microsoft is this the Altair Basic of?'",
+    "best_quote_zh": "当我遇到一个听起来很 lame 的创业点子时，我会问：‘这是哪家微软的Altair Basic？’"
+  },
+  {
+    "id": 933,
+    "title": "赌场搬到华尔街？NBA球队被做成期货，甚至会有ETF",
+    "title_zh": "赌场搬到华尔街？NBA球队被做成期货，甚至会有ETF",
+    "title_en": "Casino moves to Wall Street? NBA teams become futures, even ETFs",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "虎嗅",
+    "link": "https://www.huxiu.com/article/4914115.html?f=rss",
+    "tags": [
+      "learn",
+      "science",
+      "economics",
+      "data-driven"
+    ],
+    "tags_zh": [
+      "学习",
+      "科学研究",
+      "经济金融",
+      "数据驱动"
+    ],
+    "date": "2026-12-16",
+    "summary_en": "This analysis examines the transition of fantasy sports mechanics into real-world financial instruments, specifically NBA team performance indices now traded as futures contracts on the CME Group. The article highlights how real-time game data is converted into quantifiable indices, enabling betting on team performance through standardized futures contracts with varying contract sizes. A notable case study shows the San Antonio Spurs' index rising from 9235 to 9327 points after a win against Cleveland, driven by specific performance metrics. The piece also explores the emerging ETF market, with LeagueShares filing for NBA team ETFs, and innovative hedging strategies like those used by The Jeffrey bar, which used Kalshi contracts to offset potential losses from Knicks wins. While trading volumes remain low (only 2 NBA futures contracts traded on day one), the convergence of prediction markets, traditional exchanges, and index development signals growing institutional interest in sports as an asset class. Experts suggest these tools serve risk management needs for businesses exposed to sports outcomes, though regulatory questions persist about blurring lines between investment and gambling.",
+    "summary_zh": "本文深度剖析了从幻想体育游戏到现实金融产品的演进，特别是NBA球队表现指数期货在芝商所上市的实例。数据显示马刺队因比赛表现指数从9235点涨至9327点，而小型企业如The Jeffrey酒吧通过Kalshi合约成功对冲因尼克斯胜球导致的营业损失，体现了体育成绩对商业的直接经济影响。尽管目前交易量微小（NBA首日仅2份微型合约成交），但随着LeagueShares推进NBA ETF注册及Kalshi与标普共同开发指数，机构投资者正将体育表现视为新的风险对冲标的。专家指出，这类产品为体育产业中暴露于赛场不确定性的参与者提供了精准的资金效率工具，虽仍需时间完善机制，但已初步实现将体育数据转化为可交易金融商品的目标。",
+    "best_quote_en": "As Udesh Jha of Kalshi noted, 'across any market—commodities, agriculture, forex—the financial market has always played a role in price discovery and risk transfer. The sports industry now attracts substantial investment from PE, institutions, and enterprises, creating demand for reliable hedging tools.'",
+    "best_quote_zh": "芝商所与标普将为NBA 30支球队分别编制两种指数，一种为隐含实力指数，呈现每场比赛实际表现与赛前预期之间的差距；一种为实力信号指数，关注整个赛季，持续记录球队表现的变化。"
+  },
+  {
+    "id": 934,
+    "title": "第一次来中国的老外，也想自己出门逛逛",
+    "title_zh": "第一次来中国的老外，也想自己出门逛逛",
+    "title_en": "Foreigners visiting China for the first time also want to explore on their own",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "三联生活周刊",
+    "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%9D%A5%E4%B8%AD%E5%9B%BD%E7%9A%84%E8%80%81%E5%A4%96%EF%BC%8C%E4%B9%9F%E6%83%B3%E8%87%AA%E5%B7%B1%E5%87%BA%E9%97%A8%E9%80%9B%E9%80%9B",
+    "tags": [
+      "guide",
+      "design"
+    ],
+    "tags_zh": [
+      "指导",
+      "设计创意"
+    ],
+    "date": "2026-12-16",
+    "summary_en": "This article explores how foreign visitors in China, particularly first-time travelers, are adapting to the country's ubiquitous mobile payment system through the Nihao China App. It highlights the contrast between payment methods in travelers' home countries versus China, where QR code scanning has become the norm. The piece features testimonials from international visitors including a Saudi student in Hainan, a Mexican tourist, and a Russian travel agent, all of whom describe the convenience of using the app for payments, travel bookings, and accessing local services. The article emphasizes how the app serves as an onboarding tool for foreigners, enabling them to navigate China's digital economy with minimal friction, particularly through features like binding foreign bank cards or using a travel wallet. With recent expansions to visa-free access for more countries, the app represents a critical gateway for international visitors to fully engage with China's modern infrastructure.",
+    "summary_zh": "这篇文章深刻剖析了外国游客在华首次体验中国移动支付的真实场景，尤其是Nihao China App作为数字桥梁的关键作用。文中通过沙特留学生、墨西哥游客、俄罗斯旅行商等异国客人的真实诉求，展现了从携带现金到完全依赖手机扫码的转变过程。特别值得注意的是，App不仅解决了绑卡难题，还整合了交通、购物等场景，让外国人真正实现'只带手机'的便捷出行。随着更多国家加入免签政策，这不仅是支付工具的升级，更是中国数字服务向全球开放的重要标志，标志着中国正在构建更具包容性的现代化旅游生态。",
+    "best_quote_en": "如果说移动支付是中国带给全球的“一大奇迹”，那么从某种程度上，Nihao China App就是老外接触这一场景的第一个契机。",
+    "best_quote_zh": "如果说移动支付是中国带给全球的“一大奇迹”，那么从某种程度上，Nihao China App就是老外接触这一场景的第一个契机。"
+  },
+  {
+    "id": 935,
+    "title": "The Ronco Principle",
+    "title_zh": "罗恩科原则",
+    "title_en": "The Ronco Principle",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/ronco.html",
+    "tags": [
+      "inspire",
+      "startup-strategy",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "启发",
+      "创业策略",
+      "未来预测"
+    ],
+    "date": "2026-12-16",
+    "summary_en": "Paul Graham examines Ron Conway's extraordinary success as Silicon Valley's most prolific investor, revealing that his benevolence is not incidental but foundational to his power. The essay argues that in increasingly transparent and unpredictable environments, reputation becomes impossible to fake—being good is cheaper than seeming good. Conway's referral-driven deal flow demonstrates how genuine integrity compounds into competitive advantage. Graham identifies a broader societal shift toward environments where authenticity outperforms strategic image management, suggesting this principle extends far beyond startup investing into most domains of human interaction.",
+    "summary_zh": "保罗·格雷厄姆通过罗恩·康威的案例揭示了一个深刻的商业洞察：在透明度和不可预测性增强的环境中，真正的善良比精心打造的善良形象更具竞争优势。康威的成功并非源于策略性的形象管理，而是源于真诚的正直。这篇文章让人思考，在高度互联的世界里，诚信不再仅仅是道德选择，而是一种稀缺的战略资产。这一原则远超创投领域，适用于几乎所有人际互动领域。",
+    "best_quote_en": "In a sufficiently connected and unpredictable world, you can't seem good without being good.",
+    "best_quote_zh": "在足够连接且充满不可预测性的世界里，你不能在不真正善良的情况下，看起来是善良的。"
+  },
+  {
+    "id": 936,
+    "title": "Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap (#892)",
+    "title_zh": "Jason Fried — 反对规划、漂浮而非刻苦、21天不抱怨以及如何逃脱鉴赏家陷阱 (#892)",
+    "title_en": "Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap (#892)",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "Tim Ferriss",
+    "link": "https://tim.blog/2026/12/03/jason-fried-2/",
+    "tags": [
+      "solve",
+      "ai-research",
+      "programming",
+      "beginner-friendly"
+    ],
+    "tags_zh": [
+      "解决",
+      "AI研究",
+      "编程开发",
+      "新手友好"
+    ],
+    "date": "2026-12-03",
+    "summary_en": "Jason Fried challenges conventional wisdom about productivity and business growth, arguing against over-planning, the glorification of grinding, and the trap of endless refinement for its own sake. Drawing from his experience building 37signals into a influential yet deliberately small software business, Fried advocates for \"gliding\" over grinding, embracing constraints as creative catalysts, and the transformative power of intentional silence through 21 days without complaining. He critiques the connoisseur trap—the endless pursuit of perfection that paralyzes action—and offers a refreshingly pragmatic framework for building sustainable businesses and lives. The conversation traverses topics from the philosophy of minimal planning to the practical benefits of constraint, ultimately suggesting that true innovation emerges not from relentless effort but from deliberate restraint and clear thinking.",
+    "summary_zh": "Jason Fried挑战关于生产力和业务增长的传统智慧，反对过度规划、刻苦劳作的崇拜，以及为了而进行的无尽完善。基于他将37signals建成一家影响力巨大却刻意保持小规模的软件公司的经验，Fried主张\"漂浮\"而非\"刻苦拼搏\"，将约束视为创意的催化剂，并通过21天不抱怨这一仪式拥抱有意识的沉默。他批评鉴赏家陷阱——那种为了完美而无法行动的永恒追求——并提供了一个切实可行的框架，用于建设可持续的业务和生活。对话涵盖了从最小化规划哲学到约束实际利益的各个话题，最终表明真正的创新并非源于不懈的努力，而是源于有意识的克制和清晰的思考。",
+    "best_quote_en": "\"The opposite of grinding isn't lying down. The opposite of grinding is gliding.\"",
+    "best_quote_zh": "\"刻苦拼搠的对立面不是躺下。刻苦拼搠的对立面是漂浮.\""
   }
 ]
