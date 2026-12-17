@@ -1,140 +1,5 @@
 [
   {
-    "id": 837,
-    "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-    "title_zh": "新实验拓展了对“超轻”暗物质的搜寻",
-    "title_en": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-    "model_used": "inclusionai/ling-3.2-flash:free",
-    "translation_model_used": null,
-    "source": "Quanta Magazine",
-    "link": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
-    "tags": [
-      "analyze",
-      "science",
-      "writing-content",
-      "data-driven"
-    ],
-    "tags_zh": [
-      "分析",
-      "科学研究",
-      "写作内容",
-      "数据驱动"
-    ],
-    "date": "2026-11-25",
-    "summary_en": "As the WIMP era wanes under a pile of null results, physicists are pivoting toward ultralight dark matter candidates like axions, deploying an astonishingly creative arsenal of experiments. From modified haloscopes and 'light shining through walls' setups to nuclear clocks, atom interferometers, and levitating magnets, researchers are treating Earth itself as a detector. The article captures a field at a crossroads: either one of these ingenious approaches will crack open a dark sector, or physics must confront even stranger possibilities like primordial black holes. What fascinates me is the shift from brute-force detection to wave-like sensing—dark matter as a cosmic tide rather than a particle bullet. It's a reminder that when nature hides its secrets, ingenuity must fill the gap.",
-    "summary_zh": "随着WIMP粒子在一次次零结果中黯然退场，物理学家正转向轴子等超轻暗物质候选者，用核钟、原子干涉仪、磁悬浮等极具想象力的实验将地球本身变成探测器。文章捕捉到了一个领域的十字路口：要么这些巧妙的设计揭开暗物质的面纱，要么我们不得不面对原初黑洞等更奇异的可能。最令我着迷的是从“粒子子弹”到“宇宙潮汐”的范式转变——当自然隐藏秘密时，智慧必须填补空白。",
-    "best_quote_en": "It’s possible that … there’s a whole other world out there that is not, at the moment, visible to us.",
-    "best_quote_zh": "有可能……那里存在着一个全新的世界，目前对我们来说是不可见的。"
-  },
-  {
-    "id": 838,
-    "title": "Lina Ghotmeh: archaeology of the future",
-    "title_zh": "琳娜·格霍梅：未来的考古学",
-    "title_en": "Lina Ghotmeh: archaeology of the future",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Aeon",
-    "link": "https://aeon.co/videos/a-lebanese-architects-mission-to-build-structures-that-heal",
-    "tags": [
-      "inspire",
-      "design",
-      "programming",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "启发",
-      "设计创意",
-      "编程开发",
-      "未来预测"
-    ],
-    "date": "2026-11-26",
-    "summary_en": "Lina Ghotmeh’s work exemplifies a rare architectural philosophy where memory and materiality intertwine to shape future spaces. By repurposing a Soviet airfield into the Estonian National Museum and weaving greenery into Beirut’s Stone Garden, she demonstrates how built forms can honor trauma while projecting optimism. The documentary’s deconstruction reveals that her designs are not merely aesthetic decisions but scholarly inquiries into how history informs spatial experience. This approach challenges conventional modernist narratives that prioritize novelty over context, suggesting instead a ‘archaeology of the future’ that excavates past layers to construct resilient, socially resonant environments. For practitioners, the film offers a compelling case study in context‑driven design, illustrating how material choices and spatial interventions can mediate collective memory. Moreover, Ghotmeh’s integration of cultural narratives into large‑scale public projects signals a broader shift toward purpose‑led architecture that balances scholarly rigor with experiential empathy. Her work invites architects worldwide to re‑imagine sites as living archives, fostering design that is both historically informed and forward‑looking.",
-    "summary_zh": "琳娜·格霍梅的建筑作品将历史记忆与材料理性有机融合，如改造苏联机场的爱沙尼亚国家博物馆与贝鲁特石园公寓，展现出在伤痕中保留记忆、面向未来的设计智慧。影片剖析她的方法论，凸显历史与环境同等重要，提供了兼具学术深度与实践启示的案例，提醒设计师在公共项目中尊重集体记忆，实现既有根基又充满前瞻性的空间。并启发全球建筑师思考。",
-    "best_quote_en": "designs and thoughtful use of materials are born of a process in which history matters as much as the physical environment",
-    "best_quote_zh": "设计和材料的慎重使用源于一种过程，在其中历史与物理环境同样重要"
-  },
-  {
-    "id": 839,
-    "title": "The Real WWII Football Game That Inspired Netflix's 'The Mosquito Bowl'",
-    "title_zh": "真实的二战美式橄榄球比赛启发了Netflix的《蚊子碗》",
-    "title_en": "The Real WWII Football Game That Inspired Netflix's 'The Mosquito Bowl'",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "source": "Mental Floss",
-    "link": "https://www.mentalfloss.com/entertainment/movies/real-wwii-football-game-inspired-netflix-mosquito-bowl?utm_source=RSS",
-    "tags": [
-      "analyze",
-      "ai-research",
-      "music-arts",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "AI研究",
-      "音乐艺术",
-      "未来预测"
-    ],
-    "date": "2026-11-26",
-    "summary_en": "This article reveals the remarkable true story behind Netflix's 'The Mosquito Bowl'—a football game played by 65 elite college players from the 4th and 29th Marine Regiments on Guadalcanal in December 1944. What began as a morale-boosting contest evolved into a tragic microcosm of WWII's human cost: 15 players were killed in combat within six months, including stars like Dave Schreiner and Tony Butkovich. The game, played on coral and gravel with no grass, no pads, and no helmets, showcased extraordinary camaraderie amid impending death. While Netflix dramatizes this event, the real story is even more poignant—a testament to how sports can forge human connection in the face of war's brutality. The article highlights how this 'Mosquito Bowl' became a cultural touchstone, bridging sports history and wartime sacrifice.",
-    "summary_zh": "这篇文章揭示了Netflix影片《蚊子碗》的真实历史——1944年圣马力诺战役期间，65名前大学明星球员在瓜德卡纳尔岛的6师和29师之间进行了一场毫无胜负的橄榄球赛。这场在无草地、无护具的恶劣场地上进行的比赛，成为了战地兄弟情谊的缩影。遗憾的是，这65人中有15人在随后的冲绳战役中阵亡，其中包括Dave Schreiner等明星球员。文章深刻揭示了战争如何侵蚀体育的纯粹，以及这种「蚊子碗」如何成为连接体育精神与战争苦难的文化符号，Netflix的 dramatization 仅是对这段历史的表面致敬。",
-    "best_quote_en": "If they were going to get killed or hurt, he wanted it to happen in combat and not in a football game.",
-    "best_quote_zh": "如果他们要被杀或受伤，他想让这发生在战斗中，而不是在橄榄球比赛里。"
-  },
-  {
-    "id": 840,
-    "title": "To what extents will currently-shaped AI speed up biology research?",
-    "title_zh": "当前形态的AI将在多大程度上加速生物学研究？",
-    "title_en": "To what extents will currently-shaped AI speed up biology research?",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "LessWrong",
-    "link": "https://www.lesswrong.com/posts/xPDnTd2aEw53uRQvE/to-what-extents-will-currently-shaped-ai-speed-up-biology",
-    "tags": [
-      "analyze",
-      "science",
-      "ai-research",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "科学研究",
-      "AI研究",
-      "未来预测"
-    ],
-    "date": "2026-11-26",
-    "summary_en": "The post argues that current-shaped AI (similar to today's AI but more capable) will significantly accelerate specific biology tasks like literature search, coding, protein folding prediction, and robotics for stereotyped lab work. However, Amdahl's law limits overall speedup due to bottlenecks in novel experiment design, conceptual understanding, procurement of biological samples, human cell operations, flexible protocol development, talent training, regulatory interfacing, and serial wall-clock dependencies. Reprogenetic human intelligence amplification (HIA) is feasible within 2-10 years and should be prioritized now, while adult HIA likely requires decades regardless of AI progress.",
-    "summary_zh": "文章指出当前形态AI将大幅加速文献检索、编程、蛋白折叠预测及刻板实验机器人操作等生物学任务，但受阿姆达尔定律制约，整体加速有限。瓶颈包括新颖实验设计、概念理解、生物样本获取、人体细胞操作、灵活协议开发、人才培养、监管对接及串行时间依赖。重组遗传智力增强（HIA）在2-10年内可行，应立即投资；成人HIA可能需数十年，AI难以显著缩短。",
-    "best_quote_en": "Biology's hidden information and serial dependencies limit AI speedups despite gains in literature search and robotics.",
-    "best_quote_zh": "生物学的隐性信息和串行依赖限制了AI加速，尽管文献检索和机器人技术有所进展。"
-  },
-  {
-    "id": 841,
-    "title": "The Price of an Iranian Life",
-    "title_zh": "一个伊朗人的命价",
-    "title_en": "The Price of an Iranian Life",
-    "model_used": "baidu/ernie-5.5-flash-preview:free",
-    "translation_model_used": null,
-    "source": "The New Yorker",
-    "link": "https://www.newyorker.com/news/the-lede/the-price-of-an-iranian-life",
-    "tags": [
-      "analyze",
-      "legal",
-      "society",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "法律法规",
-      "社会议题",
-      "案例研究"
-    ],
-    "date": "2026-11-26",
-    "summary_en": "What strikes me most is not the gallows but a line from Tahereh's son: he could watch the price on his mother's life rise and fall with national inflation. That image captures the real subject — how Iran's qisas and diya system converts grief into a negotiable commodity. By handing sentencing power to victims' heirs, the law claims to honor the bereaved while quietly building a two-tier market where wealth buys breath and poverty buys a noose. Tahereh's case is constructed to defeat easy Western sympathy: divorce required a judge's assent she never got, and had she obtained it, custody rules and her father's poverty would still have trapped her. The most interesting figure is Farkhondeh Jabarzadegan, who negotiates by refusing to raise the abuse at all, choosing instead to share the family's pain. That tactical empathy is morally uncomfortable and strategically brilliant. Eshaghian's rejection of 'advocacy nonsense,' and the family's fear of screening the film at home, suggest that the documentary's inability to change its own society is not a failure but the point.",
-    "summary_zh": "读这篇报道时最刺痛我的，不是那条绞索，而是莫赫森那句：母亲的命价随通胀上下浮动。伊朗的qisas与diya制度把量刑权交给死者家属，看似尊重受害者，实则让金钱成为生死标尺——富人赎命，穷人上绞架。塔赫蕾的困境更荒诞：她想离婚却离不掉，若真离了，孩子归父亲，她无处可去。而最动人的，是贾巴尔扎德甘与普尔法泽尔这些中年女性，在系统崩塌处补位。她们的存在提醒我：制度的漏洞，往往由女性的韧性来填。",
-    "best_quote_en": "I could see the price on her life going up and down with the country's inflation.",
-    "best_quote_zh": "我能看到，随着国家通货膨胀，她性命的价码也在上下浮动。"
-  },
-  {
     "id": 842,
     "title": "Bye to Kindle Fire/3 eSIM Options/Australia Working Holiday",
     "title_zh": "告别 Kindle Fire / 3 个 eSIM 选项实测 / 澳洲打工度假签证新政",
@@ -2534,5 +2399,132 @@
     "summary_zh": "Jason Fried挑战关于生产力和业务增长的传统智慧，反对过度规划、刻苦劳作的崇拜，以及为了而进行的无尽完善。基于他将37signals建成一家影响力巨大却刻意保持小规模的软件公司的经验，Fried主张\"漂浮\"而非\"刻苦拼搏\"，将约束视为创意的催化剂，并通过21天不抱怨这一仪式拥抱有意识的沉默。他批评鉴赏家陷阱——那种为了完美而无法行动的永恒追求——并提供了一个切实可行的框架，用于建设可持续的业务和生活。对话涵盖了从最小化规划哲学到约束实际利益的各个话题，最终表明真正的创新并非源于不懈的努力，而是源于有意识的克制和清晰的思考。",
     "best_quote_en": "\"The opposite of grinding isn't lying down. The opposite of grinding is gliding.\"",
     "best_quote_zh": "\"刻苦拼搠的对立面不是躺下。刻苦拼搠的对立面是漂浮.\""
+  },
+  {
+    "id": 937,
+    "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+    "title_zh": "这些小行星自转极快，按理说应当自我毁灭。为何它们却完好无损？",
+    "title_en": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don't They?",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Quanta Magazine",
+    "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+    "tags": [
+      "learn",
+      "science",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "学习",
+      "科学研究",
+      "未来预测"
+    ],
+    "date": "2026-12-16",
+    "summary_en": "The discovery of 66 'superfast rotator' asteroids by the Vera C. Rubin Observatory shatters a decades-old astrophysical rule: asteroids larger than ~150 meters shouldn't spin faster than once every 2.2 hours without flying apart. Two behemoths — 2–2.5 km wide — complete rotations in roughly 5 minutes. This paradox forces a reckoning with asteroid internal structure. Most large asteroids are thought to be fragile rubble piles, but these speedsters imply monolithic strength or differentiated interiors — perhaps shattered cores of ancient protoplanets. The implications ripple outward: planetary defense strategies (like NASA's DART mission) assume rubble-pile mechanics; a solid, fast-spinning target would deflect differently, demanding more kinetic energy or multiple impactors. Beyond defense, these objects offer rare windows into planetary formation, differentiation, and the violent collisional history of the early solar system. We're not just cataloging oddities; we're being handed fragments of planetary embryos to read like geological tea leaves.",
+    "summary_zh": "鲁宾天文台发现66颗「超高速自转」小行星，直接打破了天文学界坚持数十年的2.2小时自转极限——直径超150米的小行星若转得更快，离心力本应将其撕碎。然而两颗2公里级巨石竟在4-5分钟内完成一圈自转。这逼迫科学家重新审视小行星内部结构：它们或非松散碎石堆，而是单块坚岩，抑或是早期原行星核心的碎片（经历过行星分化）。这不仅关乎行星形成史的拼图，更关乎行星防御：DART任务撞击的是碎石堆，喷射物增强了偏转效果；若撞上这种「硬茬」，偏转效率大幅下降，可能需多次撞击。望远镜若探测到来袭小行星突破自转极限，便可推断其为高强度天体，需更大动能拦截。宇宙把原行星的「核心样本」甩到我们面前，既是科学礼物，也是生存警示。",
+    "best_quote_en": "For planetary defense, it absolutely matters whether an object is this loosely held together aggregate of a bunch of small things, or if it's a solid chunk of rock.",
+    "best_quote_zh": "对于行星防御而言，弄清来袭天体是松散的碎石堆，还是一整块坚硬的岩石，至关重要。"
+  },
+  {
+    "id": 938,
+    "title": "Plato’s ship of state",
+    "title_zh": "柏拉图的\"国家之船\"",
+    "title_en": "Plato's Ship of State",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Aeon",
+    "link": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+    "tags": [
+      "inspire",
+      "ai-research",
+      "science"
+    ],
+    "tags_zh": [
+      "启发",
+      "AI研究",
+      "科学研究"
+    ],
+    "date": "2026-12-16",
+    "summary_en": "This TED-Ed animation unpacks Plato's enduring ship-of-state metaphor from the Republic, where governance is likened to navigation—a craft requiring specialized knowledge rather than popular consent. The piece deftly connects this to Plato's later, more pragmatic Laws, revealing a thinker wrestling with the tension between freedom and order across his career. What strikes me is how Plato's ancient anxiety about demagoguery and unchecked liberty maps onto modern crises of epistemic authority: we still struggle with who gets to 'steer the ship' when expertise is contested and charisma often trumps competence. The video's suggestion that Plato used fiction as a laboratory for political philosophy reminds us that thought experiments aren't mere abstractions—they're stress tests for real-world systems. His insistence on education as the bedrock of civic health feels urgently relevant in an era of algorithmic manipulation and civic illiteracy. A concise, visually rich entry point into questions that have haunted political philosophy for 2,400 years.",
+    "summary_zh": "柏拉图用\"国家之船\"隐喻直指治理的核心悖论：驾驭国家如驾驭船只，需要专业知识而非民意表决。从《理想国》的激进哲人王到《法律篇》的务实平衡，柏拉图一生都在为自由与秩序的张力寻找解药。最让我深思的是，这位古希腊人的焦虑竟精准预言了今天的专业权威危机——当专业知识被质疑、魅力领袖裹挟民意，谁来掌舵？视频点出柏拉图把虚构当作政治实验室，这提醒我们：思想实验不是逃避现实，而是对制度的压力测试。他视教育为公民生活基石的主张，在算法操纵与公民素养缺失的当下，显得格外刺耳。二十四个世纪的追问，依然直指当下。",
+    "best_quote_en": "He believed that ruling was a kind of knowledge, and that a city, like a ship, should be steered by those with genuine knowledge of how to govern.",
+    "best_quote_zh": "他认为统治是一种知识，国家如同船只，应由真正懂得治理之道的人来掌舵。"
+  },
+  {
+    "id": 939,
+    "title": "10 Classic Christmas Songs That Are Surprisingly Dark",
+    "title_zh": "10首惊人地黑暗的经典圣诞歌曲",
+    "title_en": "10 Classic Christmas Songs That Are Surprisingly Dark",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Mental Floss",
+    "link": "https://www.mentalfloss.com/holidays/christmas/surprisingly-dark-christmas-songs?utm_source=RSS",
+    "tags": [
+      "analyze",
+      "general",
+      "controversial"
+    ],
+    "tags_zh": [
+      "分析",
+      "general",
+      "争议观点"
+    ],
+    "date": "2026-12-17",
+    "summary_en": "This article challenges the cheerful mythology of Christmas music by revealing the dark origins, tragic backstories, and controversial themes hidden beneath beloved holiday tunes. From Bing Crosby's WWII soldier lament banned by the BBC for morale concerns, to Band Aid's famine-relief single criticized as condescending toward Africa, to the Coventry Carol's 16th-century depiction of the Massacre of the Innocents, these songs reveal how Christmas music has long served as a vessel for processing war, death, poverty, and social anxiety. The piece thoughtfully examines how cultural context shapes reception—what seems innocent in one era becomes problematic in another, as with 'Baby, It's Cold Outside' and its modern re-evaluation through consent. Most compellingly, it suggests that the darkness in these songs may be precisely why they endure: they acknowledge that holidays exist alongside grief, loneliness, and human complexity rather than denying them.",
+    "summary_zh": "这篇文章揭示了那些耳熟能详的圣诞歌曲背后隐藏的黑暗起源、悲剧背景和争议主题，挑战了圣诞音乐欢快的神话。从二战期间因担心打击士兵士气而被BBC禁播的宾·克罗斯比士兵哀歌，到被批评对非洲描写居高临下的Band Aid饥荒救助单曲，再到描绘16世纪“伯利恒婴儿屠杀”的考文垂颂歌，这些歌曲展示了圣诞音乐长期以来如何成为处理战争、死亡、贫困和社会焦虑的容器。文章深入探讨了文化背景如何塑造接受度——一个时代看似无害的东西，在另一个时代可能变得有问题，如《宝贝，外面冷》在同意问题上的现代重新评估。最引人深思的是，它暗示这些歌曲中的确存在黑暗，恰恰是它们流传至今的原因：它们承认节日与悲伤、孤独和人类复杂性并存，而非否认它们。",
+    "best_quote_en": "Just as some people's Christmases can be lonely, or altered by tragedy or other circumstances, these popular Christmas songs have a fair amount of darkness, gloom, and tragic history behind their sparkly refrains.",
+    "best_quote_zh": "正如有些人的圣诞节可能孤独，或因悲剧或其他情况而改变，这些流行的圣诞歌曲在其闪耀的副歌背后，也有相当多的黑暗、阴郁和悲剧历史。"
+  },
+  {
+    "id": 940,
+    "title": "The Messy Politics of Liang Jiecai’s Killing",
+    "title_zh": "梁杰才遇害案的混乱政治",
+    "title_en": "The Messy Politics of Liang Jiecai's Killing",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "The New Yorker",
+    "link": "https://www.newyorker.com/news/the-lede/the-messy-politics-of-liang-jiecais-killing",
+    "tags": [
+      "solve",
+      "society",
+      "legal",
+      "controversial"
+    ],
+    "tags_zh": [
+      "解决",
+      "社会议题",
+      "法律法规",
+      "争议观点"
+    ],
+    "date": "2026-12-16",
+    "summary_en": "E. Tammy Kim's piece dissects the aftermath of Liang Jiecai's killing by three Black teenagers in Brooklyn, exposing how a tragedy becomes a projection screen for competing narratives. The article resists easy moral clarity: it acknowledges the visceral grief of Asian immigrants who see themselves in Liang—a working-class father who fought back—while interrogating the political machinery that converts such grief into demands for harsher sentencing of children and expanded hate-crime statutes. Kim traces how post-pandemic Asian American advocacy has been reshaped by corporate-funded nonprofits that prioritize representation and hate-crime data over grassroots needs like housing and language access. She captures the dangerous convergence where conservative Asian voices adopt anti-Black rhetoric (\"rooftop Koreans,\" \"culture problem\"), Black commentators mirror punitive logic, and politicians deploy police expansion as performative solidarity. The most haunting moments come from ordinary people: a father telling his daughter \"Black lives matter. Chinese lives also matter\" while warning against race war; a retired judge declaring \"We are treated as spies. We are hated\" as the crowd cheers. Kim's own confession—drifting toward vengeful thinking, wanting hate-crime confirmation to justify harsher punishment of a child—models the intellectual honesty the moment demands. This isn't just about one killing; it's about whether multiracial solidarity can survive the politics of competitive victimhood and carceral logic.",
+    "summary_zh": "谭美·金剖析了梁杰才被三名黑人青少年殴打致死后的政治回响：悲剧如何成为投射屏。文章拒绝简单道德说教，既回应亚裔移民将自己投射于反抗的打工父亲身上的真切悲痛，又追问将悲痛转化为要求重判儿童、扩大仇恨罪法规的政治机制。她揭示疫情后企业资助的非营利组织如何重塑亚裔倡导——优先代表权与仇恨数据，而非住房、语言等基层需求。最危险的是汇聚点：保守亚裔采用反黑修辞（\"屋顶韩国人\"、\"文化问题\"），黑人评论者呼应惩罚逻辑，政客以增警表演团结。最动人的是常人之声：父亲对女儿说\"黑人的命也是命，华人的命也是命\"却警惕种族战争；退休法官高呼\"我们被视为间谍、被仇恨、被唾弃\"引发欢呼。作者自白——渴望仇恨罪认定以证明重判儿童正当——展现了当下稀缺的知识诚实。这不关一桩命案，关乎多族裔团结能否在竞争性受害者叙事与监禁逻辑中存活。",
+    "best_quote_en": "\"I did not want to be the kind of person who is soothed by a confirmed hatred or by the lengthy imprisonment of a child.\"",
+    "best_quote_zh": "\"我不想成为那种因确认的仇恨、或因一个孩子被长期监禁而得到抚慰的人。\""
+  },
+  {
+    "id": 941,
+    "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+    "title_zh": "蛋白质折叠专家想与数学家对话",
+    "title_en": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Quanta Magazine",
+    "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+    "tags": [
+      "learn",
+      "ai-research",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "学习",
+      "AI研究",
+      "未来预测"
+    ],
+    "date": "2026-12-14",
+    "summary_en": "This article explores how AI-driven breakthroughs like AlphaFold2 are transforming scientific disciplines by solving long-standing problems at unprecedented speeds, rendering traditional expertise obsolete. Mohammed AlQuraishi, a veteran protein-folding researcher, reflects on the accelerating pace of AI's impact—from structural biology to mathematics—raising concerns about interpretability, the future of scientific inquiry, and the shift toward grander challenges like whole-cell simulation. It highlights a paradigm where AI's opaque solutions may redefine science itself, decoupling discovery from human-interpretable processes while opening new frontiers previously thought decades away.",
+    "summary_zh": "AI正在以史无前例的速度重塑科学研究，从蛋白质折叠到数学难题，传统科学范式正在崩塌。阿拉比·阿尔奎拉希等资深研究者面临'解释性困境'——AI的不透明解决方案可能绕过人类可理解的探索过程，加速科学进程但也可能削弱人类在科学中的角色。他转向模拟整个细胞等更宏大的挑战，表明科学正从'解决已知问题'转向'探索未知前沿'，但技术加速导致时间感知扭曲，科学范式的重构势在必然。",
+    "best_quote_en": "I feel like all my timelines have shifted.",
+    "best_quote_zh": "我感觉我的时间线全部都变了。"
   }
 ]
