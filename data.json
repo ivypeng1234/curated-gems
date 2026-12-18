@@ -1,128 +1,5 @@
 [
   {
-    "id": 842,
-    "title": "Bye to Kindle Fire/3 eSIM Options/Australia Working Holiday",
-    "title_zh": "告别 Kindle Fire / 3 个 eSIM 选项实测 / 澳洲打工度假签证新政",
-    "title_en": "Bye to Kindle Fire / 3 eSIM Options Tested / Australia Working Holiday Visa Changes",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/bye-to-kindle-fire-3-esim-options-australia-working-holiday/",
-    "tags": [
-      "solve",
-      "lifestyle",
-      "case-study"
-    ],
-    "tags_zh": [
-      "解决",
-      "生活方式",
-      "案例研究"
-    ],
-    "date": "2026-11-26",
-    "summary_en": "This edition of Nomadico delivers four practical travel-tech dispatches from the road. The Kindle Fire's discontinuation signals Amazon's pivot from affordable multi-function tablets to pricier Alexa-locked hardware — a loss for budget travelers who valued its hackability. The eSIM field test (Holafly, GigSky, Saily) reads like a rare honest comparison: each has trade-offs, and the author's willingness to name specific providers after 3.5 months in Asia carries more weight than most sponsored reviews. The backup-planning section is the sleeper hit — a checklist mindset that separates seasoned nomads from anxious tourists. Australia's visa tweaks reveal how immigration policy bends to labor shortages: rural work requirements for visa extensions are a clever nudge, but the added bureaucracy may deter the very youth they need. Collectively, these pieces form a compact masterclass in travel resilience: buy the right gear while it exists, test connectivity before you depend on it, plan for failure, and read the fine print on visas.",
-    "summary_zh": "这期 Nomadico 像个精简的旅行生存包：Kindle Fire 退市折射出大厂为利润牺牲性价比的常态；三款 eSIM 实测难得没掺水，Holafly 贵但无上限、GigSky 稳、Saily 省心，作者敢在 3.5 个月亚洲行后点名推荐，比广告可信得多；备份清单看似琐碎，实则是老手与新手的分水岭；澳洲工签新政则暴露移民政策如何向劳动力短缺妥协 —— 要求去偏远地区干四个月活才能续签，既是诱饵也是门槛。四件小事拼出一堂隐形课：趁早买对装备、落地前测网、预案想得越详细越从容、签证条款得盯着读。",
-    "best_quote_en": "Setting up backups in advance beats the stress of putting the pieces back together later.",
-    "best_quote_zh": "提前建好备选方案，远比事后拼凑碎片来得从容。"
-  },
-  {
-    "id": 843,
-    "title": "Essentials: How to Learn Better & Create Your Best Future | Tim Ferriss",
-    "title_zh": " essentials：如何学得更好并创造你最好的未来 | 蒂姆·费里斯",
-    "title_en": "Essentials: How to Learn Better & Create Your Best Future | Tim Ferriss",
-    "model_used": "baidu/ernie-5.5-flash-preview:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/essentials-how-to-learn-better-and-create-your-best-future-tim-ferriss",
-    "tags": [
-      "solve",
-      "psychology",
-      "writing-content"
-    ],
-    "tags_zh": [
-      "解决",
-      "心理学",
-      "写作内容"
-    ],
-    "date": "2026-11-26",
-    "summary_en": "This Essentials episode compresses Tim Ferriss's operating system for learning and living into a tight arc: generate ideas through deliberate location shifts, structure thinking via writing, and treat attention as the scarcest resource to be allocated rather than spent. The most striking move is his Past Year Review, a ritual that converts memory into data and interrupts the autopilot most of us mistake for progress. What gives the episode unusual weight is the tonal shift when Ferriss discusses depression, suicidal ideation, and childhood abuse. He refuses to frame suffering as a branding asset, instead treating it as raw material that requires active meaning-making. The mentorship and volunteering segment is quietly subversive: networks are built by offering value first, not by asking. My honest reservation is that Ferriss's self-experimentation model presumes a degree of autonomy and risk tolerance that many listeners simply do not have. Still, the underlying claim holds up: mastery is less about intensity than about designing environments that make the desired behavior the path of least resistance.",
-    "summary_zh": "费里斯把学习与生活的方法论压缩成一条清晰的线索：靠变换环境激发想法，靠写作整理思维，把注意力当作最稀缺的资源来配置而非消耗。年度回顾这一工具尤其精彩，它把记忆转化为数据，打断我们误当作进步的自动驾驶。真正让这期节目有分量的是他谈及抑郁、自杀念头与童年创伤时的坦诚——他拒绝把痛苦包装成个人品牌资产，而强调必须主动赋予其意义。我对自我实验模式持保留态度，因为它默认听众拥有相当的自主权与风险承受力。但核心洞见站得住脚：精通的关键不在强度，而在于设计出让正确行为成为最省力路径的环境。",
-    "best_quote_en": "Networks are built by offering value first, not by asking — and attention is the scarcest resource you will ever allocate.",
-    "best_quote_zh": "网络的建立靠的是先提供价值，而不是索取——而注意力是你 ever 要配置的、最稀缺的资源。"
-  },
-  {
-    "id": 844,
-    "title": "John Edgar Wideman’s Remarks at the Second Annual Harper’s Magazine Awards Ceremony",
-    "title_zh": "John Edgar Wideman 在第二届哈泽杂志颁奖典礼上的致辞",
-    "title_en": "John Edgar Wideman’s Remarks at the Second Annual Harper’s Magazine Awards Ceremony",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "Harper’s Magazine",
-    "link": "https://harpers.org/2026/11/john-edgar-widemans-remarks-at-the-second-annual-harpers-magazine-awards-ceremony/",
-    "tags": [
-      "analyze",
-      "education",
-      "controversial"
-    ],
-    "tags_zh": [
-      "分析",
-      "教育学习",
-      "争议观点"
-    ],
-    "date": "2026-11-04",
-    "summary_en": "John Edgar Wideman's acceptance remarks at Harper's Magazine's 175th anniversary awards ceremony transcend typical acceptance speech conventions, weaving personal meditation with linguistic playfulness. Rather than conventional gratitude, Wideman explores the philosophical weight of self-esteem as a survival mechanism against aging and societal deterioration. His prose moves fluidly between observations of water's 'luminous rippling' and meditations on Scotland's elusive identity, creating a tapestry where personal memory, linguistic curiosity, and existential questioning intertwine. The speech's most compelling moments emerge when Wideman connects his friend's name 'Scotland Calvin Payne' to broader questions about naming, identity, and the stories we construct to endure loss. This address stands as a remarkable testament to literature's capacity to find profound meaning in seemingly mundane moments of linguistic and existential uncertainty.",
-    "summary_zh": "威德曼在哈泽杂志175周年庆典上的获奖感言，超越了典型的致谢惯例，将个人沉思与语言的玩fulness相结合。与其传统感谢，不如他探讨了自尊作为对抗衰老和社会衰退生存机制的哲学重量。他的文风在观察水的‘发光的波纹’与对苏格兰转瞬即逝身份的沉思之间流畅移动，创造了个人记忆、语言好奇心和存在主义疑问的挂毯。最引人入胜的时刻出现于威德曼将朋友的名字‘Scotland Calvin Payne’与关于命名、身份和我们为承受损失而构建的故事的更广泛问题联系起来时。这篇致辞是文学寻找深刻意义于看似平凡的语言和存在不确定性时刻的非凡证明。",
-    "best_quote_en": "\"Esteem that matters most is self-esteem. What others may think or say about me, their estimates of my worth, my value do matter, of course, but only if I possess self-esteem. This simple truth frees and sustains me as age consumes me, as the world around me deteriorates.\"",
-    "best_quote_zh": "\"最重要的尊重是自尊。别人对我的看法、他们对我价值的评估当然很重要，但前提是我拥有自尊。这个简单的真理在衰老吞噬我、周围世界恶化时，让我自由并维持下去。\""
-  },
-  {
-    "id": 845,
-    "title": "What’s in my NOW? — Joana Vieira",
-    "title_zh": "我的现状：Joana Vieira",
-    "title_en": "What’s in my NOW? — Joana Vieira",
-    "model_used": "google/gemma-4-31b-it:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/whats-in-my-now-joana-vieira/",
-    "tags": [
-      "analyze",
-      "ai-research",
-      "design"
-    ],
-    "tags_zh": [
-      "分析",
-      "AI研究",
-      "设计创意"
-    ],
-    "date": "2026-11-25",
-    "summary_en": "Joana Vieira, a researcher based in northern Portugal, shares the tools and habits that shape her current life. Her physical essentials include La Sportiva hiking boots for mountain adventures, Uniball pens for smooth writing, and a Zoom H1n recorder for capturing soundscapes. Digitally, she relies on BiblioLED for flexible reading and explores the Public Domain Review for artistic inspiration. Beyond material things, she emphasizes the 'invisible' power of silence and active listening, which she finds transformative both in her personal life and her professional work as a UX researcher.",
-    "summary_zh": "居住在葡萄牙北部的研究员 Joana Vieira 分享了她目前生活中的核心工具与习惯。在物质层面，她推荐用于登山的 La Sportiva 靴子、流畅的 Uniball 签字笔以及用于记录环境音的 Zoom H1n 录音机；在数字领域，她利用 BiblioLED 增加阅读量并关注 Public Domain Review。此外，她特别强调了“沉默”这一无形资产，认为学会倾听和留白对她的个人生活及 UX 研究工作具有深远的变革意义。",
-    "best_quote_en": "the skill of being quiet and giving space to others is truly transformative.",
-    "best_quote_zh": "保持安静并给他人留出空间的技巧，真正具有变革力量。"
-  },
-  {
-    "id": 846,
-    "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
-    "title_zh": "运用当下的力量，更充分地体验生活 | 埃克哈特·托利",
-    "title_en": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
-    "model_used": "baidu/ernie-5.5-flash-preview:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/access-the-power-of-now-to-experience-life-more-fully-eckhart-tolle",
-    "tags": [
-      "solve",
-      "general"
-    ],
-    "tags_zh": [
-      "解决",
-      "general"
-    ],
-    "date": "2026-11-23",
-    "summary_en": "What strikes me most is how Tolle reframes presence not as mystical escape but as a trainable perceptual skill. His opening tool, sensory awareness without labeling, is essentially attention stripped of commentary, and it lands with unusual precision in a podcast otherwise built on mechanisms and metrics. The dialogue's real tension sits between conceptual knowing and nonconceptual knowing: we mistake our mental maps for reality, then suffer when life refuses to match them. His triangle analogy for balancing striving and being feels genuinely useful rather than merely poetic, especially alongside his warning that challenges are structurally necessary for consciousness to deepen. I remain somewhat skeptical of 'channeling' and the guru-adjacent framing he himself critiques, yet the practical core holds up: quiet compulsive thinking, acknowledge the silence, act without over-identifying with outcomes. The most provocative implication is that goals and spiritual growth need not compete, provided ego does not annex either.",
-    "summary_zh": "托利把「当下」从玄学拉回可训练的感知技能，这一点耐人寻味：不加标签地觉察感官，本质是剥离内心评论的注意力。对话真正的张力在概念性认知与非概念性认知之间——我们把思维地图误认成现实，于是痛苦。三角类比与「挑战是意识深化的必要条件」颇具实操性。我对「传导」和偶像化叙事存疑，但核心方法站得住：止息强迫性思考、觉察静默、行动而不被结果绑架。最 provocative 的启示是，目标与灵性成长不必互斥，只要小我不去吞并任何一方。",
-    "best_quote_en": "The most provocative implication is that goals and spiritual growth need not compete, provided ego does not annex either.",
-    "best_quote_zh": "最具挑衅意味的启示在于：目标与灵性成长本不必彼此对立，只要小我不将任何一方据为己有。"
-  },
-  {
     "id": 847,
     "title": "Lost Daft Punk mix from 1997 discovered, restored and released: “It’s nice to make people happy”",
     "title_zh": "失落的1997年达夫·潘迪克混音带被发现、修复并发布：让人们快乐",
@@ -2526,5 +2403,126 @@
     "summary_zh": "AI正在以史无前例的速度重塑科学研究，从蛋白质折叠到数学难题，传统科学范式正在崩塌。阿拉比·阿尔奎拉希等资深研究者面临'解释性困境'——AI的不透明解决方案可能绕过人类可理解的探索过程，加速科学进程但也可能削弱人类在科学中的角色。他转向模拟整个细胞等更宏大的挑战，表明科学正从'解决已知问题'转向'探索未知前沿'，但技术加速导致时间感知扭曲，科学范式的重构势在必然。",
     "best_quote_en": "I feel like all my timelines have shifted.",
     "best_quote_zh": "我感觉我的时间线全部都变了。"
+  },
+  {
+    "id": 942,
+    "title": "Phone Camera Alternative/Road Trip Stops/Gifts for Real Travelers",
+    "title_zh": "手机相机替代品/自驾游停靠点/送给真正旅行者的礼物",
+    "title_en": "Phone Camera Alternative/Road Trip Stops/Gifts for Real Travelers",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/phone-camera-alternative-road-trip-stops-gifts-for-real-travelers/",
+    "tags": [
+      "solve",
+      "ai-research",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "解决",
+      "AI研究",
+      "未来预测"
+    ],
+    "date": "2026-12-17",
+    "summary_en": "This newsletter presents three distinct travel-focused pieces. First, it examines the CampSnap digital camera as a practical solution for vacationers seeking to disconnect from their phones, highlighting its screen-less design and filter capabilities as a means to preserve genuine moments. Second, it explores the 'Make My Drive Fun' site, which curates offbeat roadside attractions across the USA, drawing from Atlas Obscura and Roadside America to transform mundane drives into discoveries of strange monuments and hidden history. Third, it offers a curated alternative to typical travel gift guides, focusing on practical items that frequent travelers will actually pack and use. Together, these sections address the modern traveler's desire for authenticity, adventure, and utility, moving beyond digital distraction and generic gimmicks to more meaningful engagement with the physical world.",
+    "summary_zh": "这份新闻简报呈现了三个独特的旅行主题。首先，它探讨了CampSnap数码相机作为度假者摆脱手机的实用方案，强调其无屏设计和滤镜功能，旨在保存真实的瞬间。其次，它介绍了'Make My Drive Fun'网站，该网站精选了美国各地的非主流路边景点，依据Atlas Obscura和Roadside America，将平凡的驾驶转化为对奇特纪念碑和隐秘历史的探索。最后，它提供了一个精选的旅行礼物指南的替代方案，聚焦于常旅客实际会携带和使用的实用物品。这些章节共同回应了现代旅行者对真实性、冒险和实用性的渴望，超越了数字干扰和普通的小玩意，实现与物理世界的更有意义的互动。",
+    "best_quote_en": "\"Putting the phone down on vacation sounds like a good idea, but doesn't work so well in practice since for most people, their phone is their primary camera.\"",
+    "best_quote_zh": "\"把手机放在度假一旁听起来是个好主意，但实际上对大多数人来说行不通，因为他们的手机是主要相机。\""
+  },
+  {
+    "id": 943,
+    "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
+    "title_zh": "核心要点：大脑奖赏回路如何驱动你的选择 | 罗伯特·马伦卡博士",
+    "title_en": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka",
+    "tags": [
+      "solve",
+      "general"
+    ],
+    "tags_zh": [
+      "解决",
+      "general"
+    ],
+    "date": "2026-12-17",
+    "summary_en": "This Huberman Lab Essentials episode features Stanford neuroscientist Dr. Robert Malenka unpacking the neurobiology of reward circuitry with remarkable clarity. What distinguishes this conversation is Malenka's ability to bridge molecular mechanisms—dopamine, serotonin, oxytocin—with complex behavioral phenomena like addiction, social bonding, and even autism spectrum disorder. The discussion reframes addiction not as moral failure but as a hijacking of evolutionarily ancient circuits by substances that exploit dopamine's predictive coding function. Particularly striking is the exploration of how context and memory reshape reward valuation, suggesting our 'choices' are far more constrained by neurobiological history than we realize. The MDMA/psychedelic segment reveals promising therapeutic avenues for restoring social reward processing. This isn't just neuroscience trivia; it's a user manual for understanding why we pursue what we pursue, and why breaking free from maladaptive patterns requires more than willpower—it requires circuit-level intervention.",
+    "summary_zh": "斯坦福神经科学家马伦卡以手术刀般的精准度，剖开了奖赏回路的黑箱。多巴胺非简单的'快乐分子'，而是预测误差的编码器；成瘾非道德沦丧，而是古老回路被超常刺激劫持。最震撼的是语境与记忆如何重塑奖赏估值——我们自以为的自由选择，实则受困于神经生物学的历史轨迹。MDMA疗愈社交奖赏缺失的前景，让人看到精神药物超越娱乐用途的临床尊严。这不只是科普，是理解'为何想要'的说明书。",
+    "best_quote_en": "Addiction is not a moral failing; it's a hijacking of evolutionarily ancient reward circuits by substances that exploit the very mechanisms that kept our ancestors alive.",
+    "best_quote_zh": "成瘾不是道德败坏，而是进化古老的奖赏回路被物质劫持——这些物质利用了维持祖先生存的机制。"
+  },
+  {
+    "id": 944,
+    "title": "Weekly Review",
+    "title_zh": "每周回顾",
+    "title_en": "Weekly Review",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Harper’s Magazine",
+    "link": "https://harpers.org/2026/12/weekly-review-g20-waymo-dengue-virus-francisco-franco-stonehenge-shen-yun-abortion-ban-dehydrated-christmas-pudding-horse-farts/",
+    "tags": [
+      "analyze",
+      "politics",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "政治时事",
+      "未来预测"
+    ],
+    "date": "2026-12-15",
+    "summary_en": "This Harper's Magazine weekly review presents a kaleidoscopic snapshot of global events from late 2026, weaving together geopolitics, public health, technology, and the absurd. From the G20 summit at Trump's golf course and Waymo vehicles blocking a Miami driveway to a dengue outbreak in Florida and mosquitoes preferring 'less responsible' festival-goers in the Netherlands, the piece captures the chaotic texture of contemporary life. It juxtaposes serious political developments—Catalan separatism, far-right elections in Spain and Germany, AOC's Senate bid, and abortion rights battles—with whimsical items like a nano-scale Christmas tree, squirrels stealing light bulbs, and a 52-year-old Christmas pudding. The underlying thread is the unpredictable convergence of the profound and the trivial in our information-saturated age.",
+    "summary_zh": "哈泼斯杂志的这篇每周回顾，呈现了2026年底全球事件的万花筒式快照，将地缘政治、公共卫生、科技与荒诞交织在一起。从特朗普高尔夫球场的G20峰会、堵住迈阿密车道的Waymo自动驾驶汽车，到佛罗里达的登革热爆发和荷兰音乐节上蚊子偏爱“不负责任”的参与者，这篇文章捕捉了当代生活的混乱质感。它将加泰隆尼亚分离主义、西班牙和德国的极右翼选举、AOC参议员竞选以及堕胎权之争等严肃政治发展，与纳米级圣诞树、松鼠偷灯泡和52年陈的圣诞布丁等轻松趣事并置。其潜在主线在于信息过载时代，深沉与琐碎不可预测地交汇。",
+    "best_quote_en": "It was discovered that horses use the group of chemicals that produce the odor associated with farts to propel their cardiovascular stamina.",
+    "best_quote_zh": "研究人员发现，马利用产生屁味的那类化学物质来增强心血管耐力。"
+  },
+  {
+    "id": 945,
+    "title": "What’s in my NOW? — Carlos Bruscoli",
+    "title_zh": "我的现在是什么？——卡洛斯·布鲁斯科利",
+    "title_en": "What’s in my NOW? — Carlos Bruscoli",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/whats-in-my-now-carlos-bruscoli/",
+    "tags": [
+      "analyze",
+      "design",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "设计创意",
+      "未来预测"
+    ],
+    "date": "2026-12-16",
+    "summary_en": "Carlos Bruscoli’s 'What’s in my NOW?' offers a refreshingly personal inventory of the tools and habits shaping his daily life. Rather than chasing every new tech trend, Bruscoli curates a thoughtful selection of analog and digital utilities—from a trusty notebook and iPhone mount to AI-assisted workflows via Claude. The piece’s core insight lies in its deliberate simplicity: using low-tech solutions like handwritten notes to structure thought, and AI to automate the mundane. This 'analog-first, AI-enhanced' philosophy provides a valuable framework for anyone overwhelmed by digital noise, suggesting that productivity isn't about having the most tools, but about choosing the right ones for thinking and execution. It’s a quiet but potent reminder that the best technology amplifies human intent rather than replacing it.",
+    "summary_zh": "卡洛斯·布鲁斯科利的《我的现在是什么？》是一篇极具个人色彩的日常工具清单，而非盲目追逐每一项新技术。他精选了模拟与数字结合的实用工具——从信笺本和 iPhone 支架到 Claude AI。文章的核心洞察在于刻意的简约：利用手写笔记理清思路，利用 AI 自动化琐碎任务。这种‘模拟优先，AI 增强’的哲学为任何被数字噪音淹没的人提供了宝贵的框架，暗示生产力不在于拥有最多工具，而在于为思考和执行选择合适的工具。这是一个安静却有力的提醒，即最好的技术是放大人类的意图，而非取代它。",
+    "best_quote_en": "\"Any intelligent fool can make things bigger, more complex, and more violent. It takes a touch of genius—and a lot of courage—to move in the opposite direction.\" — E.F. Schumacher",
+    "best_quote_zh": "\"任何聪明的傻瓜都能让事物变大、变复杂、更暴力。这需要一丝天才——以及很多勇气——去朝相反的方向前进。\" — E.F. Schumacher"
+  },
+  {
+    "id": 946,
+    "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+    "title_zh": "以科学为基础，最大化全身健康与活力 | 丹尼尔·利伯曼博士",
+    "title_en": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
+    "tags": [
+      "learn",
+      "health-wellness"
+    ],
+    "tags_zh": [
+      "学习",
+      "健康养生"
+    ],
+    "date": "2026-12-14",
+    "summary_en": "This Huberman Lab episode with Dr. Daniel Lieberman offers a compelling evolutionary framework for understanding modern health crises. The central insight—the 'mismatch theory'—posits that our hunter-gatherer biology is fundamentally incompatible with contemporary sedentary lifestyles and ultra-processed diets. Lieberman moves beyond generic health advice to discuss specific, evidence-based interventions: mechanical loading for bone density, the distinction between healthspan and lifespan, and the evolutionary purpose of running. What makes this analysis particularly valuable is its refusal to romanticize the past; Lieberman explicitly cautions against the 'Paleo fantasy' while advocating for targeted, science-backed behaviors like nasal breathing and chewing hard foods for facial development. The conversation bridges academic evolutionary biology with practical, daily health optimization.",
+    "summary_zh": "这期Huberman Lab节目中，丹尼尔·利伯曼博士提供了一个理解现代健康危机的进化框架。核心观点——“不匹配理论”——认为我们的采集者生物学与现代久坐生活方式和超加工饮食根本不兼容。利伯曼超越了泛泛的健康建议，讨论了具体的循证干预措施：用于骨密度的机械负荷、健康寿命与寿命的区别，以及跑步的进化目的。这一分析特别有价值之处在于其拒绝美化过去；利伯曼明确警告不要陷入“旧石器时代幻想”，同时倡导有针对性的、有科学依据的行为，如鼻呼吸和咀嚼硬食物以促进面部发育。这次对话将学术进化生物学与实用的日常健康优化相结合。",
+    "best_quote_en": "A 'mismatch' between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments.",
+    "best_quote_zh": "我们进化生物学与现代生活方式之间的“不匹配”是几乎所有身体健康障碍的主要原因。"
   }
 ]
