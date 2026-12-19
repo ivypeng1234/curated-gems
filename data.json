@@ -1,130 +1,5 @@
 [
   {
-    "id": 847,
-    "title": "Lost Daft Punk mix from 1997 discovered, restored and released: “It’s nice to make people happy”",
-    "title_zh": "失落的1997年达夫·潘迪克混音带被发现、修复并发布：让人们快乐",
-    "title_en": "Lost Daft Punk mix from 1997 discovered, restored and released: \"It's nice to make people happy\"",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "NME",
-    "link": "https://www.nme.com/news/music/lost-daft-punk-mix-1997-discovered-restored-and-released-3977192",
-    "tags": [
-      "update",
-      "music-arts"
-    ],
-    "tags_zh": [
-      "动态",
-      "音乐艺术"
-    ],
-    "date": "2026-11-28",
-    "summary_en": "This discovery reveals a rare archival artifact from Daft Punk's formative period, showcasing their early collaborative spirit before they achieved global fame. The restoration of this 1997 mix by Leeds DJ Ralph Lawson and audio specialists Greatbear demonstrates the enduring value of preserving electronic music heritage. The mix contains early traces of Romanthony, who later contributed vocals to Daft Punk's 'Discovery', highlighting the interconnected ecosystem of electronic music artists at the time. With Daft Punk's recent split and focus on individual projects, this release serves as a poignant reminder of their innovative legacy and the community's role in sustaining their cultural impact through preservation and reissue. The phrase 'It's nice to make people happy' encapsulates both the music's purpose and the emotional resonance of rediscovering lost creative work.",
-    "summary_zh": "这份1997年达夫·潘迪克的混音带重发现与修复，展现了他们在成名前与Romanthony等早期合作者的创作生态，印证了电子音乐文化中档案保存的重要性。在达夫·潘迪克2021年宣布解散及2024年活动后，这一时光胶囊式的重发让人感慨音乐遗产如何通过社区努力得以延续。'让人们快乐'的表述精准点出了这类复刻作品的初心与情感价值，提醒我们在音乐史被遗忘的时刻里仍值得寻找那些能让人共鸣的创作。",
-    "best_quote_en": "It's nice to make people happy through this kind of restoration work",
-    "best_quote_zh": "让人们快乐的工作"
-  },
-  {
-    "id": 848,
-    "title": "“The Hunting Wives”‘s Uneven Second Season Doubles Down on Plot Twists and Murder",
-    "title_zh": "《猎妻者》第二季剧情转折与谋杀悬案加码",
-    "title_en": "The Hunting Wives' Uneven Second Season Doubles Down on Plot Twists and Murder",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "RogerEbert.com",
-    "link": "https://www.rogerebert.com/streaming/the-hunting-wives-season-2-netflix-tv-review-2026",
-    "tags": [
-      "analyze",
-      "leadership",
-      "society"
-    ],
-    "tags_zh": [
-      "分析",
-      "领导管理",
-      "社会议题"
-    ],
-    "date": "2026-11-26",
-    "summary_en": "This analysis examines Netflix's 'The Hunting Wives' Season 2, a guilty-pleasure series that trades narrative coherence for sensational twists and campy drama. While the first season succeeded in blending steamy sapphic tension with wealthy social satire, Season 2 becomes uneven as it juggles multiple plot threads—including a murder cover-up, gubernatorial campaign subplots, and a new reality TV spin-off—often sacrificing character depth for shock value. The core dynamic between Sophie O'Neill (Brittany Snow) and Margo Banks (Malin Akerman), former lovers turned secret-keepers, remains the show's strongest asset, with their toxic yet magnetic chemistry driving the most compelling scenes. Though the season abandons nuance for increasingly convoluted storytelling—featuring extraneous subplots like a biker gang vendetta and college struggles—the binge format allows viewers to overlook structural flaws. The show's shameless embrace of excess, from firearms to ill-advised hookups, sustains its entertainment value despite unwieldy murder counts and underdeveloped supporting characters. Ultimately, Season 2 delivers what its audience seeks: a propulsive, brain-off ride where plot twists and steamy tension outweigh logical consistency.",
-    "summary_zh": "《猎妻者》第二季虽结构松散，却以荒诞剧情与角色chemistry制造沉浸式观感。它摒弃叙事严谨性，转而依赖多线谜题（如谋杀掩盖、政治阴谋、新剧情介入）与剧情反转制造悬念，虽牺牲角色深度却保持了「野心与禁忌」的核心魅力。尽管配角刻画简化、死亡数量堆砌显得过度，但Margo与Sophie的紧张互动让观众乐在其中，证明颠覆逻辑的娱乐价值有时高于叙事完美。这季最打动人心的，是两位女性在秘密与欲望间撕裂又靠近的复杂关系——这正是观众真正为之着迷的内核。",
-    "best_quote_en": "The show is utterly shameless, in all the best ways, and its complete lack of pretense frees its audience to indulge in its many pleasures without judgment.",
-    "best_quote_zh": "《猎妻者》完全 shameless，这恰恰是它最好的地方，毫无面子的态度让观众能毫无芥蒂地沉浸其中。"
-  },
-  {
-    "id": 849,
-    "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
-    "title_zh": "《金色鸟儿的黑暗森林：玛格丽特·怀斯·布朗的失落杰作：关于死亡与生命意义的新版插画集》",
-    "title_en": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "The Marginalian",
-    "link": "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
-    "tags": [
-      "update",
-      "society",
-      "writing-content",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "动态",
-      "社会议题",
-      "写作内容",
-      "未来预测"
-    ],
-    "date": "2026-11-28",
-    "summary_en": "This essay is a profound meditation on grief, legacy, and the transformative power of art born from personal loss. It explores the intense, complex love between Margaret Wise Brown and Michael Strange against the backdrop of mortality, revealing how Brown channeled her bereavement into *The Dark Wood of the Golden Birds*—a somber, numinous children's book that was ahead of its time. The piece critiques the cultural inability to hold space for dark dimensions of life, arguing that the book's initial obscurity reflects society's intolerance for grief. Ultimately, it celebrates the re-illuminated edition by Ofra Amit as a necessary act of creation as complaint, honoring a love story that was both radical and deeply human.",
-    "summary_zh": "这是一篇关于悲伤、遗产和由个人损失催生的艺术转化力量的深刻沉思。它在背景中探讨了玛格丽特·怀斯·布朗与Michael Strange之间激烈、复杂的爱，揭示了Brown如何将她的哀伤转化为《金色鸟儿的黑暗森林》——一部超前于时代的哀婉儿童书籍。该文批判了文化上无法容纳生命黑色维度的能力，认为该书最初的沉寂反映了社会对悲伤的不宽容。最终，它庆祝了Ofra Amit重新插画版本作为一种必要的创作为批评行为，致敬一个既激进又深具人性的爱情故事。",
-    "best_quote_en": "\"For an artist of such staggering talent and versatility, the unfeeling two-tone illustrations he produced for this layered, lovely book were by far his weakest. They didn't help the book's fate, already up against a culture that has no room and no language for grief...\"",
-    "best_quote_zh": "\"对于如此惊人的才华和多面性的艺术家，他为这部层层叠叠、美丽的书所制作的无情双色调插图简直是最弱的。它们没有帮助这本书的命运，这本书已经背负着一个没有容纳空间也没有悲伤语言的文化...\""
-  },
-  {
-    "id": 850,
-    "title": "Former Buzzcocks drummer Phil Barker dies aged 61",
-    "title_zh": "前Buzzcocks鼓手Phil Barker去世，享年61岁",
-    "title_en": "Former Buzzcocks drummer Phil Barker dies aged 61",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "source": "NME",
-    "link": "https://www.nme.com/news/music/former-buzzcocks-drummer-phil-barker-dies-aged-61-3977188",
-    "tags": [
-      "solve",
-      "music-arts",
-      "writing-content"
-    ],
-    "tags_zh": [
-      "解决",
-      "音乐艺术",
-      "写作内容"
-    ],
-    "date": "2026-11-28",
-    "summary_en": "The music world has lost a pivotal figure with the passing of Phil Barker, whose 14-year tenure with Buzzcocks bridged the band's post-reformation era with significant punk legacy. Barker's journey from the '80s underground scene with Lack Of Knowledge to joining Buzzcocks in 1992 exemplifies the genre's enduring spirit. His contributions on albums like 'All Set' and 'Modern' alongside Pete Shelley and Steve Diggle helped define the band's sound during a crucial period. Beyond his musicianship, Barker's recent battle with prostate cancer and the outpouring of tributes from the punk community highlight not just a talented drummer, but a beloved figure whose influence extended through decades of British punk history. The dedication of upcoming shows and the fundraising for Mountbatten hospice on the Isle of Wight underscore the deep personal and professional impact he had on those who knew him and the broader music community.",
-    "summary_zh": "音乐界失去了一位关键人物，Phil Barker 在 Buzzcocks 的 14 年生涯连接了乐队的重组时代与重要的朋克遗产。他从 80 年代的地下场景缺乏知识乐队过渡到 1992 年加入 Buzzcocks，体现了流派持久的精神。他在 'All Set' 和 'Modern' 等专辑上的贡献，与 Pete Shelley 和 Steve Diggle 一起，帮助定义了乐队在关键时期的声音。除了音乐才能外，他近期与前列腺癌的斗争以及朋克社区的深切哀悼，凸显了他不仅是一位有才华的鼓手，更是一位深受喜爱的人物，其影响力延续了数十年的英国朋克历史。即将举行的致敬演出和 Isle of Wight Mountbatten hospice的募捐活动，凸显了他对身边人和更广泛音乐社区产生的深远个人和职业影响。",
-    "best_quote_en": "\"He was integral to our success throughout that era, and left the band in early 2006... Just good memories. He will be missed.\"",
-    "best_quote_zh": "\"他是我们那个时代成功的关键... just good memories. He will be missed.\""
-  },
-  {
-    "id": 851,
-    "title": "Léa Seydoux: The Face of Melancholy",
-    "title_zh": "Léa Seydoux：忧郁之面孔",
-    "title_en": "Léa Seydoux: The Face of Melancholy",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "RogerEbert.com",
-    "link": "https://www.rogerebert.com/features/lea-seydoux-the-face-of-melancholy",
-    "tags": [
-      "analyze",
-      "music-arts",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "音乐艺术",
-      "案例研究"
-    ],
-    "date": "2026-11-24",
-    "summary_en": "This RogerEbert.com essay examines Léa Seydoux's filmography through the lens of melancholy, connecting her performances in Bertrand Bonello's 'The Beast' and Jacques Aumont's writings on Francis Bacon to a broader meditation on cinema's relationship with flesh, artifice, and human presence. The author argues that Seydoux's seemingly passive melancholy is actually a form of hyper-sensitivity—an emotional intensity that resists the pacification of grief and the erasure of pain. Through close readings of 'The Beast,' 'One Fine Morning,' and Bacon's paintings, the piece explores how cinema captures what lies beneath the surface: the tension between representation and reality, the body as both vessel and secret, and beauty's inextricable link to decay. The essay raises provocative questions about post-human cinema, AI, and whether the close-up can still reveal truth in an age of digital manipulation. It's a thoughtful piece of film criticism that treats stardom as a philosophical subject rather than mere celebrity gossip.",
-    "summary_zh": "这篇罗杰埃伯特网的文章将Léa Seydoux的表演与忧郁联系起来，通过对《野兽》《晴朗的一天》以及弗兰西斯·培根绘画的解读，探讨电影如何捕捉表象之下的东西。作者认为，Seydoux看似被动的忧郁实则是一种高度敏感的情感强度，拒绝对悲伤的平淡化和痛苦的抹除。文章提出了关于后人类电影、AI以及特写镜头在数字操纵时代是否仍能揭示真相的深刻问题。这是一部将明星地位作为哲学议题而非单纯八卦的电影评论，引人深思地探讨了肉体、人工与人类存在之间的张力。",
-    "best_quote_en": "Melancholia, crucially, is not static but transformative. It’s tied to beauty, but also to a depression that reflects the world’s deeper state. The melancholic is not detached, but painfully present.",
-    "best_quote_zh": "关键在于，忧郁并非静止，而是具有变革性的。它与美相关，但也与反映世界更深层状态的抑郁相关。忧郁者并非超然，而是痛苦地在场。"
-  },
-  {
     "id": 852,
     "title": "100 Objects #26: Purity Ring",
     "title_zh": "100件物品 #26：贞洁戒指",
@@ -2524,5 +2399,132 @@
     "summary_zh": "这期Huberman Lab节目中，丹尼尔·利伯曼博士提供了一个理解现代健康危机的进化框架。核心观点——“不匹配理论”——认为我们的采集者生物学与现代久坐生活方式和超加工饮食根本不兼容。利伯曼超越了泛泛的健康建议，讨论了具体的循证干预措施：用于骨密度的机械负荷、健康寿命与寿命的区别，以及跑步的进化目的。这一分析特别有价值之处在于其拒绝美化过去；利伯曼明确警告不要陷入“旧石器时代幻想”，同时倡导有针对性的、有科学依据的行为，如鼻呼吸和咀嚼硬食物以促进面部发育。这次对话将学术进化生物学与实用的日常健康优化相结合。",
     "best_quote_en": "A 'mismatch' between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments.",
     "best_quote_zh": "我们进化生物学与现代生活方式之间的“不匹配”是几乎所有身体健康障碍的主要原因。"
+  },
+  {
+    "id": 947,
+    "title": "Lulu: “When John Lennon played me ‘Sgt. Pepper’s Lonely Hearts Club Band’, I was frozen with terror”",
+    "title_zh": "Lulu: “当约翰·列侬为我播放《塞贡·平特·洛夫利·哈特俱乐部乐队》时，我吓得僵住了”",
+    "title_en": "Lulu: “When John Lennon played me ‘Sgt. Pepper’s Lonely Hearts Club Band’, I was frozen with terror”",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "NME",
+    "link": "https://www.nme.com/features/music-interviews/lulu-when-john-lennon-played-me-sgt-peppers-lonely-hearts-club-band-i-was-frozen-with-terror-3976552",
+    "tags": [
+      "solve",
+      "music-arts",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "解决",
+      "音乐艺术",
+      "未来预测"
+    ],
+    "date": "2026-12-19",
+    "summary_en": "This NME feature captures Lulu’s playful yet revealing journey through six decades of British pop culture, revealing how she navigated fame with wit, vulnerability, and self-aware humor. From her 1968 NME Awards win and James Bond connections to her 2021 drag race cameo, Lulu demonstrates remarkable adaptability, turning potential embarrassments into cultural moments. Her candid reflections—like being terrified by Lennon’s avant-garde album or joking about being ‘shot’ in a Pulp Fiction sketch—showcase emotional intelligence beyond typical celebrity narratives. The article highlights her ability to maintain relevance by embracing generational shifts, from Britpop tributes to SNL tributes to Obama, while critiquing industry superficiality. Her proposed ‘Battle of the Ages’ TV concept reveals visionary thinking about artistic dialogue across generations. Lulu’s story challenges assumptions about aging in pop, proving authenticity and humor remain powerful tools for longevity. The 7/10 verdict feels generous—her cultural impact and self-awareness merit higher marks.",
+    "summary_zh": "这篇NME专访展现了露儿六十年来如何以机智与自嘲穿越流行文化洪流，从1968年NME奖项到2021年Drag Race亮相，她用幽默将尴尬转化为文化瞬间。她坦诚分享如被列侬惊呆或《Pulp Fiction》恶搞的经历，展现超越名人故事的情感智慧。文章突出她拥抱时代变革的适应力，从布列塔尼致敬到讽刺奥巴马致敬，批判娱乐业肤浅，并提议跨代艺术对话的电视项目。露儿的故事打破了流行乐老化的刻板印象，证明真诚与幽默是长青的关键。7/10的评分略显保守——她的文化影响力与自我觉察配得上更高分。",
+    "best_quote_en": "When he put it on, I was frozen with terror 'cause I wanted to say something intelligent, but it blew my goddamn mind. I was dying for John to think 'that's a smart thing to say', rather than, 'God, she's a dunce'. I ended up saying, 'I've got to listen to it over and over'. I was sweating buckets!",
+    "best_quote_zh": "当他放那张专辑时，我冻得僵住了——因为我想说出点智慧的话，却害怕显得笨拙。我只能反复听它，浑身冒汗！"
+  },
+  {
+    "id": 948,
+    "title": "The Great Performances of 2026, Part Two",
+    "title_zh": "2026 年的伟大表演，第二部分",
+    "title_en": "The Great Performances of 2026, Part Two",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": "RogerEbert.com",
+    "link": "https://www.rogerebert.com/features/the-great-performances-of-2026-part-two",
+    "tags": [
+      "analyze",
+      "science",
+      "music-arts",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "科学研究",
+      "音乐艺术",
+      "未来预测"
+    ],
+    "date": "2026-12-18",
+    "summary_en": "This feature presents a curated, non-exhaustive showcase of sixteen standout acting performances from 2026, assembled through contributor nominations with one performance per film to avoid redundancy. It highlights actors like Sophie Okonedo, whose dual roles in 'Clarissa' and 'Mouse' demonstrate profound emotional range and nuanced interpretation of complex literary and personal narratives. Chiwetel Ejiofor's portrayal of Clark in 'Backrooms' offers a masterclass in conveying psychological entrapment and existential sorrow through subtle physicality, transforming a mundane character into an unforgettable study of self-destruction. John Cho's Hwan Yoon in 'Your Mother Your Mother Your Mother' redefines his screen presence with controlled swagger and spiritual tension, culminating in a powerful crisis of faith during a harrowing climax. Olivia Wilde's 2026 output reveals her evolution as a filmmaker and actress, using her personal turmoil to craft liberated yet complicated explorations of sex and power across 'The Invite,' 'Behemoth!,' and 'I Want Your Sex.' Andrew Scott's Ian Charleson in 'Elsinore' pays homage to his theatrical roots while delivering a transcendent cinematic performance that balances vulnerability and strength. Jessie Buckley's Ida in 'The Bride!' showcases fearless physical commitment and poetic precision in portraying a reanimated corpse possessed by Shelley's ghost, merging excess with profound emotional depth. Together, these performances redefine acting excellence in 2026 by emphasizing emotional truth, transformative embodiment, and the power of art to confront personal and societal complexities.",
+    "summary_zh": "这篇精选2026年十六佳表演的特稿，通过贡献者投票且每部影片仅选一场，避免冗余，凸显了奥卡内多在《克拉丽莎》与《小老鼠》中展现的文学深度与情感广度，埃吉佛尔在《后院》里以细腻身体语言演绎精神囚禁与自我毁灭，约翰·Cho在《你母亲你母亲你母亲》中以克制姿态重塑信仰挣扎的角色，奥利维亚·王在多部作品里用个人经历重塑艺术身份，约翰·史科特在《王子》中将舞台技艺升华为银幕巅峰，杰西·巴克利在《新娘！》中以极致身體表达诠释被附身的灵魂。这些表演共同证明2026年演技的卓越不在于技巧炫技，而在于对人性困境、精神困境与社会权力关系的深刻呈现，艺术成为照见与超越苦难的镜子。",
+    "best_quote_en": "In a remarkably talented ensemble, she’s the sun around which everyone else orbits, a presence that adds so much nuance and complexity to the center of this great movie.",
+    "best_quote_zh": "在卓越的阵容中，她是大家的中心，一颗发散出细腻复杂光芒的明星，让整部电影的内核更加丰满。"
+  },
+  {
+    "id": 949,
+    "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+    "title_zh": "树木、星星和金色鸟：2026 年最爱书籍",
+    "title_en": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "The Marginalian",
+    "link": "https://www.themarginalian.org/2026/12/17/best-books-2026/",
+    "tags": [
+      "analyze",
+      "science",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "科学研究",
+      "未来预测"
+    ],
+    "date": "2026-12-17",
+    "summary_en": "This reflective piece from The Marginalian’s 20th anniversary edition captures a solitary reader’s pilgrimage through wilderness and time, culminating in a curated list of books that transcend fleeting trends to offer lasting resonance. The author, immersed in remote natural observation—lichen, clay, wood—rejects commercial book culture to prioritize works that ‘repay with the touch of the timeless.’ The selections span domains from ecological intimacy (Hannah Fries’ *A Forest Language*) to cosmic connection (*Ocean of Stars*) and human connection (*The Traveler*), revealing a thematic throughline of deep attention to place, time, and interdependence. Notably, the author includes their own *Traversal*—a seven-year labor of love—underscoring a rare meta-layer where the curator’s creative journey becomes part of the reading experience. This is not a how-to guide but an invitation to cultivate a reading practice rooted in presence, wonder, and the quiet urgency of finding meaning in matter. The piece implicitly critiques attention economies while modeling a contemplative alternative: reading as an act of sustained, embodied engagement rather than consumption.",
+    "summary_zh": "这篇2026年《边缘人》回顾中，作者沉浸于远离尘嚣的自然世界，将阅读视为对物质中永恒意义的觅寻。精选的十本书单跨越自然观察（如《森林语言》）、宇宙探索（《星海》）与人文连接（《旅人》），突显深度关注土地、时间与依存关系。作者亲自列入耗时七年打造的《穿越》，使书单本身成为创作与阅读的循环体现。这非催化剂式书单，而是对抗注意力经济、倡导沉浸式阅读的哲学实践：通过与物、景、书的持续接触，在碎片化时代重建意义的重量感。",
+    "best_quote_en": "Here is why I love it.",
+    "best_quote_zh": "这里是我为何喜爱的原因。"
+  },
+  {
+    "id": 950,
+    "title": "Globle answer today – here’s the answer and hints for December 19",
+    "title_zh": "Globle 今日答案 – 12月19日提示与答案",
+    "title_en": "Globle answer today – here’s the answer and hints for December 19",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "NME",
+    "link": "https://www.nme.com/guides/gaming-guides/globle-hint-answer-today-3213991",
+    "tags": [
+      "solve",
+      "gaming"
+    ],
+    "tags_zh": [
+      "解决",
+      "游戏开发"
+    ],
+    "date": "2026-12-19",
+    "summary_en": "This article provides the daily answer and hints for Globle, a geography-based guessing game that expands on the Wordle format by offering unlimited attempts. Unlike Wordle, Globle challenges players to identify a hidden country through color-coded proximity clues, making it accessible to geography enthusiasts while maintaining difficulty through nuanced geographic reasoning. The piece serves as both a practical guide for today's puzzle (answer: Lesotho, located in Southern Africa starting with 'L', capital Maseru) and an instructional tutorial on effective guessing strategies, such as starting with larger border-sharing nations. Beyond immediate problem-solving, the piece fosters broader geographic literacy and functions as a daily engagement ritual for a specific audience segment. The archive feature further enhances long-term value by enabling pattern recognition and historical context. This content successfully blends immediate utility with educational engagement, catering to casual players and geography buffs alike.",
+    "summary_zh": "这篇文章提供了Globle每日谜题的答案和提示，Globle是一款基于地理的猜词游戏，它在Wordle的基础上提供了无限次尝试。与Wordle不同，Globle通过颜色编码的近似线索挑战玩家识别隐藏的国家，这使其对地理爱好者既可及又具挑战性，通过微妙的地理推理来保持难度。文章既是今天谜题的实用指谜题（答案：莱索托，位于南部非洲，以‘L’开头，首都是马斯尔），也是关于有效猜测策略的教程，例如从较大的邻国开始。除了即时的解决问题，这篇文章还促进了更广泛的地理素养，并作为特定受众的每日参与仪式。档案功能通过启用模式识别和历史背景进一步增值。这项内容成功地融合了即时实用性与教育性参与，满足了休闲玩家和地理爱好者的需求。",
+    "best_quote_en": "Today's Globle answer is Lesotho. This is the answer for December 19 with a new puzzle coming tomorrow.",
+    "best_quote_zh": "今天的Globle答案是莱索托。这是12月19日的答案，明天将有新的谜题。"
+  },
+  {
+    "id": 951,
+    "title": "The Great Performances of 2026, Part One",
+    "title_zh": "2026年大片中的精彩表演 第一部分",
+    "title_en": "The Great Performances of 2026, Part One",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "RogerEbert.com",
+    "link": "https://www.rogerebert.com/features/the-great-performances-of-2026-part-one",
+    "tags": [
+      "analyze",
+      "ai-research",
+      "design",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "AI研究",
+      "设计创意",
+      "未来预测"
+    ],
+    "date": "2026-12-17",
+    "summary_en": "This article surveys standout actor performances from 2026's most notable films, revealing how technical skill and emotional commitment transcend genre boundaries. From Tom Cruise's dual-role mastery in 'Digger'—navigating an eccentric oilman and his theatrical alter ego—to Zendaya's nuanced portrayal of guilt and growth in 'The Drama,' and Andrew Garfield's calculating charm as a Sam Altman stand-in in 'Artificial,' the piece argues that 2026 has been a year of remarkable range. A recurring theme is the actor as dual citizen: performer versus character, artifice versus authenticity. Whether playing real-world figures or fictional constructs, these performers demonstrate that technical prowess combined with genuine emotional investment creates the most memorable cinema, proving Cruise remains one of Hollywood's last true movie stars while others chart new dramatic territory.",
+    "summary_zh": "本文回顾了2026年几部重要电影中杰出的演员表演，揭示了技术精湛的情感投入如何超越类型界限。汤姆·克鲁斯在《挖掘者》中饰演双重角色的精湛表演——在疏离的石油公司老板和戏剧舞台上的化身之间穿梭；Zendaya在《戏剧》中细腻的 guilt 与成长演绎；以及Andrew Garfield对硅谷精英的计算魅力演绎。反复出现的主题是演员作为“双重公民”：表演者与角色、艺术ifice 与真实性的博弈。无论是塑造真实人物还是虚构人物，这些演员都证明了技术精湛与真挚情感的结合，才能创造最难忘的电影体验，证明克鲁斯依然是好莱坞屈指可数的真正电影明星，而其他人则在戏剧领域开辟新天地。",
+    "best_quote_en": "The power of Cruise's performance is even made all the clearer by the divisive reaction to this scene: Is this speech actually a lecture to viewers from AIG and his co-writers, or another layer of media manipulation from the film's real villain, Kenny (Jesse Plemons)? Maybe it's both!",
+    "best_quote_zh": "克鲁斯表演的力量因对该场景的争议性反应而更加清晰：这场演讲是对观众的讲课，还是电影真正反派Kenny（朱斯·普莱姆森斯）的另一种媒体操纵？或许两者皆有！"
   }
 ]
