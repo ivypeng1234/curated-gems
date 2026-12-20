@@ -1,128 +1,5 @@
 [
   {
-    "id": 852,
-    "title": "100 Objects #26: Purity Ring",
-    "title_zh": "100件物品 #26：贞洁戒指",
-    "title_en": "100 Objects #26: Purity Ring",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/100-objects-026-purity-ring/",
-    "tags": [
-      "analyze",
-      "ai-research",
-      "controversial"
-    ],
-    "tags_zh": [
-      "分析",
-      "AI研究",
-      "争议观点"
-    ],
-    "date": "2026-11-27",
-    "summary_en": "This episode uses a modest silver band as a portal into the architecture of American evangelicalism. What begins as a personal artifact — a teenager's pledge ring from the 1994 True Love Waits rally on the National Mall — unfurls into a genealogy of gender, power, and political mobilization. Historian Kristen Kobes Du Mez reveals how purity culture was never merely about sex; it was a catechism for complementarian hierarchy, a training ground for female submission, and eventually a voting bloc. The ring's circular form mirrors the closed loop of a worldview that equates female virtue with absence — absence of desire, agency, voice. What strikes me is how an object designed to signify separation from 'the world' became the very mechanism by which evangelicalism inserted itself into the nation's legislative bloodstream. The personal is not just political here; the devotional is strategic. One wonders what other small talismans we wear — fitness trackers, wedding bands, protest pins — that similarly encode entire cosmologies we've stopped examining.",
-    "summary_zh": "一枚银戒指，撬开美国福音派的权力解剖。从1994年国家广场的青春誓言，到性别等级的教条化训练，再到选举版图的动员工具。贞洁文化从未只是关于性，而是关于缺席——女性欲望、能动性、声音的系统性缺席。最让我战栗的是：本意要与世界隔绝的虔诚符号，反成渗透立法脉络的特洛伊木马。我们佩戴的每个小小图腾——健康手环、婚戒、抗议徽章——是否都暗藏我们不再审视的宇宙观？",
-    "best_quote_en": "Wearing the ring was a personal and spiritual choice, but it also turned out to be part of something much larger and more political.",
-    "best_quote_zh": "佩戴戒指是个人且属灵的选择，但它最终被证明是某种更大、更政治事物的一部分。"
-  },
-  {
-    "id": 853,
-    "title": "BFI Player’s December 2026 line-up",
-    "title_zh": "BFI Player 的 2026 年 12 月片单",
-    "title_en": "BFI Player’s December 2026 line-up",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/news/bfi-player-december-2026-line-up",
-    "tags": [
-      "update",
-      "lifestyle",
-      "music-arts",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "动态",
-      "生活方式",
-      "音乐艺术",
-      "未来预测"
-    ],
-    "date": "2026-11-27",
-    "summary_en": "BFI Player’s December 2026 lineup is less a dump of titles than a small argument about curation. The month pairs a Bergman retrospective—The Virgin Spring, The Devil’s Eye, Scenes from a Marriage, From the Life of the Marionettes—with Bi Gan’s Resurrection, Peter Brook’s The Mahabharata, Neo Sora’s Happyend, and 4K restorations of Animal Farm and the Madness documentary Take It or Leave It. What interests me is the implicit editorial logic: canon and discovery, arthouse and popular music, ancient epic and near-future surveillance. The Bergman cluster is the headline, but the real value lies in how the lineup makes older films feel like events rather than homework. Restorations and subscription exclusives also show streaming’s role as a de facto archive, though the announcement is promotional rather than critical. It tells you what to watch, not why these works speak to one another. Still, as a seasonal guide, it is rich, accessible, and unusually global in scope—a reminder that programming itself can be a form of criticism.",
-    "summary_zh": "BFI Player 的 2026 年 12 月片单不只是上新，更像一次小型策展：伯格曼回顾展与毕赣《复活》、彼得·布鲁克《摩诃婆罗多》、近未来反乌托邦《Happyend》并置，再加《动物庄园》和 Madness 纪录片的 4K 修复。它把经典、作者电影、流行文化与修复档案放进同一张节目单，让老片重新成为“事件”而非功课。值得玩味的是编排逻辑——正典与发现、古代史诗与监控寓言彼此映照。作为观看指南，它兼顾可看性与全球视野，也提醒我们：排片本身就是一种评论。",
-    "best_quote_en": "Let’s call it Bergmania – a celebration of the Swedish master, with four new titles boosting our special collection.",
-    "best_quote_zh": "不妨称之为“伯格曼狂热”——一场对这位瑞典大师的致敬，四部新片壮大了我们的特别收藏。"
-  },
-  {
-    "id": 854,
-    "title": "Illustrator Spotlight: Henry Boon",
-    "title_zh": "插画师聚焦：亨利·布恩",
-    "title_en": "Illustrator Spotlight: Henry Boon",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "BOOOOOOOM",
-    "link": "https://www.booooooom.com/2026/11/27/illustrator-spotlight-henry-boon/",
-    "tags": [
-      "analyze",
-      "design"
-    ],
-    "tags_zh": [
-      "分析",
-      "设计创意"
-    ],
-    "date": "2026-11-27",
-    "summary_en": "This post is a visual spotlight on illustrator Henry Boon, presenting a gallery of ten images linked to his portfolio and Instagram. With no accompanying text, the curation itself is the statement: Boon's work is allowed to speak directly, inviting viewers to interpret his style, themes, and technique without mediation. The absence of commentary is notable in an era of over-explanation; it trusts the audience to engage visually and critically. For designers and art directors, this serves as a mood board and talent discovery tool, while for casual viewers it's a moment of aesthetic pleasure. The spotlight format also signals Boon's growing visibility in the illustration community, as features like this often precede commercial opportunities. Ultimately, the post underscores the power of visual storytelling and the role of curation in amplifying artists' reach.",
-    "summary_zh": "本文是插画师亨利·布恩的视觉聚焦，通过十张作品图片链接至其个人网站和Instagram，无文字说明。这种策展方式让作品直接发声，邀请观者自行解读其风格与技法。在过度解释的时代，这种沉默反而显得自信，信任观众的视觉素养。对设计师和艺术指导而言，这是发现人才和获取灵感的情绪板；对普通观众，则是一次纯粹的审美体验。专题形式也暗示布恩在插画界正获得更多关注，此类曝光常带来商业机会。文章最终凸显了视觉叙事的力量，以及策展在放大艺术家影响力中的关键作用。",
-    "best_quote_en": "The curation itself is the statement: Boon's work is allowed to speak directly, inviting viewers to interpret his style, themes, and technique without mediation.",
-    "best_quote_zh": "策展本身即是宣言：布恩的作品得以直接发声，邀请观者不受中介地解读其风格、主题与技法。"
-  },
-  {
-    "id": 855,
-    "title": "Life on the B-side: why Pressure remains a defining portrait of Black Britain",
-    "title_zh": "B面人生：为何《压力》仍是黑人英国的标志性影像",
-    "title_en": "Life on the B-side: why Pressure remains a defining portrait of Black Britain",
-    "model_used": "baidu/ernie-5.5-flash-preview:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/features/life-b-side-pressure",
-    "tags": [
-      "analyze",
-      "society",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "社会议题",
-      "未来预测"
-    ],
-    "date": "2026-11-27",
-    "summary_en": "What strikes me most about this piece is its refusal to treat Horace Ové's Pressure as a museum artifact. Niall Smith frames the 1975 film as a diagnostic tool: Tony Watson, the first of his family born in Britain, is squeezed between a mother demanding employment, a brother offering Black liberation, and a police state he calls Babylon. The genius, Smith suggests, lies in the ordinary—food quarrels over bacon and eggs versus rice and peas become a taxonomy of assimilation. I find the observation about music especially underrated: Boy Wonder's six-minute roots reggae theme, with its slow bassline and chant-like vocals, functions as the film's structural heartbeat rather than decoration. The uncomfortable conclusion is that fifty years changed the dialect but not the architecture of racial scapegoating and stalled social mobility. Smith wisely resists nostalgia, leaving us with Picasso's provocation that art lies to reveal truth.",
-    "summary_zh": "读完这篇评论，最打动我的是它拒绝把《压力》当作怀旧标本。托尼夹在母亲的就业追问、兄弟的解放组织与'巴比伦'式警察之间，而奥维真正的功力藏在早餐桌上——培根鸡蛋对米饭豌豆，竟成了文化认同的分类学。我更认同作者对雷鬼配乐的重新发现：那段缓慢贝斯不只是装饰，而是影片的呼吸。五十年过去，口音变了，种族替罪与阶层停滞的结构却未变，这才是它至今锋利的原因。",
-    "best_quote_en": "You've got somewhere to go back to. You've got a dream to fall back on of sun, sea and palm trees. What have I got? Office blocks.",
-    "best_quote_zh": "你们还有地方可回，还有阳光、大海和棕榈树的美梦可作退路。我有什么？只有办公大楼。"
-  },
-  {
-    "id": 856,
-    "title": "Artist Spotlight: Philippa Brück",
-    "title_zh": "艺术家聚焦：Philippa Brück",
-    "title_en": "Artist Spotlight: Philippa Brück",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "BOOOOOOOM",
-    "link": "https://www.booooooom.com/2026/11/26/artist-spotlight-philippa-bruck/",
-    "tags": [
-      "analyze",
-      "design"
-    ],
-    "tags_zh": [
-      "分析",
-      "设计创意"
-    ],
-    "date": "2026-11-26",
-    "summary_en": "This visual portfolio showcases Philippa Brück's photographic practice, which appears to center on intimate, atmospheric explorations of domestic spaces and human presence. The images reveal a photographer deeply attuned to the poetry of everyday environments — capturing the interplay of light, texture, and absence in ways that transform ordinary rooms into psychological landscapes. There's a quiet rigor to her composition: each frame feels deliberately stripped of excess, leaving only the essential tension between what's shown and what's withheld. The work doesn't announce itself; it accumulates meaning through repetition and variation, inviting viewers to dwell in ambiguity. What emerges is less a documentary of spaces than a meditation on how environments hold memory, how light writes narrative across walls, and how absence can be more eloquent than presence. For photographers and visual artists, this is a masterclass in restraint — demonstrating how consistent formal discipline can yield profound emotional resonance without ever resorting to spectacle.",
-    "summary_zh": "这组作品集呈现了Philippa Brück极具诗意的摄影语言：她将镜头对准家居空间与人类痕迹的微妙互动，用光影、质感与留白将寻常房间转化为心理景观。每张照片都经过严谨构图，克制地只保留核心张力——展示与隐匿、在场与缺席之间的对话。作品不急于表达，而是通过重复与变奏积累意义，邀请观者在模糊中驻足。这不仅是空间的记录，更是对环境如何承载记忆、光如何在墙面书写叙事、缺席如何比在场更饶舌的冥想。对摄影师而言，这是一堂关于克制的大师课：持续的形式纪律如何在不诉诸奇观的情况下，创造深刻的情感共鸣。",
-    "best_quote_en": "The work doesn't announce itself; it accumulates meaning through repetition and variation, inviting viewers to dwell in ambiguity.",
-    "best_quote_zh": "作品不急于表达，而是通过重复与变奏积累意义，邀请观者在模糊中驻足。"
-  },
-  {
     "id": 857,
     "title": "Jessica Livingston",
     "title_zh": "杰西卡·利文斯顿：Y Combinator 的隐形灵魂",
@@ -2526,5 +2403,130 @@
     "summary_zh": "本文回顾了2026年几部重要电影中杰出的演员表演，揭示了技术精湛的情感投入如何超越类型界限。汤姆·克鲁斯在《挖掘者》中饰演双重角色的精湛表演——在疏离的石油公司老板和戏剧舞台上的化身之间穿梭；Zendaya在《戏剧》中细腻的 guilt 与成长演绎；以及Andrew Garfield对硅谷精英的计算魅力演绎。反复出现的主题是演员作为“双重公民”：表演者与角色、艺术ifice 与真实性的博弈。无论是塑造真实人物还是虚构人物，这些演员都证明了技术精湛与真挚情感的结合，才能创造最难忘的电影体验，证明克鲁斯依然是好莱坞屈指可数的真正电影明星，而其他人则在戏剧领域开辟新天地。",
     "best_quote_en": "The power of Cruise's performance is even made all the clearer by the divisive reaction to this scene: Is this speech actually a lecture to viewers from AIG and his co-writers, or another layer of media manipulation from the film's real villain, Kenny (Jesse Plemons)? Maybe it's both!",
     "best_quote_zh": "克鲁斯表演的力量因对该场景的争议性反应而更加清晰：这场演讲是对观众的讲课，还是电影真正反派Kenny（朱斯·普莱姆森斯）的另一种媒体操纵？或许两者皆有！"
+  },
+  {
+    "id": 952,
+    "title": "BFI Player’s January 2027 line-up",
+    "title_zh": "BFI Player 2027年1月片单",
+    "title_en": "BFI Player’s January 2027 line-up",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/news/bfi-player-january-2027-line-up",
+    "tags": [
+      "update",
+      "music-arts"
+    ],
+    "tags_zh": [
+      "动态",
+      "音乐艺术"
+    ],
+    "date": "2026-12-18",
+    "summary_en": "This announcement details BFI Player's January 2027 streaming schedule, highlighting a curated mix of arthouse cinema, exclusive premieres, and retrospective seasons. The centerpiece is a David Cronenberg retrospective spanning his career from Stereo to The Shrouds, alongside Sundance hits like Filipiñana and Shayda. Notable additions include Mike Leigh's Happy-Go-Lucky, the controversial The Night Porter, and in-depth Screen Talks with contemporary filmmakers. The content strategy emphasizes discovery, 4K quality, and exclusive access to festival-circuit films, positioning BFI Player as a destination for discerning viewers seeking cinematic depth over mainstream entertainment.",
+    "summary_zh": "BFI Player2027年1月片单展现了策展人的电影品味：大卫·克罗嫩伯格全回顾展、圣丹斯电影节获奖影片、以及迈克·李的经典之作。这种对艺术电影和独家内容的专注，体现了流媒体平台在算法推荐时代对人工策展价值的坚持。对于电影爱好者而言，这不仅是观影指南，更是一次跨越时空的电影史之旅。",
+    "best_quote_en": "Our New Year’s resolution? More 4K and more film discoveries.",
+    "best_quote_zh": "我们的新年愿望？更多4K画质，更多电影发现。"
+  },
+  {
+    "id": 953,
+    "title": "“A Box of Surprises” by Artist Alic Brock",
+    "title_zh": "惊喜盒子",
+    "title_en": "A Box of Surprises",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "BOOOOOOOM",
+    "link": "https://www.booooooom.com/2026/12/17/a-box-of-surprises-by-artist-alic-brock/",
+    "tags": [
+      "update",
+      "design",
+      "music-arts"
+    ],
+    "tags_zh": [
+      "动态",
+      "设计创意",
+      "音乐艺术"
+    ],
+    "date": "2026-12-17",
+    "summary_en": "This visual portfolio presents Alic Brock's artistic series titled 'A Box of Surprises,' featuring a sequence of image-based works hosted on booooooom.com. The content consists almost entirely of visual artwork with minimal textual context, suggesting an experiential approach to art appreciation rather than conceptual explanation. The piece invites viewers to engage directly with imagery, discovering meaning through visual exploration rather than didactic interpretation. The title implies themes of discovery, unexpectedness, and delight—core experiences in encountering contemporary art. While lacking analytical text, the work's value lies in its ability to evoke emotional responses and personal interpretation through visual storytelling.",
+    "summary_zh": "这是艺术家Alic Brock的视觉作品集“惊喜盒子”，主要通过一系列图片呈现，文字说明极少。作品邀请观众直接与图像互动，在视觉探索中发现意义，而非通过说教式解读。标题暗示了发现、意外和喜悦这些当代艺术体验的核心主题。尽管缺乏分析性文字，但作品的价值在于通过视觉叙事唤起情感反应和个人诠释。这种以图像为主的展示方式，强调了艺术的体验性而非概念性特质。",
+    "best_quote_en": "A Box of Surprises",
+    "best_quote_zh": "惊喜盒子"
+  },
+  {
+    "id": 954,
+    "title": "24 films to watch on TV this Christmas",
+    "title_zh": "今年圣诞节值得在电视上观看的24部电影",
+    "title_en": "24 films to watch on TV this Christmas",
+    "model_used": "google/gemma-4-26b-a4b-it:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/lists/24-films-watch-tv-this-christmas-0",
+    "tags": [
+      "analyze",
+      "music-arts",
+      "lifestyle",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "音乐艺术",
+      "生活方式",
+      "未来预测"
+    ],
+    "date": "2026-12-18",
+    "summary_en": "This curated guide serves as more than a mere broadcast schedule; it is a sophisticated cinematic roadmap for the festive season. By weaving together timeless classics like 'It’s a Wonderful Life' with cutting-edge 2024 releases like 'The Wild Robot' and 'Nosferatu,' the author provides a multi-generational viewing experience. The selection demonstrates a keen understanding of how holiday viewing functions—balancing the comfort of nostalgia (the 'Capracorny' spirit) with the intellectual stimulation of modern masterpieces like 'Joyland' and 'La Chimera.' The inclusion of documentary tributes and genre-defining noir suggests a deep respect for film history, positioning the television screen as a legitimate venue for high-art appreciation during a period often dominated by mindless consumption. It is a thoughtful curation that respects the viewer's intelligence.",
+    "summary_zh": "这份指南并非简单的电视节目表，而是一份充满匠心的节日电影导览。作者巧妙地将《生活多美好》等经典名作与《荒野机器人》等2024年新作交织在一起，构建了一个跨越时代的观影图景。通过在“怀旧情结”与“现代深度”之间寻求平衡，这份清单既照顾了家庭观众的娱乐需求，也为寻求艺术思考的观众提供了如《快乐之地》这类深刻作品。它提醒我们，即使在喧嚣的节日期间，电视也可以成为探索电影史与当代美学的窗口，展现出一种对观众智识的尊重。",
+    "best_quote_en": "It would be easy to fill our annual list of Christmas film recommendations with tried-and-trusted favourites. But we like to ring the changes.",
+    "best_quote_zh": "如果只是用那些屡试不爽的经典老片来填满年度圣诞电影推荐清单，那太容易了。但我们更喜欢带来一些新鲜的变化。"
+  },
+  {
+    "id": 955,
+    "title": "“Shapes of Shadows” by Photographer Zihan Avenrood",
+    "title_zh": "影子的形态",
+    "title_en": "Shapes of Shadows",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "BOOOOOOOM",
+    "link": "https://www.booooooom.com/2026/12/16/shapes-of-shadows-by-photographer-zihan-avenrood/",
+    "tags": [
+      "analyze",
+      "design"
+    ],
+    "tags_zh": [
+      "分析",
+      "设计创意"
+    ],
+    "date": "2026-12-16",
+    "summary_en": "This visual portfolio by photographer Zihan Avenrood presents a series of striking images exploring the interplay between light, shadow, and form. Without textual accompaniment, the work communicates through pure visual language, inviting viewers to contemplate the abstract qualities of shadow as both absence and presence. The collection demonstrates sophisticated compositional awareness, using contrast and negative space to create emotive, atmospheric scenes. The value lies in its wordless storytelling and the photographer's ability to find aesthetic significance in everyday shadows, transforming ordinary moments into contemplative visual experiences.",
+    "summary_zh": "摄影师Zihan Avenrood的这组影像作品通过光影与形态的交织，探索阴影作为缺席与存在的双重特质。作品无需文字，以纯粹的视觉语言邀请观者沉思。构图精妙，对比与留白营造出氛围感强烈的画面。其价值在于无声的叙事能力，以及在日常阴影中发现美学意义，将平凡瞬间转化为引人沉思的视觉体验，展现摄影师独特的视觉敏感度。",
+    "best_quote_en": "Shapes of Shadows",
+    "best_quote_zh": "影子的形态"
+  },
+  {
+    "id": 956,
+    "title": "The best video essays of 2026",
+    "title_zh": "2026年度最佳视频论文评选",
+    "title_en": "The best video essays of 2026",
+    "model_used": "google/gemma-4-31b-it:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/sight-and-sound/polls/best-video-essays-2026",
+    "tags": [
+      "inspire",
+      "design",
+      "ai-research",
+      "case-study"
+    ],
+    "tags_zh": [
+      "启发",
+      "设计创意",
+      "AI研究",
+      "案例研究"
+    ],
+    "date": "2026-12-17",
+    "summary_en": "This retrospective serves as a poignant barometer for the state of the video essay in 2026, capturing a medium in crisis and transition. The core tension lies between the 'audiovisual mucus' of generative AI and a desperate human yearning for authenticity, touch, and embodied experience. I find it fascinating how grief emerges as the dominant thematic anchor, suggesting that as digital spaces become more synthetic, creators are leveraging the medium not for analytical detachment, but for radical vulnerability. The analysis reveals a critical shift: the video essay is evolving from a tool of academic or cinematic criticism into a vehicle for 'self-witnessing' and emotional processing. The diversity of the winning works—ranging from desktop fairy tales to AI-driven mourning—indicates that the form's survival depends on its ability to integrate lived experience into the structural argument, transforming the screen from a mirror of data into a window of human affect.",
+    "summary_zh": "这篇回顾不仅是年度盘点，更是视频论文在2026年面对AI冲击时的生存宣言。文章深刻揭示了创作者在生成式AI的“视听黏液”中，对真实性与肉身经验的极度渴望。令人深思的是，哀悼与丧亲成为了年度主旋律，这表明该媒介正从单纯的分析工具转向一种极具私密性的“自我见证”方式。视频论文的价值正从“解释世界”迁移至“表达不可言说之痛”，在算法的冰冷中寻找人类情感的温度，这种从理性分析向感性共鸣的转向，定义了数字化生存的新常态。",
+    "best_quote_en": "Technology as a tool for humans to expand their humanity rather than to replace it, something that AI threatens to do.",
+    "best_quote_zh": "技术应当是人类扩展人性的工具，而非取代人性的替代品，而这正是人工智能所带来的威胁。"
   }
 ]
