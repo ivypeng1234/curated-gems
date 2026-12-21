@@ -1,134 +1,5 @@
 [
   {
-    "id": 857,
-    "title": "Jessica Livingston",
-    "title_zh": "杰西卡·利文斯顿：Y Combinator 的隐形灵魂",
-    "title_en": "Jessica Livingston: The Invisible Soul of Y Combinator",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Paul Graham",
-    "link": "http://www.paulgraham.com/jessica.html",
-    "tags": [
-      "analyze",
-      "startup-strategy",
-      "leadership",
-      "controversial"
-    ],
-    "tags_zh": [
-      "分析",
-      "创业策略",
-      "领导管理",
-      "争议观点"
-    ],
-    "date": "2026-11-30",
-    "summary_en": "Paul Graham's essay is a revelation disguised as a tribute. It dismantles the 'PG solo founder' myth with surgical precision, exposing how YC's most radical innovation wasn't its model but its culture—architected by Jessica Livingston. Her 'Social Radar' for character judgment became YC's secret weapon at the pre-product, pre-traction stage where everyone else guesses. The essay's deepest insight: authenticity isn't a virtue signal but a competitive advantage in early-stage investing. Graham also inadvertently documents a profound tragedy—Jessica's qualities (aversion to spectacle, horror of ostentation, refusal to fight) that made her exceptional at curating trustworthy founders are precisely what erased her from history. The feminist critique in footnote 3 is devastating: a discourse that rewards combat silences the very women who lead through competence rather than confrontation. This isn't just YC history; it's a case study in how credit allocation mechanisms systematically misattribute value in knowledge work.",
-    "summary_zh": "这不是致敬文，是纠偏文。PG 用手术刀般的精准拆解了「独角戏」神话：YC 最激进的创新不是模式，是文化——由杰西卡一手架构。她的「社交雷达」在无产品、无数据的早期阶段成了核心护城河。最深的洞见：真诚不是道德姿态，是早期投资的竞争优势。更残酷的是，让她卓越的特质（厌恶聚光灯、恐惧张扬、拒绝争斗）正是将她从历史中抹去的原因。脚注 3 的女权批判直击要害：只奖励战斗的话语体系，必然让靠实力领导的女性失声。这不只是 YC 史，是知识工作中价值归因系统性失灵的教科书级案例。",
-    "best_quote_en": "The person who knows the most about the most important factor in the growth of mature economies — that is who Jessica Livingston is. Doesn't that sound like someone who should be better known?",
-    "best_quote_zh": "那个最了解成熟经济体增长最关键因素的人——那就是杰西卡·利文斯顿。这听起来不像个应该更出名的人吗？"
-  },
-  {
-    "id": 858,
-    "title": "The Tim Ferriss Show Transcripts: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
-    "title_zh": "亨利·舒坎：爱、悲伤、Jhana 101、雄心与诗作为捷径",
-    "title_en": "The Tim Ferriss Show Transcripts: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
-    "model_used": "recursive/flint-v1.0:free",
-    "translation_model_used": null,
-    "source": "Tim Ferriss",
-    "link": "https://tim.blog/2026/11/26/henry-shukman-3-transcript/",
-    "tags": [
-      "learn",
-      "writing-content",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "学习",
-      "写作内容",
-      "未来预测"
-    ],
-    "date": "2026-11-26",
-    "summary_en": "Tim Ferriss interviews his third Zen master Henry Shukman in this long-form episode. Shukman, an authorized Zen master in the Sanbo Zen lineage and spiritual director emeritus of Mountain Cloud Zen Center, discusses love, grief, Jhana 101, ambition, and poetry as a shortcut. The conversation explores his background as a UK-born writer and meditation teacher now based in Santa Fe, including early fascination with D.H. Lawrence and New Mexico. Tim and Henry also share a rare in-person long conversation, touching on practice, creativity, and life. The episode ends with gratitude and Tim’s closing guidance: be kinder than necessary to others, and to yourself.",
-    "summary_zh": "蒂姆·费里斯与英国禅师亨利·舒坎第三次共访，讨论爱、悲伤、Jhana 101、雄心与诗作为捷径。他们分享冥想、创作、灵性与生命智慧，并回顾苏菲州与新墨西哥的背景。这次长篇对话深入禅心、悲情、创造与疗愈。",
-    "best_quote_en": "Be a bit kinder than is necessary to others, but also to yourself. If your compassion does not include yourself, it is incomplete.",
-    "best_quote_zh": "对别人，尽量比必要温柔一点；也要对自己。如果你的慈悲不包含自己，它就不完整。"
-  },
-  {
-    "id": 859,
-    "title": "生蚝还能杀台风？根本就像前文明的黑科技",
-    "title_zh": "生蚝还能杀台风？根本就像前文明的黑科技",
-    "title_en": "Oysters Can Kill Typhoons? It's Like Ancient Civilization's Black Tech",
-    "model_used": "baidu/ernie-5.5-flash-preview:free",
-    "translation_model_used": null,
-    "source": "虎嗅",
-    "link": "https://www.huxiu.com/article/4894193.html?f=rss",
-    "tags": [
-      "inspire",
-      "general",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "启发",
-      "general",
-      "未来预测"
-    ],
-    "date": "2026-11-30",
-    "summary_en": "What strikes me most about this piece is its reframing of a lowly bivalve as a bioengineered infrastructure system. Oysters don't just filter water; they precipitate calcium carbonate from their own blood to literally cast living breakwaters, secreting a bioadhesive strong enough to bind reef structures that dissipate storm surge and block seawater intrusion. The 'black tech of a prior civilization' framing is doing real rhetorical work here: it nudges us past novelty toward a serious question about why human engineering keeps reinventing what evolution already prototyped. As climate intensification makes coastal defense urgent, this points toward hybrid gray-green infrastructure rather than concrete alone. My skepticism: the content is thin, a short reposted video blurb with no data on attenuation rates, cost, or reef survival under warming and acidification. Treat it as a doorway, not evidence. Still, the implication lingers: the most resilient technology may be alive, self-repairing, and already installed.",
-    "summary_zh": "把生蚝说成能杀台风，乍看猎奇，细想却是一次视角的漂亮翻转。它用血液搬运碳酸钙，现场浇筑壳体，分泌强胶筑成活体防波堤，削弱风暴潮、阻止海水倒灌——这不就是生态系统自己完成的基建工程？所谓「前文明黑科技」，其实提醒我们：人类引以为傲的灰色工程，常常在重复演化早已写好的方案。在海岸防护日益紧迫的今天，这种蓝绿基础设施的思路值得认真对待。不过原文只是短视频简介，缺乏衰减率与成本数据，我读它更像一扇门，而非证据。真正耐人寻味的是：最坚韧的技术，也许是活的、会自我修复的。",
-    "best_quote_en": "They use their blood to transport calcium carbonate cement, cast their shells on site, and build living breakwaters that weaken storm surges and stop seawater intrusion.",
-    "best_quote_zh": "它们用血液运输碳酸钙水泥，现场浇筑壳体，还能制造超强胶水，筑起活体防波堤，削弱风暴潮、阻止海水倒灌。"
-  },
-  {
-    "id": 860,
-    "title": "下班后的成年人，扎堆加入这项晚间活动",
-    "title_zh": "下班后的成年人，扎堆加入这项晚间活动",
-    "title_en": "After Work, Adults Flock to This Evening Activity",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "三联生活周刊",
-    "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E4%B8%8B%E7%8F%AD%E5%90%8E%E7%9A%84%E6%88%90%E5%B9%B4%E4%BA%BA%EF%BC%8C%E6%89%8E%E5%A0%86%E5%8A%A0%E5%85%A5%E8%BF%99%E9%A1%B9%E6%99%9A%E9%97%B4%E6%B4%BB%E5%8A%A8",
-    "tags": [
-      "analyze",
-      "education",
-      "writing-content"
-    ],
-    "tags_zh": [
-      "分析",
-      "教育学习",
-      "写作内容"
-    ],
-    "date": "2026-11-30",
-    "summary_en": "Miao Wei's essay weaves personal memoir with cultural observation to explore why urban adults are returning to night schools and reading groups. Opening with his own 30-year-old memory of taking French classes after work to read Proust in the original, he traces a lineage from Maeve Binchy's 'Evening Class' novel to contemporary reading communities. The piece's central insight is that adults don't lack reading methods—they lack 'a few specific people and a specific evening.' The ritual of gathering transforms reading from solitary consumption into communal meaning-making. Miao's description of the teacher who said merely completing the course was 'quite remarkable' reframes persistence as achievement. The essay also examines the physical spaces we carve for reading—a converted dining room, a corridor with shelves—as externalizations of an internal need for a 'Room for Life.' Most compelling is the distinction between reading alone (hearing only your own voice) and reading together (hearing others'). This isn't nostalgia; it's a diagnosis of modern fragmentation and a prescription for collective attention.",
-    "summary_zh": "苗炜用私人往事串联起夜校与读书会的三十年变迁：从为读普鲁斯特而学法语，到如今带领百人共读《追忆似水年华》。文章击中要害——成年人缺的不是阅读方法，而是'几个具体的人和一个具体的晚上'。那个说'坚持到最后一课就了不起'的老师，把坚持本身重新定义为成就。邓恩先生把餐厅改成书房、帕特森在丧妻后搬书填满马车房，这些动作比任何阅读理论更有说服力。独自阅读只听见自己的声音，共读才能听见别人的声音。这不是怀旧，是对碎片化注意力的集体性抵抗。",
-    "best_quote_en": "A person who wants to read lacks not methods, but a few specific people and a specific evening. We need a ritual to show that reading is such a joyful thing.",
-    "best_quote_zh": "一个人想读书，缺的从来不是方法，缺的是几个具体的人，和一个具体的晚上。我们需要这样一个仪式，来表明读书是一件多快乐的事。"
-  },
-  {
-    "id": 861,
-    "title": "A Way to Detect Bias",
-    "title_zh": "一种检测偏见的方法",
-    "title_en": "A Way to Detect Bias",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Paul Graham",
-    "link": "http://www.paulgraham.com/bias.html",
-    "tags": [
-      "analyze",
-      "startup-strategy",
-      "startup-funding",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "创业策略",
-      "创业融资",
-      "未来预测"
-    ],
-    "date": "2026-11-30",
-    "summary_en": "Paul Graham reveals a beautifully counterintuitive statistical truth: you can detect selection bias without knowing the applicant pool, simply by measuring outcomes of those selected. If a process is biased against group X, members of X who clear the bar must be exceptionally qualified — so they'll outperform their peers post-selection. The First Round Capital example is delicious irony: their own portfolio data (female founders outperforming by 63%) inadvertently exposed their bias against women. What makes this profound isn't just the method — it's the epistemological shift: bias isn't a vague accusation but a testable prediction about performance distributions. As selection data becomes public while applicant data stays private, third-party audits become inevitable. Graham's insight reframes bias from moral failing to measurable market inefficiency, suggesting the most powerful remedy may be transparency, not good intentions.",
-    "summary_zh": "格雷厄姆揭示了一个反直觉的统计真理：无需知道申请者池，只需观察入选者的后续表现即可检测选拔偏见。若流程对某群体有偏见，该群体入选者必然更优秀，从而表现更好。First Round Capital 的数据（女创业者表现超 63%）反而暴露了其自身偏见。这将偏见从模糊指控转化为可检验的绩效预测。随着入选数据公开、申请数据不公开，第三方审计将成常态。偏见不再是道德问题，而是可量化的市场低效——透明度或比善意更有效。",
-    "best_quote_en": "This is not just a heuristic for detecting bias. It's what bias means.",
-    "best_quote_zh": "这不仅仅是检测偏见的启发式方法。这就是偏见的含义。"
-  },
-  {
     "id": 862,
     "title": "Does Behavior Emerge From Beyond the Physical World?",
     "title_zh": "行为是否超越物理世界浮现",
@@ -2528,5 +2399,130 @@
     "summary_zh": "这篇回顾不仅是年度盘点，更是视频论文在2026年面对AI冲击时的生存宣言。文章深刻揭示了创作者在生成式AI的“视听黏液”中，对真实性与肉身经验的极度渴望。令人深思的是，哀悼与丧亲成为了年度主旋律，这表明该媒介正从单纯的分析工具转向一种极具私密性的“自我见证”方式。视频论文的价值正从“解释世界”迁移至“表达不可言说之痛”，在算法的冰冷中寻找人类情感的温度，这种从理性分析向感性共鸣的转向，定义了数字化生存的新常态。",
     "best_quote_en": "Technology as a tool for humans to expand their humanity rather than to replace it, something that AI threatens to do.",
     "best_quote_zh": "技术应当是人类扩展人性的工具，而非取代人性的替代品，而这正是人工智能所带来的威胁。"
+  },
+  {
+    "id": 957,
+    "title": "What Doesn't Seem Like Work?",
+    "title_zh": "什么不像工作？",
+    "title_en": "What Doesn't Seem Like Work?",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/work.html",
+    "tags": [
+      "solve",
+      "startup-strategy"
+    ],
+    "tags_zh": [
+      "解决",
+      "创业策略"
+    ],
+    "date": "2026-12-21",
+    "summary_en": "This essay uses a personal narrative about the author's mathematician father to explore a powerful heuristic for career and life decisions: what seems like work to others may not feel like work to you, indicating suitability. It argues that intrinsic motivation—finding genuine reward in the activity itself, not just the outcome—is a stronger guide than external expectations. Drawing parallels to programming's debugging culture, the piece highlights how aligning work with personal curiosity solves the often paralyzing question of 'what should I do with my life?' by focusing on subtle, internal clues rather than conventional paths. The author suggests this self-reflection is a critical, undervalued tool for discovering one's true vocation.",
+    "summary_zh": "这篇文章以父亲作为数学家的个人经历，提出一个深刻的生命启示：如果一件事对他人来说像工作，但对你来说不像，那它很可能正是你该做的事。文章强调，内在的兴趣和乐趣本身才是决定职业满足感的关键，而非外界期待或传统路径。作者将编程中的调试乐趣与数学中的问题解析相类比，说明如何通过倾听内心的细微线索，而非被动遵循外在规范，来解决人生中最艰难的抉择——即该做什么。这种自我反思成为发现真正召唤力的重要工具。",
+    "best_quote_en": "If something that seems like work to other people doesn't seem like work to you, that's something you're well suited for.",
+    "best_quote_zh": "如果别人觉得这是工作，但你觉得不像工作，那它很可能正是你该做的事。"
+  },
+  {
+    "id": 958,
+    "title": "新能源车车型分级要来了，保费贵不贵一看就知道",
+    "title_zh": "新能源车车型分级要来了，保费贵不贵一看就知道",
+    "title_en": "New Energy Vehicle Model Grading Coming, Premium Expensive? See and Know",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "虎嗅",
+    "link": "https://www.huxiu.com/article/4915357.html?f=rss",
+    "tags": [
+      "guide",
+      "general",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "指导",
+      "general",
+      "未来预测"
+    ],
+    "date": "2026-12-21",
+    "summary_en": "This article analyzes China's new regulatory framework for comprehensive vehicle grading, particularly for new energy vehicles (NEVs). The National Financial Regulatory Administration and other ministries have issued a draft notice for public consultation on implementing a scientific pricing system based on vehicle risk assessment rather than purchase price alone. With NEV ownership reaching 48.97 million (13.19% of total vehicles) and accounting for nearly half of new registrations, the current insurance model is financially unsustainable, showing $56 billion in losses in 2025. The proposed grading system, modeled after Germany's 25-level system, evaluates vehicles based on crash test results, repair costs, and safety metrics to determine risk tiers. This could reduce insurance costs, incentivize safety innovation, and stabilize NEV insurance finances, with profitability expected by 2026 as data accumulation improves pricing accuracy.",
+    "summary_zh": "文章深度剖析中国新监管框架下NEV车型分级对保费科学性的重大影响。随着4897万辆NEV保有量（占13.19%）和新车注册占比达49.42%，现有保险定价依赖购置价导致严重亏损（2025年亏损56亿元）。新规拟借鉴德国25级分级体系，通过碰撞测试、维修成本等因素评估风险，实现科学定价。这将推动车企优化设计与零部件供给，降低保险成本，预计2026年实现市场盈亏平衡，标志着NEV保险从高成本走向可持续发展的关键转折点。",
+    "best_quote_en": "New energy vehicle insurance is in its early stages with high comprehensive cost rates due to lack of historical data, but industry performance has steadily improved over the past five years.",
+    "best_quote_zh": "过去5年，整个市场的承保业绩都在稳步改善。"
+  },
+  {
+    "id": 959,
+    "title": "这些年最赚钱的火爆生意，被年轻人抛弃陷入“闭店潮”？",
+    "title_zh": "这些年最赚钱的火爆生意，被年轻人抛弃陷入“闭店潮”？",
+    "title_en": "These Once-Profitable Hot Businesses, Abandoned by Young People, Are Facing a 'Closing Wave'?",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "三联生活周刊",
+    "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E8%BF%99%E4%BA%9B%E5%B9%B4%E6%9C%80%E8%B5%9A%E9%92%B1%E7%9A%84%E7%81%AB%E7%88%86%E7%94%9F%E6%84%8F%EF%BC%8C%E8%A2%AB%E5%B9%B4%E8%BD%BB%E4%BA%BA%E6%8A%9B%E5%BC%83%E9%99%B7%E5%85%A5%E2%80%9C%E9%97%AD%E5%BA%97%E6%BD%AE%E2%80%9D%EF%BC%9F",
+    "tags": [
+      "learn",
+      "science",
+      "business-model",
+      "data-driven"
+    ],
+    "tags_zh": [
+      "学习",
+      "科学研究",
+      "商业模式",
+      "数据驱动"
+    ],
+    "date": "2026-12-20",
+    "summary_en": "This article examines the paradox of the tea drink industry's decline despite apparent market growth. It argues that while total revenue and store numbers continue to expand, the era of explosive growth has ended, replaced by slower expansion and intense competition. The piece highlights a fundamental shift in consumer values, particularly among younger demographics who are moving away from sugary drinks toward healthier alternatives like unsweetened tea and coffee. The author draws a compelling comparison between lipstick and bubble tea, suggesting that while both offer emotional uplift, lipstick provides repeated visual returns, whereas bubble tea's joy is fleeting and accompanied by ongoing health costs. The analysis suggests the industry is transitioning from a 'growth-at-all-costs' model focused on opening new stores to one focused on maintaining profitability of existing locations and expanding overseas. Ultimately, the tea drink's core appeal of 'sweetness' is transforming from an attraction into a burden as health consciousness rises.",
+    "summary_zh": "这篇文章探讨了茶饮行业看似增长实则转型的悖论。文章认为，尽管总营收和店铺数量仍在扩张，但爆发式增长的时代已结束，取而代之的是增速放缓和激烈竞争。文章核心观点是消费者价值观的根本转变，特别是年轻一代转向更健康的选择，如无糖茶和咖啡。作者用口红与奶茶的比较引人深思：前者虽价格不菲，但可反复使用带来持续视觉回报，而奶茶的快乐仅限于喝下的几分钟，且伴随着持续的健康成本。文章指出行业正从‘拼数量’的增长模式转向‘保盈利’和海外扩张的存量竞争模式。最终，奶茶曾经标志性的‘甜’正从吸引力转变为负担，健康意识的觉醒正重塑年轻人的消费习惯。",
+    "best_quote_en": "\"Tea sugar, once the most attractive quality of bubble tea, is transforming from an attraction into a burden. Young people are beginning to look at ingredient lists, calculate sugar content, and actively choose sugar-free, less sugar, or low-sugar products, even regarding 'sugar abstinence' as a lifestyle.\"",
+    "best_quote_zh": "\"甜，曾是奶茶最有号召力的味道。如今，这种‘甜’正在从吸引力变成一种负担。年轻人开始看配料表、计算糖分，主动选择无糖、少糖或低糖产品，甚至把 ‘戒糖’ 视为一种生活方式。奶茶曾经用来打动消费者的核心特质，如今正成为他们想要摆脱的负担。\""
+  },
+  {
+    "id": 960,
+    "title": "Don't Talk to Corp Dev",
+    "title_zh": "不要和企业发展部门交谈",
+    "title_en": "Don't Talk to Corp Dev",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/corpdev.html",
+    "tags": [
+      "guide",
+      "startup-strategy",
+      "deep-dive"
+    ],
+    "tags_zh": [
+      "指导",
+      "创业策略",
+      "深度分析"
+    ],
+    "date": "2026-12-21",
+    "summary_en": "This essay delivers a sharp, contrarian warning for startup founders: engaging with corporate development (corp dev) teams before you're truly ready to sell is a high-risk distraction that erodes morale and focus. The author argues that corp dev conversations are not exploratory but predatory, designed to manipulate founders into premature discussions that undermine their company's trajectory. While the danger is clear for early-stage companies, the greatest threat lies with 'promising' startups in their growth phase—those scaling fast but not yet at scale—which founders mistakenly believe they can 'explore' without consequence. The core insight is strategic discipline: founders must be crystal clear about their intent to sell and refuse the 'first drink' of any corp dev meeting, using Rockefeller's wisdom as a metaphor for avoiding initial engagement that inevitably leads to demoralizing, time-consuming processes with unpredictable outcomes. Ultimately, the piece champions founder autonomy and warns that even well-intentioned interactions can derail a startup's momentum through subtle psychological manipulation.",
+    "summary_zh": "这篇文章犀利揭露了初创公司创始人与企业发展部门（corp dev）接触的致命风险：在真正准备出售前与其接触会消耗精力、打击士气，且充满心理操控。作者强调，虽然早期公司应避免接触，但最危险的是处于快速增长但尚未成熟的「有前途」公司——创始人常误以为能理性探讨。核心建议是战略自律：明确自身出售意图，遵循罗氏「不先喝第一口」的原则，拒绝一切非必要接触。最终，文章捍卫了创始人的自主权，警告那些看似理性的对话实则通过微妙的心理战术悄然摧毁创业公司的势头。",
+    "best_quote_en": "Do you want to sell your company right now? Not eventually, right now. If not, just don't take the first meeting.",
+    "best_quote_zh": "你现在想卖掉公司吗？不是将来，是现在。如果不想，就别参加第一次会面。"
+  },
+  {
+    "id": 961,
+    "title": "The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep (#894)",
+    "title_zh": "大脑健康特辑 — Dr. Rhonda Patrick 和 Tim 对比食物、补充剂、禁食、运动和睡眠以降低阿尔茨海默病和帕金森病风险 (#894)",
+    "title_en": "The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep (#894)",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Tim Ferriss",
+    "link": "https://tim.blog/2026/12/17/rhonda-patrick-brain-health/",
+    "tags": [
+      "analyze",
+      "science",
+      "health-wellness"
+    ],
+    "tags_zh": [
+      "分析",
+      "科学研究",
+      "健康养生"
+    ],
+    "date": "2026-12-17",
+    "summary_en": "This episode of Tim Ferriss’s podcast features Dr. Rhonda Patrick, a biomedical scientist whose research spans genetic nutrition responses, metabolic health, micronutrient status, sleep, and hormetic stressors like fasting and exercise. She outlines evidence-based strategies—nutritional optimization, targeted supplementation (omega-3, creatine), time-restricted eating, regular physical activity, and high-quality sleep—to reduce the risk of neurodegenerative diseases. The discussion highlights practical, data-driven approaches, including the Fasting Mimicking Diet and specific supplement protocols, positioning the episode as a guide for healthspan extension. Sponsorships from companies offering mitochondrial support (Urolithin A), cognitive enhancers (creatine), and sleep technology underscore the episode’s focus on actionable, science-backed interventions for longevity and disease prevention. The content serves as a resource for individuals seeking to translate cutting-edge aging research into daily habits.",
+    "summary_zh": "本期节目聚焦Dr. Rhonda Patrick如何通过饮食优化、精准补充（如Omega-3、肌酸）、时间限制进食、规律运动和高质量睡眠等循证方法降低神经退行性疾病风险。她将复杂的衰老科学转化为可操作的健康跨度提升策略，强调数据驱动的生活方式干预。节目赞助了支持线粒体、认知和睡眠的产品，凸显其实用科学导向。为追求延长健康寿命并预防阿尔茨海默、帕金森的听众提供了可落地的行动指南。",
+    "best_quote_en": "We want to do everything we can to improve our healthspan, not just our lifespan.",
+    "best_quote_zh": "我们希望通过一切努力提升健康跨度，而非单纯延长寿命。"
   }
 ]
