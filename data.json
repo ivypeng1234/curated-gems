@@ -1,132 +1,5 @@
 [
   {
-    "id": 867,
-    "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
-    "title_zh": "男女记忆差异 | Dr. Larry Cahill",
-    "title_en": "Male and Female Differences in Memory | Dr. Larry Cahill",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill",
-    "tags": [
-      "analyze",
-      "science"
-    ],
-    "tags_zh": [
-      "分析",
-      "科学研究"
-    ],
-    "date": "2026-11-30",
-    "summary_en": "This episode featuring Dr. Larry Cahill, a neurobiology expert, reveals profound gender-based differences in memory formation and recall, driven by hormonal influences like estrogen and testosterone. Key insights show that men and women encode and retrieve memories differently, with stress hormones and emotional states further modulating these patterns. The discussion addresses how trauma, false memories, and medical treatments like beta-blockers and hormonal contraception uniquely impact each sex, challenging the assumption of biological uniformity. Cahill emphasizes that current medical research often overlooks sex differences, leading to suboptimal therapeutics. Practical applications include timing learning for stress hormone cycles, adjusting drug dosages by sex, and developing targeted trauma therapies. The content bridges scientific research with real-world health implications, offering actionable knowledge for individuals and clinicians. Its clear structure, timestamped segments, and integration of academic rigor with accessible delivery make it a valuable resource for both lay audiences and professionals seeking evidence-based insights into memory science.",
-    "summary_zh": "这集深度解析了性别在记忆形成与回溯上的本质差异，核心驱动力是雌激素与睾酮等荷尔蒙的调控作用。Cahill指出，男女在相同事件的记忆编码与检索机制存在系统性差异，压力激素与情绪状态进一步放大这种分化。内容揭示了创伤、假记忆及药物（如β阻断剂、避孕药）对性别的独特影响，批判性指出当前医学研究常忽视性别变量，导致疗效不佳。实践价值显著：建议依据荷尔蒙周期优化学习时机、按性别定制药物剂量、开发性别适配创伤疗法。其清晰结构、学术与大众传播的平衡，使其成为连接科研与健康应用的重要资源，对个体与临床决策皆具指导意义。",
-    "best_quote_en": "We need to account for male versus female differences in brain processing to deliver effective therapeutics for everyone.",
-    "best_quote_zh": "我们需要考虑大脑处理的性别差异，才能为每个人提供有效的治疗。"
-  },
-  {
-    "id": 868,
-    "title": "Sacred and/or Synthetic? AI, Spirituality, and the Search for Meaning",
-    "title_zh": "神圣与/或合成？人工智能、灵性与寻找意义",
-    "title_en": "Sacred and/or Synthetic? AI, Spirituality, and the Search for Meaning",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Harper’s Magazine",
-    "link": "https://harpers.org/2026/12/sacred-and-or-synthetic-ai-spirituality-and-the-search-for-meaning/",
-    "tags": [
-      "inspire",
-      "ai-research",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "启发",
-      "AI研究",
-      "未来预测"
-    ],
-    "date": "2026-12-01",
-    "summary_en": "This analysis examines how artificial intelligence is transforming spiritual practice by enabling chatbots to interpret sacred texts, provide guidance, and facilitate personal confessions, with OpenAI reporting over 70 million weekly religious queries. Drawing on Kestenbaum’s reporting, Canty’s research on monetized prayer data, and Lamberth’s theological perspective, the discussion interrogates critical questions: who holds moral authority when AI mediates spirituality, can large language models constitute revelation, and what responsibilities do developers bear? The interdisciplinary dialogue reveals both transformative potential and profound ethical dilemmas, positioning AI not merely as a tool but as an emerging spiritual mediator that challenges traditional religious structures and demands new frameworks for accountability and meaning-making in the digital sacred space.",
-    "summary_zh": "人工智能正重塑宗教与灵性实践，超7000万周查询显示人们转向聊天机器人解读经文、寻求指引与倾诉隐私心声。基于Kestenbaum的实地报告、Canty关于「神圣数据」的研究及Lamberth的神学视角，讨论揭示AI作为精神中介的深远影响：谁掌握道德权威？机器可成启示吗？开发者需承担何种伦理责任？这场跨学科对话揭示数字神圣时代的伦理困境与转型机遇，要求重构意义建构框架。",
-    "best_quote_en": "What are model developers' responsibilities in managing this phenomenon?",
-    "best_quote_zh": "开发者需在管理这一现象中承担何种责任？"
-  },
-  {
-    "id": 869,
-    "title": "Tales from the Loop / Fantastic Beasts & Where to Find Them",
-    "title_zh": "《环形物语》/《神奇动物在哪里》",
-    "title_en": "Tales from the Loop / Fantastic Beasts & Where to Find Them",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/tales-from-the-loop-fantastic-beasts-where-to-find-them/",
-    "tags": [
-      "analyze",
-      "ai-research",
-      "science",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "AI研究",
-      "科学研究",
-      "案例研究"
-    ],
-    "date": "2026-12-01",
-    "summary_en": "This review juxtaposes two 2015 illustrated books that transform familiar formats into portals: Stålenhag's art book masquerades as a childhood memoir from an alternate Sweden where a particle accelerator called 'The Loop' has leaked uncanny machinery into pastoral landscapes, while Rowling's bestiary poses as Harry Potter's actual textbook complete with marginalia from Ron and Harry. Both works exploit the friction between the mundane and the miraculous—Stålenhag by rendering the impossible with photographic banality (cooling towers beside playgrounds, dinosaurs as industrial robots), Rowling by embedding whimsy within bureaucratic taxonomy (Ministry classifications beside dungbomb jokes). The reviewer's delightful gullibility with 'Tales from the Loop'—momentarily researching a fictional facility—reveals how Stålenhag's hyperrealism hacks our pattern recognition, making the surreal feel like suppressed memory. Meanwhile, 'Fantastic Beasts' succeeds not through its creature entries but through its vandalism: the graffiti transforms a reference book into an artifact of friendship. Together they demonstrate how physical books can stage immersion that digital media struggles to replicate—texture, marginalia, and the weight of a fabricated history in your hands.",
-    "summary_zh": "两本2015年的图像书，都用熟悉的形式伪装成通往异世界的入口。斯塔伦哈格把画集伪装成童年回忆录，粒子加速器'环形器'将诡异机械渗入瑞典田园；罗琳把兽志伪装成哈利的课本，连罗恩和哈利的涂鸦都保留。前者用照片级写实让不可能显得平常——冷却塔旁是游乐场，恐龙是工业机器人；后者用官僚分类法包装奇想——魔法部等级旁是臭弹玩笑。评论员一度当真去搜索虚构设施，暴露了超写实如何劫持我们的模式识别，让超现实感像被压抑的记忆。《神奇动物》的精华不在条目而在涂鸦：破坏把工具书变成友谊的遗物。合起来证明实体书能营造数字媒介难以复制的沉浸——纸张质感、页边批注、一段捏造历史的分量，都在掌心。",
-    "best_quote_en": "Suddenly, with a 'Wait a minute!' moment, I knew I'd been had. The same way I was duped when I saw The Blair Witch Project and thought, at first, that it was a real documentary. But my gullibility doesn't bother me – what a fun treat it is to be swept into a horrific alternative reality, only to find out it's masterful fiction.",
-    "best_quote_zh": "突然'等等！'一声，我意识到被骗了。就像最初看《布莱尔女巫》以为是真纪录片。但我的轻信不令人烦恼——被卷入恐怖的平行现实，最后发现是杰作虚构，多么妙趣横生的享受。"
-  },
-  {
-    "id": 870,
-    "title": "Accelerate Learning & Increase Cognitive Capacity | Dr. Tommy Wood",
-    "title_zh": "加速学习与提升认知能力 | Dr. Tommy Wood",
-    "title_en": "Accelerate Learning & Increase Cognitive Capacity | Dr. Tommy Wood",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/accelerate-learning-and-increase-cognitive-capacity-tommy-wood",
-    "tags": [
-      "analyze",
-      "ai-research",
-      "psychology"
-    ],
-    "tags_zh": [
-      "分析",
-      "AI研究",
-      "心理学"
-    ],
-    "date": "2026-07-20",
-    "summary_en": "This episode featuring Dr. Tommy Wood, a neuroscience professor at the University of Washington, delivers a comprehensive, science-based framework for enhancing cognitive capacity and accelerating learning. Drawing on expertise in neuroplasticity, neurogenesis, and synaptic pruning, Wood outlines actionable protocols across exercise, nutrition, and cognitive challenges to optimize brain health, improve memory retention, and reduce dementia risk. The discussion emphasizes practical tools such as motor and cognitive challenges, HIIT for cognitive function, and strategic nutrient timing—particularly omega-3s and GLP-1s—supported by blood testing. It also addresses recovery from brain injury through creatine and physical therapy, positioning learning as an active, challenge-driven process tied to flow states and virtuosity. With clear structure and sponsor-supported resources, the content bridges academic rigor and real-world application, making advanced neurocognitive optimization accessible to motivated learners seeking evidence-based self-improvement.",
-    "summary_zh": "Dr. Tommy Wood通过神经科学视角，系统解析提升认知能力的科学方法，强调运动、饮食与认知挑战在神经可塑性、神经发生与突触修剪中的核心作用。内容涵盖从促进记忆的营养策略（如欧米伽-3）到通过高强度间歇训练优化脑健康，再到康复协议（如创伤性脑损伤后使用创ine与物理治疗），将学习视为基于挑战的主动过程，触及流动状态与技艺巅峰。其证据驱动的方法使高阶脑优化对大众可及，体现了将学术洞察转化为可操作生活方式的价值。",
-    "best_quote_en": "Learning is not just about acquiring information—it's about building the brain's capacity to adapt, change, and thrive through structured challenge and sustained practice.",
-    "best_quote_zh": "学习不仅仅是获取信息，更是通过有结构的挑战与持续实践，构建大脑适应、变化并蓬勃发展的能力。"
-  },
-  {
-    "id": 871,
-    "title": "Weekly Review",
-    "title_zh": "每周回顾",
-    "title_en": "Weekly Review",
-    "model_used": "baidu/ernie-5.5-flash-preview:free",
-    "translation_model_used": null,
-    "source": "Harper’s Magazine",
-    "link": "https://harpers.org/2026/12/weekly-review-macys-thanksgiving-day-parade-level-three-incident-lunch-lead-azide-detonation-cyberattacks-video-gaming-batmobile-gta-hacker/",
-    "tags": [
-      "update",
-      "legal",
-      "politics",
-      "controversial"
-    ],
-    "tags_zh": [
-      "动态",
-      "法律法规",
-      "政治时事",
-      "争议观点"
-    ],
-    "date": "2026-12-01",
-    "summary_en": "This Harper's Weekly Review is a masterclass in tonal collapse—a deadpan collage where genuine crises (spy-agency breaches executed via free Chinese AI, lead-azide detonations, a misdiagnosis costing a man his penis) sit beside pure farce (a turkey fleeing its own pardon, an Ontario premier promising to blast intruders). What fascinates me is the structural argument embedded in the juxtaposition: institutional authority speaks in one flat register regardless of stakes. Officials declare mass-casualty incidents over lunch poisoning; a Treasury CIO shrugs that 'the computers are doing it on their own'; a mayor dismisses expertise itself. The piece suggests a governance vacuum where AI executives float surrendering decision-making, the Pentagon weighs wartime law to retain a chip CEO, and a million satellites are approved as a data center. The humor is not relief from the horror—it is the horror, rendered legible. Read seriously, it is an argument that absurdity has become the native dialect of power.",
-    "summary_zh": "这篇《哈泼斯》每周回顾堪称冷面幽默的典范：间谍机构被攻破、含铅炸药引爆、误诊致截肢等真实危机，与火鸡逃避特赦、省长扬言轰门等荒诞并置。令我着迷的是其结构隐喻——无论事态轻重，官方语调始终如一。当AI高管讨论交出决策权、五角大楼考虑动用战时法律挽留芯片巨头，荒诞本身已成权力的母语。笑点不是对恐怖的缓解，而正是恐怖的可读形态。",
-    "best_quote_en": "\"We are,\" Huang told employees, \"the most apolitical company.\"",
-    "best_quote_zh": "“我们，”黄仁勋对员工说，“是最不涉及政治的公司。”"
-  },
-  {
     "id": 872,
     "title": "Slayyyter – ‘Wor$t Man In America’ review: a glittering, bruised, second act",
     "title_zh": "Slayyyter –《美国最烂男人》评论：一个闪耀而受伤的第二幕",
@@ -2522,5 +2395,128 @@
     "summary_zh": "这是《纽约客》杂志一则轻松幽默的卡通与谜题专题，设定外星人接管了编辑部，挑战读者将卡通画家与其外星人肖像匹配。表面是娱乐，实则探讨了幽默与想象如何应对宇宙未知。克里斯托弗·尼曼的背景插画将日常办公室生活与外星入侵奇观相连接。谜题形式将被动阅读转化为主动参与，暗示即便是推测性小说，也能成为欣赏艺术与认知游戏的载体。将不可理解的外星世界通过卡通语言“本土化”，体现了人类创造力对未知的驯化尝试。",
     "best_quote_en": "While our editors were distracted by worldly woes, a fleet of extraterrestrials descended upon the New Yorker offices and took over this year's Cartoons & Puzzles issue.",
     "best_quote_zh": "当我们的编辑被世俗烦恼分散注意力时，一支外星舰队降临《纽约客》办公室，接管了今年的卡通与谜题专题。"
+  },
+  {
+    "id": 967,
+    "title": "The Sandman: Overture / The Whisper",
+    "title_zh": "《睡魔：序曲》/《低语》",
+    "title_en": "The Sandman: Overture / The Whisper",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/the-sandman-overture-the-whisper/",
+    "tags": [
+      "learn",
+      "design",
+      "case-study"
+    ],
+    "tags_zh": [
+      "学习",
+      "设计创意",
+      "案例研究"
+    ],
+    "date": "2026-12-22",
+    "summary_en": "This dual review celebrates two visually stunning books that push the boundaries of storytelling. Neil Gaiman's *The Sandman: Overture* is a prequel that functions as a Möbius strip, enriching the original series while standing alone. J.H. Williams III's collage-like art and Dave Stewart's vivid colors create dreamscapes that defy comic conventions, with fold-out pages that are integral to the narrative. The deluxe edition includes extensive behind-the-scenes interviews, offering a masterclass in comic creation. Pamela Zagarenski's *The Whisper* is a children's picture book about a girl who borrows a magical wordless book and learns to craft her own stories. It invites readers to become storytellers, celebrating the magic of imagination. Both works share a meta-narrative quality, exploring the power of stories to transform and transport. The review highlights how these books not only entertain but also inspire creativity, making them essential for fans of the medium and newcomers alike.",
+    "summary_zh": "这篇双重书评盛赞了两本在视觉与叙事上突破界限的作品。尼尔·盖曼的《睡魔：序曲》作为前传，巧妙串联起整个系列，形成莫比乌斯环式的结构。J.H.威廉姆斯三世拼贴般的画风与戴夫·斯图尔特鲜活的色彩共同营造出梦幻般的场景，其中跨页折页不仅是视觉奇观，更是叙事的关键。豪华版更收录了详尽的幕后访谈，堪称漫画创作的大师课。帕梅拉·扎加伦斯基的《低语》则是一本关于无字魔法书的儿童绘本，讲述一个小女孩学会讲述自己故事的过程，邀请读者一同参与创作。两部作品都带有元叙事色彩，探讨故事的力量如何改变和启迪我们。书评人认为，这些书不仅能娱乐读者，更能激发创造力，是漫画迷和新读者都不容错过的佳作。",
+    "best_quote_en": "Overture is like reading a dream.",
+    "best_quote_zh": "《序曲》读起来就像一场梦。"
+  },
+  {
+    "id": 968,
+    "title": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
+    "title_zh": "迷幻剂如何改变你的大脑 | Gül Dölen博士访谈",
+    "title_en": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/how-psychedelics-change-your-brain-gul-dolen",
+    "tags": [
+      "analyze",
+      "science",
+      "ai-research"
+    ],
+    "tags_zh": [
+      "分析",
+      "科学研究",
+      "AI研究"
+    ],
+    "date": "2026-12-21",
+    "summary_en": "This Huberman Lab episode features neuroscientist Gül Dölen's groundbreaking work on psychedelics as 'master keys' for reopening critical periods of neuroplasticity. Rather than viewing psychedelics merely as serotonin agonists, Dölen's research reveals they restore juvenile-like plasticity across diverse compounds (MDMA, psilocybin, LSD, ketamine, ibogaine) through a shared metaplasticity mechanism. The implications are profound: pairing psychedelics with targeted therapy during these reopened windows could revolutionize stroke rehabilitation, autism treatment, and trauma therapy. Dölen's octopus MDMA experiment—showing conserved social reward circuitry across 500 million years of evolution—is particularly striking. The conversation thoughtfully balances therapeutic promise with risks: cardiac concerns with ibogaine, the necessity of therapeutic scaffolding, and why 'set and setting' aren't just harm reduction but mechanistic requirements for directing plasticity. This reframes mental illness not as chemical imbalance but as maladaptive learning—fundamentally shifting treatment paradigms.",
+    "summary_zh": "Dölen教授重新定义了迷幻剂：它们不是单纯的血清素激动剂，而是重启大脑“关键期”可塑性的“万能钥匙”。从章鱼实验到中风康复，跨越5亿年进化保守的社会奖赏回路令人震撼。这将精神疾病从“化学失衡”重构为“适应不良的学习”，配合治疗的可塑性窗口期可能彻底改变创伤、自闭症、中风的治疗范式。但风险同样真实：伊博格因的心脏毒性、治疗支架的必要性、“设定与环境”不仅是减害更是机制要求。这是神经科学最激动人心的前沿之一。",
+    "best_quote_en": "Psychedelics are not just drugs that produce altered states of consciousness; they are master keys that reopen critical periods of plasticity, allowing us to rewrite maladaptive learning that underlies so many neuropsychiatric disorders.",
+    "best_quote_zh": "迷幻剂不仅仅是产生意识改变状态的药物；它们是重启可塑性关键期的万能钥匙，让我们能够重写许多神经精神疾病背后的适应不良学习。"
+  },
+  {
+    "id": 969,
+    "title": "Weekly Review",
+    "title_zh": "周评：巴菲特逝世、黄仁勋听证、盖茨与马斯克交锋、舒默连任、太空趣事",
+    "title_en": "Weekly Review: Buffett's Death, Huang's Testimony, Gates-Musk Feud, Schumer's Win, Space Oddities",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Harper’s Magazine",
+    "link": "https://harpers.org/2026/12/weekly-review-warren-buffett-jensen-huang-memory-disorder-gates-usaid-slush-schumer-win-baton-pass-alito-upload-execution-space-poutine/",
+    "tags": [
+      "update",
+      "politics",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "动态",
+      "政治时事",
+      "未来预测"
+    ],
+    "date": "2026-12-08",
+    "summary_en": "Harper's Weekly Review delivers its signature deadpan curation of a week where the absurd and the consequential collide. The lead item—a fabricated report of Warren Buffett's death triggering a $157B charitable redistribution and stock dip—functions as dark satire on market fragility and legacy theater. Jensen Huang's congressional grilling (260 \"I don't know/recall\" responses) exposes the performative nature of tech-national security theater, where memory becomes a strategic liability. The Gates-Musk feud over USAID reveals billionaire philanthropy as both genuine moral project and personal score-settling. Schumer's victory despite public preference for Van Hollen illustrates the Democratic Party's gerontocratic inertia, his \"pass the baton\" pledge ringing hollow after a secret-ballot coronation. Justice Alito's consciousness-upload musings during a gun case oral argument epitomize a Court untethered from accountability. The Nidal Hasan execution by firing squad—first since WWII—marks a grim milestone in military justice. Yet the piece's genius lies in its closing vignettes: an Uncrustables shortage, Canadian space poutine, an orbital marathon, a Moon rover tire on Facebook Marketplace, smart-glasses self-surveillance, and a cat burglar's interior design critiques. These aren't palate cleansers; they're the real story—life persisting in its mundane, ridiculous glory beneath the theater of power.",
+    "summary_zh": "哈珀周评以标志性的冷峻笔触，拼贴出一周荒诞与重大的碰撞。巴菲特「死讯」引发的千亿慈善重组与股价波动，讽刺市场脆弱与遗产表演；黄仁勋260次「不记得」的听证表演，暴露科技民族主义的记忆博弈；盖茨与马斯克因USAID互撕，揭示亿万富翁慈善既是道德工程也是私人恩怨；舒默逆民意连任并承诺「交接棒」，演绎民主党老人政治的惯性；阿利托在枪案辩论中畅想上传意识延续任期，象征最高法院的无责狂傲；哈桑枪决为二战来首例军事处决。但结尾才是灵魂：Uncrustables断货、太空素食薯条、轨道马拉松、Facebook卖月球车轮胎、智能眼镜自拍破案、留便条评价装修的女贼。这些不是调剂，而是真实——权力戏剧下，生活以琐碎荒诞的姿态顽强生长。",
+    "best_quote_en": "\"This is where I pass the baton,\" he said. — Chuck Schumer, after winning a leadership vote the Democratic public opposed, vowing to retire rather than seek reelection.",
+    "best_quote_zh": "\"这里是我交接棒的地方。\" ——舒默，在赢得民主党选民反对的领袖选举后，承诺任期结束退休而不寻求连任。"
+  },
+  {
+    "id": 970,
+    "title": "Pharmacy",
+    "title_zh": "药房",
+    "title_en": "Pharmacy",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/pharmacy/",
+    "tags": [
+      "solve",
+      "medicine",
+      "lifestyle"
+    ],
+    "tags_zh": [
+      "解决",
+      "医学健康",
+      "生活方式"
+    ],
+    "date": "2026-12-21",
+    "summary_en": "This Cool Tools article presents three practical, user-tested solutions for outdoor safety and health challenges. First, Ivy Block offers a proactive, sunscreen-like application method for preventing poison oak and ivy rashes, directly addressing the specific needs of Northern California mountain bikers through pre-exposure protection rather than post-exposure treatment. Second, Dr. Paul Auerbach's 'Medicine for the Outdoors' provides essential, actionable wilderness first aid knowledge framed as critical preparedness—emphasizing that safety comes from skill acquisition rather than equipment alone, with clear guidance on pre-trip study and practice routines. Third, 'The Well-Stocked Home Pharmacy' delivers structured, location-specific medical recommendations prioritizing dry/cool storage solutions and rapid-access organization through compartmentalized kits, with evidence-based drug selections for common emergencies. Collectively, these resources demonstrate how targeted, practical knowledge and preparation—not just products or gear—drive effective outdoor safety and health outcomes.",
+    "summary_zh": "这篇Cool Tools文章精选了三款实用工具，解决户外安全与健康难题：Ivy Block以涂抹式预防法取代传统Tecnu，专为北加州山地自行车手设计，实测有效；Auerbach的《户外医疗》将野外急救知识转化为可操作的生存指南，强调技能熟练比装备更关键；Alan Greene的《家庭药柜指南》则从储存环境到分装方案，提供科学依据的常规药品清单，突出预防与应急处置的逻辑闭环。三者共同证明，户外安全源于针对性知识准备与系统化准备，而非被动拥有物品。",
+    "best_quote_en": "Safety is knowing how to prevent injury and illness and how to respond if it occurs.",
+    "best_quote_zh": "安全在于知道如何预防伤害和疾病，以及在发生时如何应对。"
+  },
+  {
+    "id": 971,
+    "title": "Neuroscience of Emotions & Tools for Improving Emotion Regulation | Dr. Ralph Adolphs",
+    "title_zh": "情绪的神经科学与改善情绪调节的工具 | 拉尔夫·阿道夫斯博士",
+    "title_en": "Neuroscience of Emotions & Tools for Improving Emotion Regulation | Dr. Ralph Adolphs",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/neuroscience-of-emotions-and-tools-for-improving-emotion-regulation-ralph-adolphs",
+    "tags": [
+      "update",
+      "psychology"
+    ],
+    "tags_zh": [
+      "动态",
+      "心理学"
+    ],
+    "date": "2026-08-17",
+    "summary_en": "This conversation with Caltech professor Ralph Adolphs explores the neuroscience of human emotions, challenging common assumptions about emotional storage in the body and the reliability of facial expressions as emotional signals. The discussion covers emotional qualities like priority, valence, scalability, and persistence, while examining how emotions shape attention and decision-making. Practical regulation tools include cognitive reappraisal, cold exposure, situational avoidance, mental stillness training, and meditation. The dialogue bridges scientific understanding with actionable wellbeing practices, touching on emotional granularity, the insula's role in bodily emotional perception, and connections between emotion, art, and social intelligence.",
+    "summary_zh": "与加州理工学院教授拉尔夫·阿道夫斯的对话，深入探讨了人类情绪的神经科学，挑战了关于情绪在身体中储存以及面部表情作为情绪信号可靠性的常见假设。讨论涵盖了优先级、效价、可扩展性和持久性等情绪特质，同时探讨了情绪如何塑造注意力和决策。实用的调节工具包括认知重评、冷暴露、情境回避、心理静止训练和冥想。对话将科学理解与可操作的幸福感实践相互连接，涉及情绪颗粒度、岛叶在身体情绪感知中的作用，以及情绪与艺术和社会智能之间的联系。",
+    "best_quote_en": "Emotions are not simply stored in the body; they are dynamic processes that shape our attention, decision-making, and perception of the world.",
+    "best_quote_zh": "情绪不仅仅是储存在身体里的东西；它们是塑造我们注意力、决策和对世界感知的动态过程。"
   }
 ]
