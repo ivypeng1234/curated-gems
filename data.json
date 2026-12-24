@@ -1,132 +1,5 @@
 [
   {
-    "id": 872,
-    "title": "Slayyyter – ‘Wor$t Man In America’ review: a glittering, bruised, second act",
-    "title_zh": "Slayyyter –《美国最烂男人》评论：一个闪耀而受伤的第二幕",
-    "title_en": "Slayyyter – ‘Wor$t Man In America’ review: a glittering, bruised, second act",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "NME",
-    "link": "https://www.nme.com/reviews/album/slayyyter-worst-man-in-america-review-3977350",
-    "tags": [
-      "analyze",
-      "music-arts",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "音乐艺术",
-      "未来预测"
-    ],
-    "date": "2026-12-04",
-    "summary_en": "This NME review examines Slayyyter’s 'Wor$t Man In America' as a companion piece to her debut 'Wor$t Girl In America,' marking her transition from perennial 'up-and-comer' to established pop star. The album’s core innovation lies in its mirror structure: nine tracks that re-examine material from the original through a lens of introspection rather than rage. Where the first album delivered feral punk-pop catharsis, this 'brother' album offers wounded melancholy, delicate vocals, and cinematic arrangements. The review highlights how Slayyyter talks to herself rather than handing her work to collaborators, creating a personal victory lap. Tracks like 'Crank 2' and 'Hey Boyyy' demonstrate her ability to invert themes while maintaining sonic bite. The analysis suggests this represents a genuine artistic evolution—less cathartic release, more thoughtful reflection—positioning her for what could be a generational run in pop music.",
-    "summary_zh": "这篇NME评论将Slayyyter的《美国最烂男人》视为其首张专辑《美国最烂女孩》的伴侣作品，标志着她从永恒的“新星”转型为真正的流行巨星。专辑的核心创新在于其镜像结构：九首曲目以内省而非愤怒的视角重新审视原始素材。与首张专辑的狂野朋克朋克宣泄不同，这张“兄弟”专辑提供了受伤的忧郁、细腻的嗓音和电影般的编曲。评论强调Slayyyter选择与自己对话而非将作品交给合作者，创造了一场个人的胜利巡礼。《Crank 2》和《Hey Boyyy》等曲目展示了她在保持声音锋芒的同时颠覆主题的能力。分析表明这代表了真正的艺术演进——宣泄释放减少，深思熟虑增加——使她有望在流行乐坛开启跨代的统治。",
-    "best_quote_en": "On ‘Wor$t Man In America’, Slayyyter isn’t trying to match the cathartic release of its source, but rather flip it into something completely unexpected.",
-    "best_quote_zh": "在《美国最烂男人》中，Slayyyter并非试图匹配其源头的宣泄释放，而是将其翻转成完全出乎意料的东西。"
-  },
-  {
-    "id": 873,
-    "title": "A Familiar Face: Chi McBride (1961-2026)",
-    "title_zh": "熟悉的面孔：奇·麦克布赖德（1961-2026）",
-    "title_en": "A Familiar Face: Chi McBride (1961-2026)",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "RogerEbert.com",
-    "link": "https://www.rogerebert.com/tributes/a-familiar-face-chi-mcbride-1961-2026",
-    "tags": [
-      "analyze",
-      "music-arts",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "音乐艺术",
-      "案例研究"
-    ],
-    "date": "2026-12-03",
-    "summary_en": "This piece is a heartfelt tribute to Chi McBride, examining his career as a quintessential 'TV foundation' actor. Rather than focusing on traditional stardom, the author highlights McBride's unique ability to provide a reliable, grounding presence across decades of television. The analysis traces his journey from gospel music to pivotal roles in 'The John Larroquette Show,' 'Boston Public,' and 'Pushing Daisies,' emphasizing his unshowy gravity and intelligence in role selection. It explores the tension between his commercial visibility in shows like 'Hawaii Five-0' and his artistic depth in more niche projects, framing his passing as a loss to the very stability of television itself.",
-    "summary_zh": "这篇文章是对奇·麦克布赖德的深情悼念，将其定义为电视领域的“基石”演员。作者并非关注传统的明星光环，而是赞赏他那种能让任何新项目从第一集起就显得舒适可靠的稳重气质。文章回顾了他从福音音乐到《波士顿公共》和《推手》等作品的演艺生涯，强调他在角色选择上的智慧与不张扬的严肃感。文中探讨了他在商业大片与小众佳作之间所展现的深度张力，将他的离世视为对电视稳定性的一次损失。",
-    "best_quote_en": "It takes a reliable presence, an ability to ground a new project in a way that almost makes it feel comfortable from the first time you watch it.",
-    "best_quote_zh": "需要一种可靠的存在感，一种能够让新项目从第一次观看起就显得舒适的稳重能力。"
-  },
-  {
-    "id": 874,
-    "title": "So You Want to Change Your Life",
-    "title_zh": "想改变你的生活",
-    "title_en": "So You Want to Change Your Life",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "The Marginalian",
-    "link": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
-    "tags": [
-      "update",
-      "science",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "动态",
-      "科学研究",
-      "未来预测"
-    ],
-    "date": "2026-12-02",
-    "summary_en": "Maria Popova's poetic meditation on transformation reframes life change not as escape, but as deep excavation. Through vivid imagery of continents, oceans, and ancient stone, she suggests that true transformation involves carrying our histories forward rather than abandoning them. The piece transcends mere self-help, offering instead a philosophical perspective on how our past shapes our capacity for reinvention. Popova's lyrical prose invites readers to view their desired changes as part of a larger, ongoing narrative—one where the 'mountains still standing' within us persist across all transformations. This is both a reflection on personal agency and an acknowledgment of the structural forces that constitute identity.",
-    "summary_zh": "波波娃的变革诗意冥想重新定义了生活的改变，不是逃避，而是深度挖掘。通过群岛、海洋和古老石头的生动意象，她表明真正的转变涉及向前承载我们的历史，而非抛弃它们。这篇文章超越了普通的自助范畴，提供了关于我们的过去如何塑造我们再造能力的哲学视角。波波娃的抒情散文邀请读者将渴望的改变视为更大、持续的叙事一部分——其中‘依然屹立的山’在我们经历所有转变中保持存在。这同时是对个人能动性的反思，也是对构成身份的结构性力量的认可。",
-    "best_quote_en": "\"But then when they suddenly part you will see the mountains still standing, the old stone that was there before it broke into continents and welled into ocean, and pooled into life, before hemoglobin and heartbreak.\"",
-    "best_quote_zh": "\"但当它们突然分开时，你会看到依然屹立的群山，那是在群岛破碎、汇聚成海之前就已存在的旧石，汇聚成生命，在血红色的血红蛋白和心碎之前。\""
-  },
-  {
-    "id": 875,
-    "title": "‘Connections’ answers and hints for today, December 4",
-    "title_zh": "《Connections》今日答案与提示：12月4日",
-    "title_en": "'Connections' answers and hints for today, December 4",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "NME",
-    "link": "https://www.nme.com/guides/gaming-guides/connections-answers-hints-groups-today-3557066",
-    "tags": [
-      "solve",
-      "gaming",
-      "design"
-    ],
-    "tags_zh": [
-      "解决",
-      "游戏开发",
-      "设计创意"
-    ],
-    "date": "2026-12-04",
-    "summary_en": "This NME guide provides the complete solution for NYT Connections #1272 (December 4), offering both progressive hints and final answers. The puzzle's four categories demonstrate clever wordplay: 'stinky' (foul, funky, rank, ripe) uses synonyms with varying registers; 'movie listing info' (cast, rating, runtime, synopsis) tests domain-specific knowledge; 'taxonomic ranks' (class, family, kingdom, order) requires scientific literacy; and the fiendish 'homophones of slang for toilet' (cannes→can, jawn→john, lieu→loo, thrown→throne) demands phonetic lateral thinking. The article's structure—hints first, then category names, then full answers—respects the player's agency to solve incrementally. What's intellectually satisfying is how the purple group exploits the gap between spelling and sound, forcing solvers to vocalize words mentally. This puzzle epitomizes why Connections frustrates and delights: it's not about vocabulary but about cognitive flexibility, pattern recognition across semantic, syntactic, and phonological dimensions.",
-    "summary_zh": "这份NME指南提供了NYT Connections第1272期（12月4日）的完整解析，采用分层提示设计尊重玩家自主性。四个分类极具巧思：'stinky'考察同义词语域差异，'movie listing info'测试领域知识，'taxonomic ranks'要求科学素养，而紫组'homophones of slang for toilet'（cannes→can, jawn→john, lieu→loo, thrown→throne）则强迫解题者在拼写与发音的鸿沟中跳跃。最令我着迷的是紫组如何利用同音异义打破视觉思维定势——这正是Connections的魅力所在：它考察的不是词汇量，而是跨语义、句法、音系维度的认知灵活性与模式识别能力。",
-    "best_quote_en": "Think beyond what a word means literally, try to see subtle patterns, and your luck with Connections will improve drastically.",
-    "best_quote_zh": "跳出字面含义，尝试捕捉细微模式，你的Connections解题运气将大幅提升。"
-  },
-  {
-    "id": 876,
-    "title": "Thai Netflix Melodrama “Empress of Flames” is Sumptuous, Seductive, and Frustrating",
-    "title_zh": "泰剧《火之女皇》：奢华、诱人且令人沮丧",
-    "title_en": "Thai Netflix Melodrama \"Empress of Flames\" is Sumptuous, Seductive, and Frustrating",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "RogerEbert.com",
-    "link": "https://www.rogerebert.com/streaming/empress-of-flames-thai-netflix-tv-review-2026",
-    "tags": [
-      "analyze",
-      "programming",
-      "design",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "编程开发",
-      "设计创意",
-      "案例研究"
-    ],
-    "date": "2026-12-03",
-    "summary_en": "Empress of Flames delivers a visually sumptuous experience that dazzles with intricate costumes and lush production design, yet struggles under the weight of its own narrative conventions. The series excels when it immerses viewers directly in a Burmese court without Western guides, creating a disorienting but rewarding cultural authenticity. However, the show falters with offensively stereotypical LGBTQ plotlines that rely on harmful prejudices rather than nuanced storytelling. Character development suffers particularly in the portrayal of Buraphakham, a one-dimensional villain whose backstory is glossed over for shock value. While Ananthip, Muang Khum, and Sekharathewi offer compelling sympathetic arcs exploring the cost of power, the production remains frustratingly uneven—beautiful to behold but marred by detours that cheapen an otherwise fascinating world of court intrigue and political maneuvering.",
-    "summary_zh": "《火之女皇》是一部视觉盛宴，服装设计精致，布景奢华，但叙事上却屡屡掉链子。剧集最佳之处在于直接沉浸缅甫宫廷，无西方引导员的文化真实感值得赞赏。然而，其LGBTQ情节依赖有害刻板印象，缺乏细腻处理；角色塑造也显单薄，尤其是暴君伯拉法康，其悲剧背景被浪费用作惊悚噱头。安娜蒂普、木 khum 和色哈拉特维等角色的悲剧性轨迹颇为引人入胜，探讨了权力的代价，但整体仍是一部令人沮丧的不均衡之作，美中不足。",
-    "best_quote_en": "The artistry and expense of this show are evident, creating a world in itself with its own fascinating rules and intrigues.",
-    "best_quote_zh": "这部剧的艺术感和制作成本显而易见，构建了一个有着自己迷人规则和错综复杂的世界。"
-  },
-  {
     "id": 877,
     "title": "100 Objects #27: Desert Storm Trading Cards",
     "title_zh": "100 Objects #27: 沙漠风暴交易卡",
@@ -2518,5 +2391,130 @@
     "summary_zh": "与加州理工学院教授拉尔夫·阿道夫斯的对话，深入探讨了人类情绪的神经科学，挑战了关于情绪在身体中储存以及面部表情作为情绪信号可靠性的常见假设。讨论涵盖了优先级、效价、可扩展性和持久性等情绪特质，同时探讨了情绪如何塑造注意力和决策。实用的调节工具包括认知重评、冷暴露、情境回避、心理静止训练和冥想。对话将科学理解与可操作的幸福感实践相互连接，涉及情绪颗粒度、岛叶在身体情绪感知中的作用，以及情绪与艺术和社会智能之间的联系。",
     "best_quote_en": "Emotions are not simply stored in the body; they are dynamic processes that shape our attention, decision-making, and perception of the world.",
     "best_quote_zh": "情绪不仅仅是储存在身体里的东西；它们是塑造我们注意力、决策和对世界感知的动态过程。"
+  },
+  {
+    "id": 972,
+    "title": "Framed answer today – here’s the solution for December 24",
+    "title_zh": "Framed 今日答案 – 12月24日解答方案",
+    "title_en": "Framed answer today – here's the solution for December 24",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "NME",
+    "link": "https://www.nme.com/guides/gaming-guides/framed-answer-today-3192186",
+    "tags": [
+      "solve",
+      "gaming"
+    ],
+    "tags_zh": [
+      "解决",
+      "游戏开发"
+    ],
+    "date": "2026-12-24",
+    "summary_en": "NME's Framed puzzle for December 24 presents an American Christmas buddy comedy from 2015 directed by Jonathan Levine, starring Seth Rogen, Anthony Mackie, and Joseph Gordon-Levitt. The puzzle exemplifies the browser-based trend popularized by Wordle, using stills from films that progressively reveal more context with each incorrect guess. What makes this particularly engaging is the strategic layer of using previous answers as meta-knowledge - the list of recent solutions serves as a narrowing field for pattern recognition. The game's design cleverly balances immediate problem-solving with longer-term strategic thinking, as players can leverage the sequential answer history to inform subsequent guesses. This creates a fascinating dynamic where today's solution depends partly on yesterday's context, transforming a simple film-identification game into a study in cumulative knowledge and predictive pattern analysis.",
+    "summary_zh": "NME 12月24日的 Framed 谜题呈现了2015年乔纳森·莱文执导的美国圣诞 buddy 喜剧片。该谜题体现了类似 Wordle 的浏览器游戏浪潮，通过电影定格图片有限信息猜测，每答错揭示新画面提供更多上下文。最有趣的是利用之前的答案作为元知识——最近的答案列表为模式识别提供了收窄的领域。游戏设计巧妙地平衡了即时解决问题与长期战略思考，玩家可以利用顺序答案历史来指导后续猜测。这将一个简单的电影识别游戏转变为累积知识和预测模式分析的研究，其中今天的解答部分依赖于昨天的语境。",
+    "best_quote_en": "Today's puzzle is an American Christmas buddy comedy film.",
+    "best_quote_zh": "今天的谜题是一部美国圣诞 buddy 喜剧片。"
+  },
+  {
+    "id": 973,
+    "title": "The Great Craft of 2026, Part Two",
+    "title_zh": "2026年伟大工艺，第二部分",
+    "title_en": "The Great Craft of 2026, Part Two",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "RogerEbert.com",
+    "link": "https://www.rogerebert.com/features/the-great-craft-of-2026-part-two",
+    "tags": [
+      "analyze",
+      "music-arts",
+      "case-study"
+    ],
+    "tags_zh": [
+      "分析",
+      "音乐艺术",
+      "案例研究"
+    ],
+    "date": "2026-12-23",
+    "summary_en": "This Roger Ebert feature explores exceptional film craftsmanship across 2026 cinema, spotlighting costume design in stop-motion 'Wildwood' where Deborah Cook builds miniature garments at one-fifth scale with laser-etched velvet and hidden wire structures. The piece examines Tony Gilroy's 'Behemoth!' featuring nine composers for authentic recording sessions, Rafael Manuel's satirical cinematography in 'Filipiñana' using a Manila golf course for class commentary, Aleshea Harris's directorial debut 'Is God Is' blending Blaxploitation with feminist rage, production design in 'Backrooms' creating unsettling liminal spaces, and songwriting in Jesse Eisenberg's 'The Debut' alongside costume design in Emerald Fennell's controversial 'Wuthering Heights.' Each analysis reveals how technical craft serves narrative purpose, demonstrating that film artistry extends beyond performance and direction into every tactile and auditory detail. The collection celebrates unsung craftspeople whose invisible labor shapes audience experience, from fabric physics in puppetry to musical scores that impose anatomical presence on viewers.",
+    "summary_zh": "这篇罗杰·伊伯特的专题文章探讨了2026年电影中的卓越工艺，涵盖了定格动画《荒野林地》中黛博拉·库克的微型服装设计、托尼·吉尔罗伊《巨兽！》中九位作曲家的录音场景、拉斐尔·曼努埃尔《菲律皮尼亚》用马尼拉高尔夫球场进行阶级评论的摄影、阿莱夏·哈里斯《是上帝是》将布莱克斯ploitation与女权主义愤怒相结合的处女作、《后室》中令人不安的限制空间的制作设计、杰西·艾森伯格《首演》中的歌曲创作，以及埃默ラル德·芬内尔《呼啸山庄》中颇具争议的服装设计。每篇分析都揭示了技术工艺如何服务于叙事目的，证明电影艺术远不止于表演和导演，延伸至每一个触觉和听觉细节。文章赞颂了那些塑造观众体验的无名工匠，从木偶的布料物理到强加给观众解剖学存在感的配乐。",
+    "best_quote_en": "Deborah Cook's innovative genius illustrates how far imagination can soar beyond standard expectations of what costume design has become and will be for the stop-motion world and beyond.",
+    "best_quote_zh": "黛博拉·库克的创新天才说明，想象力可以超越服装设计的标准期望，在定格动画世界及其之外达到多远。"
+  },
+  {
+    "id": 974,
+    "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+    "title_zh": "无目标的艺术：日本弓道大师关于如何放下自我以抓住目标的智慧",
+    "title_en": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "The Marginalian",
+    "link": "https://www.themarginalian.org/2026/12/22/zen-archery/",
+    "tags": [
+      "solve",
+      "design",
+      "music-arts",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "解决",
+      "设计创意",
+      "音乐艺术",
+      "未来预测"
+    ],
+    "date": "2026-12-22",
+    "summary_en": "This piece explores Eugen Herrigel's transformative journey studying kyūdō under master Awa Kenzō, revealing a profound paradox: the things most worth having—creativity, presence, love—recede the more purposefully we grasp for them. Through the lens of Zen archery, Herrigel discovers that mastery emerges not from striving but from 'purposeless tension' and unselfing, where the archer becomes 'being breathed' rather than breathing. The essay connects this ancient wisdom to wu-wei, active surrender, and the counterintuitive truth that genuine achievement requires releasing the willful self. It challenges our achievement-obsessed culture by suggesting that fulfillment arrives not through exertion but through open receptivity—like a ripe fruit bursting open rather than a fist forced open.",
+    "summary_zh": "这篇文章通过德国哲学家赫里格尔学习日本弓道的经历，揭示了一个深刻的悖论：创造力、当下、爱等最珍贵的事物，往往在我们越是刻意追求时越远离。通过禅宗弓道，赫里格尔发现真正的掌控不来自努力，而来自“无目的的张力”和去自我化——射手不是在呼吸，而是“被呼吸”。这种古老智慧与“无为”和“主动放弃”相通，挑战了我们成就导向的文化：真正的满足不是通过用力获得，而是通过开放的接纳，像成熟的果实自然裂开，而非紧握的拳头被强行打开。",
+    "best_quote_en": "The right shot at the right moment does not come because you do not let go of yourself. You do not wait for fulfillment, but brace yourself for failure.",
+    "best_quote_zh": "合适时机的正确射击，不是因为你不放下自我而到来。你不是等待成就，而是准备面对失败。"
+  },
+  {
+    "id": 975,
+    "title": "Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video",
+    "title_zh": "Travis Scott与‘GTA 6’女主角合作‘Burn This Shit Down’音乐视频",
+    "title_en": "Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music video",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "NME",
+    "link": "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
+    "tags": [
+      "update",
+      "music-arts"
+    ],
+    "tags_zh": [
+      "动态",
+      "音乐艺术"
+    ],
+    "date": "2026-12-23",
+    "summary_en": "Travis Scott's collaboration with Manni L. Perez, the actor who portrays Lucia in Grand Theft Auto 6, for the 'Burn This Shit Down' music video represents a fascinating convergence of gaming culture and mainstream music. The video transposes the game's Vice City setting into a live-action narrative, featuring Perez alongside Scott as they navigate encounters with police and criminal elements. This partnership underscores the growing permeability between video game intellectual property and other entertainment mediums, particularly as GTA 6's cultural footprint expands. Perez's trajectory—from nearly a decade of embodying Lucia to sudden mainstream recognition at The Game Awards 2026—highlights the unpredictable career paths within game development. The video serves not merely as promotion but as a testament to the shared creative DNA between Rockstar's open-world design and Scott's immersive artistic vision.",
+    "summary_zh": "Travis Scott与Manni L. Perez（GTA 6中的Lucia角色扮演者）合作‘Burn This Shit Down’音乐视频，是游戏文化与主流音乐的一次迷人交汇。视频将游戏中的Vice City设定转化为真人叙事，展现了Perez与Scott面对警察和犯罪分子的遭遇。这合作展示了视频游戏知识产权与其他娱乐媒介之间日益模糊的界限，特别是随着GTA 6文化影响力的扩大。Perez近十年塑造Lucia的历程，再到The Game Awards 2026突如其来的认可，凸显了游戏行业中不可预测的职业路径。这支音乐视频不仅是宣传，更是Rockstar开放世界设计与Scott沉浸式艺术愿景之间共享创造基因的证明。",
+    "best_quote_en": "\"Haven’t had a moment to process how life has changed. Exhausted, quite burnt out but overwhelmingly grateful,\" Perez wrote on Instagram, reflecting on the intense year following GTA 6's launch.",
+    "best_quote_zh": "\"人生都来不及好好处理了。精疲力竭，有点 burnout，但压倒性地感恩，”Perez在Instagram上写道，反映了GTA 6发布后那段强烈的时光。"
+  },
+  {
+    "id": 976,
+    "title": "Each Character is a New Universe: Luca Guadagnino and Yura Borisov on “Artificial”",
+    "title_zh": "每个字都是新宇宙：Luca Guadagnino与Yura Borisov谈《人工智能》",
+    "title_en": "Each Character is a New Universe: Luca Guadagnino and Yura Borisov on \"Artificial\"",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "RogerEbert.com",
+    "link": "https://www.rogerebert.com/interviews/artificial-luca-guadagnino-yura-borisov-interview",
+    "tags": [
+      "learn",
+      "ai-research",
+      "education",
+      "case-study"
+    ],
+    "tags_zh": [
+      "学习",
+      "AI研究",
+      "教育学习",
+      "案例研究"
+    ],
+    "date": "2026-12-23",
+    "summary_en": "This interview reveals how Luca Guadagnino’s \"Artificial\" transcends conventional biopic tropes by embedding real-time technological anxieties within intimate human narratives. The film’s evolving production design mirrors OpenAI’s volatile history, transforming it into both timely documentation and timeless meditation on mortality. Key insights emerge through food symbolism—waffles, burritos, and green juices—as physical manifestations of existential urgency—and through the director’s staging of vulnerability in mundane spaces like bathrooms. Yura Borisov’s performance captures Ilya Sutskever’s paradoxical tension between relentless innovation and human fragility, particularly in scenes where he embodies creation as both act of love and surrender to mortality. The most profound revelation emerges when Borisov connects his own parenting concerns to Ilya’s relationship with AI models, framing technological creation as an extension of parental stewardship. This perspective reframes AI’s \"salvific power\" not as technological triumph but as human attempts to transcend mortality through creation—ultimately revealing how the film subverts oligarch mythmaking by centering founders’ vulnerability rather than deifying them.",
+    "summary_zh": "这部影片超越常规传记片框架，将实时技术焦虑融入人性叙事。通过食物隐喻（华夫饼、冷汁杯）与日常场景（浴室对抗）展现科技创造的存在主义紧张，尤以Borisov饰演的Ilya Sutskever最为震撼——他将AI模型视为孩子般珍视，将育儿担忧与技术创造并置。影片揭示AI的\"救赎力\"实为人类对抗死亡的投射，而非技术胜利。通过剖析幕后采访与角色脆弱性，本片彻底颠覆了对科技先驱的神化叙事，转而聚焦创造者的肉身焦虑与永恒渴求，展现科技叙事中的深层人性维度。",
+    "best_quote_en": "Food is the 'human' part of this story because it is something these characters can smell and feel. Although they are trying to overcome their humanity with this technology, the presence of food and their need to eat remind them that they are mortal.",
+    "best_quote_zh": "食物是这些角色的“人性”所在——他们虽试图超越人性，但对食物的渴求却提醒他们自身的脆弱与死亡。"
   }
 ]
