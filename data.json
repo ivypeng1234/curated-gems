@@ -1,128 +1,5 @@
 [
   {
-    "id": 877,
-    "title": "100 Objects #27: Desert Storm Trading Cards",
-    "title_zh": "100 Objects #27: 沙漠风暴交易卡",
-    "title_en": "100 Objects #27: Desert Storm Trading Cards",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/100-objects-027-desert-storm-trading-cards/",
-    "tags": [
-      "update",
-      "ai-research"
-    ],
-    "tags_zh": [
-      "动态",
-      "AI研究"
-    ],
-    "date": "2026-12-04",
-    "summary_en": "This episode of 99% Invisible reveals how a seemingly trivial commercial product—the Desert Storm trading card set—became a cultural artifact at the intersection of entertainment, patriotism, and 24-hour news cycles. By examining cards featuring real military personnel and hardware from the Gulf War, the piece explores how media consumption was transformed during the early era of round-the-clock coverage. The cards served as both collectibles and normalized representations of warfare, reflecting a shift toward treating conflict as spectator sport. The episode is a thoughtful meditation on the ethics of commodifying war, the power of design to shape collective memory, and the unexpected ways history gets packaged for mass consumption.",
-    "summary_zh": "这期《99% invisible》揭示了沙漠风暴交易卡这一看似普通的商品，如何成为娱乐、爱国主义与24小时新闻周期交汇的文化遗产。通过分析印有真实军 personnel 和装备的卡片，节目探讨了在全天候新闻覆盖时代，媒体消费方式的转变。这些卡片既是收藏品，也是战争的常态化表现，反映了将冲突作为观赛项目的转变。节目深思如何通过设计塑造集体记忆，以及历史被大众消费包装的意外方式。",
-    "best_quote_en": "\"The cards were a way of making sense of a war that was being fought in real time, and making it consumable,\" says the producer, highlighting how the cards bridged entertainment and current events.",
-    "best_quote_zh": "\"这些卡片是对实时进行的战争进行理解，并让其变得可消费的方式\"，制作人表示，卡片架起了娱乐与时事的桥梁。"
-  },
-  {
-    "id": 878,
-    "title": "10 great British council estate films",
-    "title_zh": "10部伟大的英国市政公寓电影",
-    "title_en": "10 great British council estate films",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/lists/10-great-british-council-estate-films",
-    "tags": [
-      "analyze",
-      "society",
-      "music-arts",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "社会议题",
-      "音乐艺术",
-      "案例研究"
-    ],
-    "date": "2026-12-04",
-    "summary_en": "This BFI listicle by Miriam Balanescu serves as both a curated film guide and a sociological map of British social housing on screen. Triggered by Clio Barnard's new experimental feature 'I See Buildings Fall like Lightning' (2026), the piece traces a 40-year lineage from Franco Rosso's 'Babylon' (1980) to Charlotte Regan's 'Scrapper' (2023). What emerges is not merely a catalog of 'gritty realism' but a nuanced evolution of the council estate as a cinematic space: from a site of racial tension and Thatcherite abandonment ('Road', 'Nil by Mouth') to a stage for coming-of-age tenderness ('Ratcatcher', 'Fish Tank'), genre subversion ('Attack the Block'), and queer self-discovery ('Pretty Red Dress'). Balanescu astutely notes the ethical friction—residents pushing back against film crews treating their homes as 'backdrop for social misery'—which elevates the list beyond recommendation into a critique of representation. The selection favors directors with lived experience (Arnold, Ramsay, Regan), suggesting authenticity is the antidote to exploitation. A vital resource for understanding how British cinema has negotiated class, race, and the architecture of the welfare state.",
-    "summary_zh": "这份BFI片单不仅是观影指南，更是英国市政公寓在银幕上四十年的社会学地图。从《巴比伦》的种族张力到《拾荒者》的童话现实主义，市政公寓从「社会苦难的背景板」进化为阶级、种族、性别与福利国家建筑博弈的复杂舞台。巴拉内斯库敏锐指出居民抵制剧组将家园当作「都市神话素材」的伦理张力，且片单偏爱有生活经验的导演（阿诺德、拉姆齐、雷根），暗示真实性是反剥削的解药。看完仿佛走完了一段英国底层叙事的自我救赎史。",
-    "best_quote_en": "Rather than treating the estate as a backdrop for social misery or urban mythmaking, the best of these films avoid exploitation to offer nuanced visions of life in social housing, bringing passion, humour and insight, alongside the unvarnished realities.",
-    "best_quote_zh": "最好的这些电影并不把市政公寓当作社会苦难或都市神话制造的背景板，而是避免剥削，提供对社会住房生活细腻的愿景，在呈现未经修饰的现实的同时，也带来了激情、幽默与洞见。"
-  },
-  {
-    "id": 879,
-    "title": "“Memories under the sun” by Artist Andrea Evangelou",
-    "title_zh": "阳光下的记忆——Andrea Evangelou作品",
-    "title_en": "Memories under the sun by Andrea Evangelou",
-    "model_used": "baidu/ernie-5.5-flash-preview:free",
-    "translation_model_used": null,
-    "source": "BOOOOOOOM",
-    "link": "https://www.booooooom.com/2026/12/04/memories-under-the-sun-by-artist-andrea-evangelou/",
-    "tags": [
-      "update",
-      "music-arts"
-    ],
-    "tags_zh": [
-      "动态",
-      "音乐艺术"
-    ],
-    "date": "2026-12-04",
-    "summary_en": "Andrea Evangelou's series Memories under the sun presents a sun-drenched visual diary of fleeting summer moments. Through warm light, relaxed gestures, and intimate everyday scenes, the images evoke nostalgia without naming a specific place or time. The work balances clarity and softness, turning ordinary afternoons into something quietly cinematic. Viewers are invited to recall their own memories of heat, stillness, and companionship. Evangelou's approach feels personal yet open-ended, emphasizing atmosphere over narrative and suggesting that memory itself is shaped by light, color, and the gentle passage of time.",
-    "summary_zh": "Andrea Evangelou的系列作品《阳光下的记忆》像一本被夏日光照亮的视觉日记。温暖光线、放松姿态与日常亲密场景共同唤起怀旧情绪，却不指明具体时空。作品在清晰与柔和之间取得平衡，把平凡午后转化为安静而电影感的画面。观者被邀请回忆自己的炎热、静止与陪伴时刻。Evangelou的表达个人化却开放，强调氛围而非叙事，暗示记忆由光线、色彩和时间轻柔流动塑造。",
-    "best_quote_en": "Memory itself is shaped by light, color, and the gentle passage of time.",
-    "best_quote_zh": "记忆本身由光线、色彩和时间的轻柔流动所塑造。"
-  },
-  {
-    "id": 880,
-    "title": "Michael Caine obituary: Britain’s unflappable movie star",
-    "title_zh": "Michael Caine讣告：英国不惊动的电影之星",
-    "title_en": "Michael Caine obituary: Britain’s unflappable movie star",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/features/michael-caine-obituary-britains-unflappable-movie-star",
-    "tags": [
-      "analyze",
-      "economics",
-      "music-arts",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "经济金融",
-      "音乐艺术",
-      "未来预测"
-    ],
-    "date": "2026-12-03",
-    "summary_en": "This obituary charts Michael Caine's remarkable trajectory from working-class London to international stardom, revealing how his Cockney accent and 'unflappable' persona became defining characteristics of post-war British identity. Beyond the career highlights spanning over 130 films, the piece illuminates Caine's unique ability to simultaneously embody enduring sophistication and working-class authenticity - from his breakthrough role in Zulu through the iconic Harry Palmer series to his later collaborations with Christopher Nolan. What makes this analysis particularly compelling is its examination of Caine's political complexity and class consciousness, revealing a man who challenged societal conventions while remaining distinctly British. The article ultimately positions Caine not merely as a movie star but as a cultural barometer of British social mobility, class dynamics, and the evolving nature of masculinity across seven decades of cinematic history.",
-    "summary_zh": "这篇讣告追踪了迈克尔·凯恩从工人阶级伦敦到国际巨星的非凡轨迹，揭示了他的cockney口音和‘不惊动’人设如何成为战后英国身份的定义性特征。除了跨越130余部电影的职业生涯亮点，文章还揭示了凯恩独特的能力：同时具备持久的精致与工人阶级的真实——从《祖鲁》的突破性角色一路到Harry Palmer系列，再到与克里斯托弗·诺兰的合作。这篇分析最引人入胜之处在于探讨了凯恩的政治复杂性和阶级意识，展现了一个在挑战社会规范的同时依然保持英国特质的人。文章最终将凯恩定位为英国社会流动、阶级动态和七十多年电影历史中男性性质演变的文化温度计。",
-    "best_quote_en": "\"You're only supposed to blow the bloody doors off!\" - Caine's now-legendary line from The Italian Job that captured both his working-class roots and his ability to create iconic cultural moments.",
-    "best_quote_zh": "\"你只需要炸开那些 bloody 的门！\"——凯恩自《意大利之旅》中传奇的那句台词，捕捉了他工人阶级的根基和创造标志性文化时刻的能力。"
-  },
-  {
-    "id": 881,
-    "title": "“Rear Seat Diaries” by Photographer Ralph Milewski",
-    "title_zh": "《后座日记》摄影师Ralph Milewski",
-    "title_en": "\"Rear Seat Diaries\" by Photographer Ralph Milewski",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "BOOOOOOOM",
-    "link": "https://www.booooooom.com/2026/12/03/rear-seat-diaries-by-photographer-ralph-milewski/",
-    "tags": [
-      "analyze",
-      "ai-research"
-    ],
-    "tags_zh": [
-      "分析",
-      "AI研究"
-    ],
-    "date": "2026-12-03",
-    "summary_en": "Ralph Milewski's \"Rear Seat Diaries\" presents a compelling visual meditation on the often-overlooked perspective of the rear passenger seat. Through a curated sequence of 71 intimate photographs, the project transforms mundane travel moments into profound observations of human presence, spatial dynamics, and the quiet narratives embedded within automotive interiors. Milewski's work elevates the ordinary, inviting viewers to reconsider the photographic potential of constrained spaces and the subtle stories told through posture, light, and the geometry of the rear cabin. The series serves as both a technical exercise in compositional constraint and a poetic reflection on movement, observation, and the spaces we inhabit transitively.",
-    "summary_zh": "Ralph Milewski的\"后座日记\"通过71张亲密的照片，将常被忽视的后排乘客视角转化为深刻的观察。项目将平凡的旅行时刻提升为对人类存在、空间动力学和汽车内部嵌入的静默叙事的研究。Milewski的作品提升了平凡之物，邀请观众重新审视受限空间的摄影潜力，以及通过姿态、光线和后排内饰几何形状讲述的微妙故事。该系列既是受限条件下的技术练习，也是对运动、观察和我们所乘坐的过渡空间的诗意反思。",
-    "best_quote_en": "\"The rear seat is a space of transition, a liminal zone between destinations where stories unfold in quiet intervals.\"",
-    "best_quote_zh": "\"后座是一个过渡空间，在目的地之间是故事在安静的间隙中展开的临界区域。\""
-  },
-  {
     "id": 882,
     "title": "Write Like You Talk",
     "title_zh": "像说话一样写作",
@@ -2516,5 +2393,134 @@
     "summary_zh": "这部影片超越常规传记片框架，将实时技术焦虑融入人性叙事。通过食物隐喻（华夫饼、冷汁杯）与日常场景（浴室对抗）展现科技创造的存在主义紧张，尤以Borisov饰演的Ilya Sutskever最为震撼——他将AI模型视为孩子般珍视，将育儿担忧与技术创造并置。影片揭示AI的\"救赎力\"实为人类对抗死亡的投射，而非技术胜利。通过剖析幕后采访与角色脆弱性，本片彻底颠覆了对科技先驱的神化叙事，转而聚焦创造者的肉身焦虑与永恒渴求，展现科技叙事中的深层人性维度。",
     "best_quote_en": "Food is the 'human' part of this story because it is something these characters can smell and feel. Although they are trying to overcome their humanity with this technology, the presence of food and their need to eat remind them that they are mortal.",
     "best_quote_zh": "食物是这些角色的“人性”所在——他们虽试图超越人性，但对食物的渴求却提醒他们自身的脆弱与死亡。"
+  },
+  {
+    "id": 977,
+    "title": "Mini-Stories: Volume 23",
+    "title_zh": "小故事：第23卷",
+    "title_en": "Mini-Stories: Volume 23",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "99% Invisible",
+    "link": "https://99percentinvisible.org/episode/697-mini-stories-volume-23/",
+    "tags": [
+      "analyze",
+      "ai-research",
+      "science",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "AI研究",
+      "科学研究",
+      "未来预测"
+    ],
+    "date": "2026-12-22",
+    "summary_en": "This holiday special from 99% Invisible celebrates a decade of their signature mini-story format, showcasing how the project maintains relevance through diverse, timely topics. The content demonstrates exceptional user value by addressing curiosity-driven questions about public art (Jim Jones mosaic), geographic anomalies (Alaskan islands with a Soviet plane), and urban infrastructure (LA subway expansion), proving that concise storytelling can deliver meaningful insights across cultural, historical, and civic domains. The consistent publication pattern reflects organizational commitment and adaptability, making this an exemplary case of niche content sustaining long-term audience engagement through varied, discoverable themes.",
+    "summary_zh": "这份99% Invisible十年专刊展现了其精品微故事形式的持久力与多元价值：从公共艺术之谜到阿拉斯加废弃苏联飞机，再到洛杉矶地铁扩建，内容以简短叙事拆解文化、历史与城市议题，精准满足好奇心驱动的学习需求。其规律性发行彰显机构韧性，证明小规模内容可通过精准主题触达不同受众，成为数字时代优质叙事的典范。",
+    "best_quote_en": "Despite whatever chaos the world has thrown our way, the 99% Invisible staff has shown up for the holidays with a fresh batch of delightful mini-stories.",
+    "best_quote_zh": "尽管世界抛来了各种混乱，99% Invisible 的团队依然在节日期间奉上了清新的精彩微故事。"
+  },
+  {
+    "id": 978,
+    "title": "Clint Eastwood obituary: giant of American cinema",
+    "title_zh": "克林特·伊斯特伍德：美国电影巨人",
+    "title_en": "Clint Eastwood obituary: giant of American cinema",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/features/clint-eastwood-obituary-giant-american-cinema",
+    "tags": [
+      "analyze",
+      "music-arts",
+      "case-study"
+    ],
+    "tags_zh": [
+      "分析",
+      "音乐艺术",
+      "案例研究"
+    ],
+    "date": "2026-12-23",
+    "summary_en": "Clint Eastwood, who died at 96 on December 22, 2026, was a legendary American actor and director whose career spanned over six decades. From his iconic roles in the 'Man with No Name' trilogy to his acclaimed directorial work, including 'Unforgiven' and 'Million Dollar Baby,' Eastwood became a defining figure in American cinema. Known for his understated style, themes of masculinity, justice, and resilience, his work earned widespread critical acclaim and numerous awards, cementing his legacy as a cinematic giant.",
+    "summary_zh": "96岁克林特·伊斯特伍德于2026年12月22日逝世，是美国电影史上最具影响力的演员兼导演之一。从《无名氏》三部曲到《Unforgiven》《Million Dollar Baby》等获奖名作，他以低调、克制的风格和深刻主题塑造了美国电影的黄金时代，留下不朽的影视遗产。",
+    "best_quote_en": "He was not only a towering figure in American cinema but a major artist deserving of serious critical attention.",
+    "best_quote_zh": "他不仅是美国电影的巅峰人物，更是值得深入批判关注的重要艺术家。"
+  },
+  {
+    "id": 979,
+    "title": "“Clint Eastwood’s best Western since The Outlaw Josey Wales”: Unforgiven reviewed by Christopher Frayling in 1992",
+    "title_zh": "1992年《不可饶恕》评论：克林特·伊斯特伍德自《亡命大煞星》以来最佳西部片",
+    "title_en": "\"Clint Eastwood’s best Western since The Outlaw Josey Wales\": Unforgiven reviewed by Christopher Frayling in 1992",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/sight-and-sound/reviews/clint-eastwoods-best-western-since-outlaw-josey-wales-unforgiven-reviewed-christopher-frayling-1992",
+    "tags": [
+      "update",
+      "music-arts",
+      "design",
+      "case-study"
+    ],
+    "tags_zh": [
+      "动态",
+      "音乐艺术",
+      "设计创意",
+      "案例研究"
+    ],
+    "date": "2026-12-23",
+    "summary_en": "Christopher Frayling's 1992 review of Clint Eastwood's Unforgiven examines the film as a fitting farewell to Eastwood's Western mentors, Sergio Leone and Don Siegel. The piece analyzes how William Munny reverts to his violent past rather than settling down, contrasting bright farm imagery with the dark town of Big Whiskey. While referencing classics like Shane and The Ox-Bow Incident, the film avoids postmodern irony, offering a sincere reckoning with the genre. Frayling concludes it is Eastwood's most distinguished Western since The Outlaw Josey Wales.",
+    "summary_zh": "克里斯托弗·弗莱林1992年对克林特·伊斯特伍德《不可饶恕》的评论，将其视为向西部片导师塞尔吉奥·莱昂和唐·西格尔的告别之作。文章分析了威廉·穆尼如何回归暴力过去而非安定下来，将农场明亮意象与大威士忌小镇的黑暗形成对比。影片虽引用《 Shane 》和《牛群惊魂》等经典，却摒弃了后现代讽刺，对西部片进行了真诚的审视。弗莱林认为这是伊斯特伍德自《亡命大煞星》以来最出色的西部片。",
+    "best_quote_en": "Unforgiven comes across as a much more interesting reply, and his best Western since The Outlaw Josey Wales.",
+    "best_quote_zh": "《不可饶恕》是一个更有趣的回应，也是他自《亡命大煞星》以来最好的西部片。"
+  },
+  {
+    "id": 980,
+    "title": "Illustrator Spotlight: Arne Höpfner",
+    "title_zh": "插画师聚光灯：阿尔内·赫普夫纳",
+    "title_en": "Illustrator Spotlight: Arne Höpfner",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "BOOOOOOOM",
+    "link": "https://www.booooooom.com/2026/12/23/illustrator-spotlight-arne-hopfner/",
+    "tags": [
+      "update",
+      "design"
+    ],
+    "tags_zh": [
+      "动态",
+      "设计创意"
+    ],
+    "date": "2026-12-23",
+    "summary_en": "This visual spotlight presents illustrator Arne Höpfner through a curated gallery of his work hosted on Booooooom. The content is image-driven with minimal text, offering direct access to Höpfner's artistic style via embedded visuals and links to his personal website and Instagram. The value lies in discovery and aesthetic appreciation rather than instruction or analysis. For creative professionals and art enthusiasts, this serves as inspiration and visual reference. The sparse editorial framing invites viewers to interpret the work independently, making it ideal for mood boarding, style research, and creative motivation.",
+    "summary_zh": "这篇通过Booooooom平台呈现的插画师聚焦文章，以图片画廊形式展示阿尔内·赫普夫纳的作品。文字极少，价值在于视觉发现与审美欣赏，而非教学或分析。对创意专业人士和艺术爱好者而言，这是灵感来源和风格参考。简略的编辑框架邀请观众独立解读作品，适合情绪板制作、风格研究和创意动力。",
+    "best_quote_en": "Arne Höpfner's Website",
+    "best_quote_zh": "阿尔内·赫普夫纳的个人网站"
+  },
+  {
+    "id": 981,
+    "title": "In search of the locations for BBC ghost story The Signalman, 50 years on",
+    "title_zh": "半个世纪后寻找BBC惊悚故事《信号员》的取景地",
+    "title_en": "In search of the locations for BBC ghost story The Signalman, 50 years on",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/features/search-locations-bbc-ghost-story-signalman-50-years",
+    "tags": [
+      "update",
+      "music-arts",
+      "design",
+      "case-study"
+    ],
+    "tags_zh": [
+      "动态",
+      "音乐艺术",
+      "设计创意",
+      "案例研究"
+    ],
+    "date": "2026-12-21",
+    "summary_en": "This feature explores the enduring atmospheric power of the 1976 BBC ghost story The Signalman by examining its actual filming locations along the Severn Valley Railway 50 years later. Through special access, the author retraces director Lawrence Gordon Clark's steps with historian Jon Dear, actor Mark Gatiss, and railway experts, revealing how the claustrophobic railway cutting, dark tunnel, and distinctive signal box created an unparalleled sense of isolation that made modern communication technology seem powerless against supernatural threats. The piece demonstrates how physical geography directly shaped the narrative's effectiveness, with specific details like the curved tunnel's invisible light source, preserved signal equipment, and authentic signal box interior still contributing to the story's unsettling legacy. This represents significant value for both film history enthusiasts and location-based storytelling researchers, offering a rare convergence of media archaeology and practical site exploration.",
+    "summary_zh": "半个世纪后重返BBC《信号员》取景地，发现原始氛围惊人保留——弯曲隧道致远端光不可见、真实信号箱内设备完好、铃声仍清晰可辨，证明导演通过真实地貌营造的孤寂感使现代通讯技术面对超自然时显得无力。这对 film history 爱好者和叙事空间研究具有重要参考价值，展现了地理环境如何塑造恐怖叙事的持久力量。",
+    "best_quote_en": "Seeing them in person reveals just how much of The Signalman’s atmosphere Clark found in the landscape itself, transforming an ordinary stretch of railway into one of British television’s most haunting places.",
+    "best_quote_zh": "亲自到场看到，证实了克拉克将《信号员》的氛围完全植根于地景之中，将普通铁路片段打造成英国电视最令人毛骨悚然的场所之一。"
   }
 ]
