@@ -1,132 +1,5 @@
 [
   {
-    "id": 882,
-    "title": "Write Like You Talk",
-    "title_zh": "像说话一样写作",
-    "title_en": "Write Like You Talk",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Paul Graham",
-    "link": "http://www.paulgraham.com/talk.html",
-    "tags": [
-      "solve",
-      "general",
-      "case-study"
-    ],
-    "tags_zh": [
-      "解决",
-      "general",
-      "案例研究"
-    ],
-    "date": "2026-12-06",
-    "summary_en": "Paul Graham's 2015 essay remains a masterclass in communication clarity. His central insight—that written language often erects barriers between writer and reader while spoken language naturally bridges them—cuts through decades of academic and corporate conditioning that equates complexity with sophistication. Graham's observation that experts in difficult fields actually speak more informally, not less, because they have 'less to prove,' reframes simplicity as a mark of mastery rather than dumbing down. The practical two-step filter (write first, then ask 'would I say this to a friend?' and the nuclear option of explaining to a friend and replacing the draft) transforms abstract advice into immediate practice. What strikes me most is how radical this advice remains a decade later: in an era of AI-generated prose that mimics the very 'fancy language' Graham warns against, writing like you talk becomes a competitive advantage and a human signature. The essay itself demonstrates its thesis—every sentence passes the 'friend test.'",
-    "summary_zh": "Paul Graham 用最朴素的语言揭示了最深刻的写作真理：写作不是表演，而是对话。专家越懂行，说得越直白——因为不需要用辞藻掩饰思维的空洞。'像对朋友说话一样写' 这句建议听起来像常识，实则是穿透 AI 生成的华丽废话、直抵人心的稀缺能力。读完想立刻重写所有草稿。",
-    "best_quote_en": "Informal language is the athletic clothing of ideas.",
-    "best_quote_zh": "非正式语言是思想的运动服。"
-  },
-  {
-    "id": 883,
-    "title": "The Tim Ferriss Show Transcripts: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap (#892)",
-    "title_zh": "The Tim Ferriss Show 访谈录：Jason Fried — 反对规划、漂浮而非刻苦努力、21天不投诉，以及如何逃避专家陷阱 (#892)",
-    "title_en": "The Tim Ferriss Show Transcripts: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap (#892)",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "Tim Ferriss",
-    "link": "https://tim.blog/2026/12/04/jason-fried-2-transcript/",
-    "tags": [
-      "solve",
-      "writing-content",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "解决",
-      "写作内容",
-      "未来预测"
-    ],
-    "date": "2026-12-04",
-    "summary_en": "This extensive transcript captures a fascinating conversation between Tim Ferriss and Jason Fried, co-founder and CEO of 37signals. Moving beyond the planned 'fives' game, they delve into deep philosophical territory about work philosophy, productivity, and organizational culture. Jason challenges conventional wisdom about planning versus 'gliding,' rejects the grind culture, and advocates for simpler, more human approaches to business. A particularly compelling segment addresses the '21 days without complaining' practice and the perils of becoming a 'connoisseur' of niche interests. The discussion offers rare insights into building sustainable software companies over 27 years, the evolution of email with HEY, and the philosophy of creating space for what truly matters rather than chasing optimization for its own sake.",
-    "summary_zh": "这段跨越27年创业历程的对话，揭示了Jason Fried对工作哲学的深刻反思。他反对过度规划，主张‘漂浮’而非‘刻苦努力’，并提出21天不投诉的练习来重塑心态。对话探讨了如何避免成为兴趣的‘鉴赏家’，转而关注真正重要的事物。从Basecamp的创业历程到HEY邮件服务的创新，Jason分享了建立可持续业务的智慧，强调在不确定性中保持人性和灵活性的重要性。",
-    "best_quote_en": "\"I don't think in lists. I don't really like them because I'm more of an in-the-moment kind of person, I guess. So to think about five things that I've changed my mind about, it's actually quite hard.\"",
-    "best_quote_zh": "\"我不按列子思考。我其实并不喜欢列子，因为我更倾向于当下的状态。所以思考我改变主意过的五件事，其实相当困难。\""
-  },
-  {
-    "id": 884,
-    "title": "京东方接盘全球第四大电视厂？",
-    "title_zh": "京东方接盘全球第四大电视厂？",
-    "title_en": "BOE to Take Over LG Electronics as Global Fourth-Largest TV Manufacturer?",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "虎嗅",
-    "link": "https://www.huxiu.com/article/4911314.html?f=rss",
-    "tags": [
-      "analyze",
-      "startup-funding",
-      "design",
-      "data-driven"
-    ],
-    "tags_zh": [
-      "分析",
-      "创业融资",
-      "设计创意",
-      "数据驱动"
-    ],
-    "date": "2026-12-06",
-    "summary_en": "This analysis examines the potential acquisition of LG Electronics' television business by China's BOE (京东方), positioning it as a strategic move to solidify China's dominance in the global display supply chain. The article reveals LG is actively seeking partners to offload its TV manufacturing, brand, and operational operations, with BOE emerging as the most advanced interlocutor despite denials. Key insights include LG's strategic pivot away from declining TV margins (down to 2.9% in Q3 2025) toward high-growth areas like OLED and AI/robotics, while simultaneously restructuring to enhance cost control through panel sourcing optimization. The piece highlights BOE's significant role as LG's top panel supplier (45% of 2026 orders) and its existing manufacturing collaboration dating back to 2017, suggesting this isn't a new partnership but a potential vertical integration. The implications are profound: a successful deal would accelerate China's control over TV panel production and distribution, potentially reshaping global supply chains while pressuring Korean manufacturers like Samsung and LG. The analysis also notes TCL's separate agreement to acquire Sony's TV business, intensifying competition for LG's global high-end market position.",
-    "summary_zh": "京东方接洽LG电视业务代工与合资，或成全球液晶电视供应链重构关键一环。LG电子因电视业务利润率持续下滑（三季度降至2.9%），战略转向OLED与高成长领域，积极寻找合作伙伴分摊制造压力。BOE作为LG头部面板供应商（占45%订单）且有17年合作基础，其介入或加速中国企业在全球电视产业链话语权提升。TCL已签约接盘索尼电视业务，LG面临更大竞争压力。若实现，将显著重塑国际电视市场格局，中国厂商产能集中度提升，韩国厂商规模或继续缩减，相关供应链重组或成行业新常态。",
-    "best_quote_en": "LG Electronics is also considering outsourcing the production, brand, and operational operations of its television business as a whole, seeking a partner to take over, and is also in contact with Haier, though progress with BOE is the fastest.",
-    "best_quote_zh": "LG电子也在与海尔接触，但与京东方的进展是最快的。"
-  },
-  {
-    "id": 885,
-    "title": "Book of the month: Michio Hoshino",
-    "title_zh": "书评: 三木·星野的《漫游的树》",
-    "title_en": "Book of the month: Michio Hoshino",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "A year of reading the world",
-    "link": "https://ayearofreadingtheworld.com/2026/11/30/book-of-the-month-michio-hoshino/",
-    "tags": [
-      "inspire",
-      "lifestyle",
-      "writing-content"
-    ],
-    "tags_zh": [
-      "启发",
-      "生活方式",
-      "写作内容"
-    ],
-    "date": "2026-11-30",
-    "summary_en": "This analysis examines Michio Hoshino's *The Traveling Tree*, a collection of essays that reveals his decades-long immersion in Alaska through photography and writing before his death in a bear attack in 1996. The piece draws compelling parallels between Hoshino's Arctic fixation and Tété-Michel Kpomassie's *An African in Greenland*, highlighting how both writers were driven by an irresistible urge to explore remote landscapes and understand human-nature relationships. Hoshino's vivid descriptions of the Arctic's wonder and fragility, alongside his philosophical reflections on ecological responsibility and the necessity of embracing uncertainty, offer profound insights into living authentically in extreme environments. His essays transcend mere travelogue, functioning as meditations on self-discovery, cultural adaptation, and the ethical dimensions of human interaction with indigenous communities. The collection's non-linear structure allows for diverse approaches—from diary-like entries to ethical disquisitions—making it a powerful testament to how Arctic experiences reshape one's identity and worldview, ultimately inspiring readers to 'flow in such a way' through their own lives.",
-    "summary_zh": "三木·星野用摄影与文字沉浸阿拉斯加三十年后于熊袭中逝世，《漫游的树》以散文形式回溯其北极旅程，与卡夫萨西的《在格陵兰的非洲人》形成惊人互文。星野将阿拉斯加的苍茫与脆弱以诗意笔触具象化——星空如雨、山脉胜过阿尔卑斯——同时直面狩猎的残酷性与生态危机，主张在无确定答案中专注于当下两百年的责任。他与因uit文化与自然和谐共生的深度接触，以及对自身认同的重构，揭示了北极如何揭露现代人被掩埋的情感，是一次超越地理的自我发现之旅。阅读此书如获流动生活的力量，唤醒人们超越日常的觉知。",
-    "best_quote_en": "Flowing gently and determinately outside the moments of our mundane routine is another kind of time. Hold onto awareness of this truth in some corner of your mind throughout the daily grind and gain a great power for living.",
-    "best_quote_zh": "流动于我们琐碌日常时刻之外的另一种时间，在心中某处时刻保持觉知，便能获得巨大的生活力量。"
-  },
-  {
-    "id": 886,
-    "title": "Default Alive or Default Dead?",
-    "title_zh": "默认生存还是默认死亡？",
-    "title_en": "Default Alive or Default Dead?",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "Paul Graham",
-    "link": "http://www.paulgraham.com/aord.html",
-    "tags": [
-      "solve",
-      "startup-strategy",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "解决",
-      "创业策略",
-      "未来预测"
-    ],
-    "date": "2026-12-06",
-    "summary_en": "Paul Graham presents a stark diagnostic framework for startups: determining whether a company is 'default alive' or 'default dead' based on current trajectory, expenses, and revenue growth. The core insight is that most founders avoid this critical question until it's too late, leading to the 'fatal pinch'—a combination of default dead status, slow growth, and insufficient runway to pivot. Graham challenges the conventional wisdom that hiring drives growth, arguing instead that overhiring is the primary killer of funded startups. He emphasizes that large teams are typically an effect of success rather than its cause, and that premature scaling masks fundamental product-market fit issues. The essay advocates for early, honest assessment of financial trajectory, maintaining a concrete 'plan B' for survival, and focusing on product evolution rather than headcount expansion. This represents a counterintuitive approach to startup management that prioritizes survival over aggressive scaling.",
-    "summary_zh": "格雷厄姆提出了一个残酷的初创公司诊断框架：根据当前支出和收入增长轨迹，判断公司是“默认生存”还是“默认死亡”。核心洞察在于，大多数创始人直到为时已晚才提出这个关键问题，从而陷入“致命困境”——默认死亡、增长缓慢、且没有足够时间扭转局面。他挑战了“招聘能带来增长”的常识，认为过度招聘是融资初创公司的头号杀手。庞大的团队通常是成功的结果而非原因，过早扩张往往掩盖了产品市场契合度的根本问题。文章主张尽早诚实地评估财务轨迹，制定具体的“计划B”生存方案，专注于产品迭代而非人员扩张。这是一种优先考虑生存而非激进扩张的反直觉创业管理方法。",
-    "best_quote_en": "Hiring too fast is by far the biggest killer of startups that raise money.",
-    "best_quote_zh": "过快招聘是融资初创公司头号杀手。"
-  },
-  {
     "id": 887,
     "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
     "title_zh": "「它们本该冻死」：雪蝇如何在冰点以下存活",
@@ -2522,5 +2395,134 @@
     "summary_zh": "半个世纪后重返BBC《信号员》取景地，发现原始氛围惊人保留——弯曲隧道致远端光不可见、真实信号箱内设备完好、铃声仍清晰可辨，证明导演通过真实地貌营造的孤寂感使现代通讯技术面对超自然时显得无力。这对 film history 爱好者和叙事空间研究具有重要参考价值，展现了地理环境如何塑造恐怖叙事的持久力量。",
     "best_quote_en": "Seeing them in person reveals just how much of The Signalman’s atmosphere Clark found in the landscape itself, transforming an ordinary stretch of railway into one of British television’s most haunting places.",
     "best_quote_zh": "亲自到场看到，证实了克拉克将《信号员》的氛围完全植根于地景之中，将普通铁路片段打造成英国电视最令人毛骨悚然的场所之一。"
+  },
+  {
+    "id": 982,
+    "title": "Let the Other 95% of Great Programmers In",
+    "title_zh": "让95%优秀的程序员进入",
+    "title_en": "Let the Other 95% of Great Programmers In",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/95.html",
+    "tags": [
+      "learn",
+      "startup-strategy",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "学习",
+      "创业策略",
+      "未来预测"
+    ],
+    "date": "2026-12-26",
+    "summary_en": "This essay powerfully argues that immigration of exceptional programmers is essential for technological leadership, exposing the flawed premise that training can bridge the talent gap. The author compellingly demonstrates that exceptional programming ability has a natural aptitude component that cannot be taught, making the 95-to-5 ratio between international and domestic talent nearly immutable. Through vivid examples—including a startup CEO's willingness to hire 30 more programmers overnight—the piece illustrates how critically constrained the tech industry is for exceptional talent. The analysis transcends mere policy debate to reveal a deeper truth about human aptitude and the self-reinforcing dynamics of talent concentration. The author's stark warning that the US could be 'seriously fucked' without this influx underscores the high stakes, while the observation that 'good people like good colleagues' suggests these concentration effects will make the problem self-perpetuating. This is a thought-provoking piece that reframes the immigration debate not as politics but as a matter of technological survival.",
+    "summary_zh": "这篇文章有力论证了引入 exceptional programmers 对技术领导力的重要性，揭示了培训无法跨越的天赋鸿沟。作者有说服力地展示了卓越的编程能力具备天然的天赋成分，这是无法教授的，使得国际与国内人才的95比5比例几乎不可改变。通过创业者愿意今年招聘30名更多程序员的生动例子，文章说明了科技行业对卓越人才的批判性约束。分析超越了单纯的政策辩论，揭示了人类天赋和人才浓缩自我强化动力的更深层真相。作者警告美国在没有这种人才流动的情况下可能会‘seriously fucked’，这凸显了高风险，而‘good people like good colleagues’的观察表明，这些浓缩效应将使问题自我延续。这是一篇引人深思的文章，将移民辩论重新定义为技术生存而非政治问题。",
+    "best_quote_en": "The US has less than 5% of the world's population. Which means if the qualities that make someone a great programmer are evenly distributed, 95% of great programmers are born outside the US.",
+    "best_quote_zh": "美国人口不到世界的5%。这意味着如果使 someone 成为优秀程序员的素质均匀分布，那么95%的优秀程序员出生在美国以外。"
+  },
+  {
+    "id": 983,
+    "title": "沉迷AI的老板们，生意更好做了吗？",
+    "title_zh": "沉迷AI的老板们，生意更好做了吗？",
+    "title_en": "Are bosses obsessed with AI making business easier?",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "虎嗅",
+    "link": "https://www.huxiu.com/article/4917231.html?f=rss",
+    "tags": [
+      "solve",
+      "science",
+      "ai-research",
+      "beginner-friendly"
+    ],
+    "tags_zh": [
+      "解决",
+      "科学研究",
+      "AI研究",
+      "新手友好"
+    ],
+    "date": "2026-12-26",
+    "summary_en": "This analysis examines how AI is reshaping business efficiency and profitability across diverse industries. While AI dramatically boosts production speed and reduces labor costs, it creates new competitive pressures including price wars and quality control challenges. The article presents nuanced perspectives from entrepreneurs in creative, e-commerce, manufacturing, and service sectors, revealing that AI's financial benefits are uneven and context-dependent. Key insights include: efficiency gains don't automatically translate to higher profits when market competition intensifies; AI tools require careful implementation to avoid quality issues and hidden costs; and the technology's true value emerges when it enables business model adaptation during industry downturns rather than just cost-cutting. The central tension lies in whether AI's productivity dividends can be fairly redistributed among businesses, workers, and consumers amid rapidly evolving market dynamics.",
+    "summary_zh": "AI正在重塑生产效率，但利润分配困局加剧。企业效率提升未必转化为更高利润，反而可能因价格战被让利给客户。不同行业主体面临不同挑战：创意行业遇到AI图像质量与创意控制难题，电商遭遇AI商品图出错引发退货与补偿成本，传统制造业发现报价系统学费高于实际收益。然而，AI在行业低谷中展现出关键价值——通过降低门槛和成本，帮助工作室在寒冬中存续。核心矛盾在于生产力提升的红利如何在企业、劳动者和消费者间重新分配，劳动者技能价值也面临重估。作者认为AI的真正价值不在于单纯降本，而在于使企业能在市场低谷时以更低成本存活，这或许才是其最值得期待的成果。",
+    "best_quote_en": "AI is reshaping productivity, but how the dividends it creates will be redistributed among businesses, workers, and consumers remains the critical question.",
+    "best_quote_zh": "AI正在重塑生产力，但生产力提升所创造的红利，将如何在企业、劳动者和消费者之间重新分配？"
+  },
+  {
+    "id": 984,
+    "title": "能玩到一块的搭子，是什么样的？",
+    "title_zh": "能玩到一块的搭子，是什么样的？",
+    "title_en": "What Kind of 'Dazi' Can Actually Play Together?",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "source": "三联生活周刊",
+    "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E8%83%BD%E7%8E%A9%E5%88%B0%E4%B8%80%E5%9D%97%E7%9A%84%E6%90%AD%E5%AD%90%EF%BC%8C%E6%98%AF%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84%EF%BC%9F",
+    "tags": [
+      "analyze",
+      "lifestyle",
+      "design",
+      "beginner-friendly"
+    ],
+    "tags_zh": [
+      "分析",
+      "生活方式",
+      "设计创意",
+      "新手友好"
+    ],
+    "date": "2026-12-25",
+    "summary_en": "This article explores the evolution of modern companionship through the lens of 'dazi' culture—activity-based partnerships formed around shared interests rather than traditional friendship obligations. Using LEGO building as a central case study, it traces how colleagues 30miao and Dajian transformed from polite workplace acquaintances into close friends through collaborative building sessions. The piece insightfully examines how shared hobbies create a 'universal language' that bypasses adult social formalities, allowing genuine connection to emerge naturally. It challenges the notion that meaningful relationships require deep emotional labor, suggesting instead that parallel play and mutual enthusiasm can be equally valid foundations for intimacy. The article resonates with contemporary urban loneliness while offering a hopeful alternative: connection through shared joy rather than obligation.",
+    "summary_zh": "这篇文章通过乐高拼搭的案例，探讨了现代“搭子”文化如何重塑人际连接。同事30喵和大件从职场熟人变成好朋友，共同爱好成了突破成年人社交礼仪的通道。文章发人深省地指出，真正的友谊不一定需要沉重的情感劳动，共同的喜悦和并行游戏同样能建立亲密感。在城市孤独感普遍的今天，“搭子”关系提供了一种轻盈却真实的连接方式——喜欢同一件事，就足以成为靠近彼此的理由。这种观点既温暖又现实，让人重新思考成年人友谊的可能性。",
+    "best_quote_en": "Liking the same thing is already enough to become a reason for being close to each other; and when more people join, happiness also has more ways to be created.",
+    "best_quote_zh": "喜欢同一件事，就已经足够成为彼此靠近的理由；而当更多人加入进来，快乐也就有了更多种造法。"
+  },
+  {
+    "id": 985,
+    "title": "Book of the month: Malika Moustadraf",
+    "title_zh": "本月好书：马利卡·穆斯塔德拉夫",
+    "title_en": "Book of the month: Malika Moustadraf",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "A year of reading the world",
+    "link": "https://ayearofreadingtheworld.com/2026/12/22/book-of-the-month-malika-moustadraf/",
+    "tags": [
+      "inspire",
+      "writing-content",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "启发",
+      "写作内容",
+      "未来预测"
+    ],
+    "date": "2026-12-22",
+    "summary_en": "This piece is a passionate literary recommendation for Malika Moustadraf's short story collection 'Blood Feast,' translated by Alice Guthrie. The author, a writer themselves, reflects on the discovery of Moustadraf through fellow writer Lucy Caldwell and provides essential context about the Moroccan author's life: a cult figure who died at 37, whose work was largely unpublished outside Morocco during her lifetime. The analysis highlights Moustadraf's fearless feminist critique of patriarchal inequality, noting her groundbreaking portrayals of intersex/trans protagonists and cybersex in Arabic literature. The author examines specific stories that expose misogyny with controlled anger, praising the protagonists' resilience and cunning. Particularly striking is the story 'Death,' which juxtaposes news of atrocities in Gaza with domestic mundanity—a prescient reflection written decades ago. The piece concludes that while the collection is difficult and unapologetic, Moustadraf's voice remains powerfully relevant, offering hope through the act of translation and literary preservation.",
+    "summary_zh": "这是一篇对马利卡·穆斯塔德拉夫短篇集《血宴》（Alice Guthrie 译）的热情文学推荐。作者通过露西·考德威尔发现了这位摩洛哥作家，并介绍了她的生平：37 岁英逝，生前作品鲜少在摩洛哥境外出版，却是女权主义领域的邪教人物。文章重点赞扬穆斯塔德拉夫对父权制不平等的无畏批判，指出她在阿拉伯文学中率先描写跨性别/双性主角和网络性爱。通过具体故事片段，作者展现了穆斯塔德拉夫如何以克制的愤怒揭露厌女症，以及女性主角在压迫中的韧性与机智。尤其引人注目的是《死亡》一篇，它将加沙暴行新闻与日常琐事并置，展现出令人惊叹的先见之明。虽然这部作品阅读起来艰难且毫不妥协，但穆斯塔德拉夫的声音跨越时间依然有力，翻译让她的声音得以被世界听见，这本身就是一种希望。",
+    "best_quote_en": "What more formidable weapon could there be than to hold up a mirror to your oppressor?",
+    "best_quote_zh": "还有什么比向你的压迫者举起一面镜子更强大的武器呢？"
+  },
+  {
+    "id": 986,
+    "title": "How to Be an Expert in a Changing World",
+    "title_zh": "如何在变化的世界中成为专家",
+    "title_en": "How to Be an Expert in a Changing World",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/ecw.html",
+    "tags": [
+      "solve",
+      "startup-strategy",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "解决",
+      "创业策略",
+      "未来预测"
+    ],
+    "date": "2026-12-26",
+    "summary_en": "Paul Graham challenges the conventional notion of expertise as accumulated certainty, arguing that in a rapidly changing world, expert knowledge can become obsolete. Drawing from his experience as a startup investor, he proposes that success requires actively protecting oneself against outdated beliefs rather than deepening confidence in them. His core insight is that change typically emerges from unforeseen directions, making prediction futile and rigid forecasting counterproductive. Instead, he advocates for aggressive open-mindedness—maintaining working hypotheses while refusing to let them harden into dogma. Graham emphasizes betting on people over ideas, noting that earnest, energetic, independent-minded individuals are reliable sources of innovation. The essay reframes expertise not as static mastery but as dynamic adaptability: the willingness to suspend disbelief, test beliefs through public commitment, and remain sensitive to emerging shifts. This perspective offers a compelling framework for intellectual humility in an accelerating world.",
+    "summary_zh": "保罗·格雷厄姆挑战了专家作为积累确定性的传统观念，主张在快速变化的世界中，专家知识可能会过时。他从创业投资人的经验出发，提出成功的关键在于积极保护自己免受过时信念的影响，而非加深对已有观点的信心。他的核心洞察是，变化通常来自意想不到的方向，因此预测是徒劳的，僵化的预测适得其反。相反，他主张积极的开放心态——保持工作假设，但拒绝让它们变成教条。格雷厄姆强调投资于人而非想法，指出真诚、精力充沛、独立思考的人是创新的可靠来源。这篇文章将专家重新定义为动态适应性：愿意暂停怀疑、通过公开承诺来检验信念，并对新出现的转变保持敏感。这个视角为在加速变化的世界中保持智力谦逊提供了引人注目的框架。",
+    "best_quote_en": "When experts are wrong, it's often because they're experts on an earlier version of the world.",
+    "best_quote_zh": "专家之所以出错，往往是因为他们是旧版世界的专家。"
   }
 ]
