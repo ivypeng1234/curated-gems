@@ -1,128 +1,5 @@
 [
   {
-    "id": 892,
-    "title": "Visualization",
-    "title_zh": "可视化",
-    "title_en": "Visualization",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/visualization/",
-    "tags": [
-      "solve",
-      "design",
-      "deep-dive"
-    ],
-    "tags_zh": [
-      "解决",
-      "设计创意",
-      "深度分析"
-    ],
-    "date": "2026-12-07",
-    "summary_en": "This piece from Cool Tools curates four classic resources on visual thinking, each offering a distinct path to clarity. Dan Roam's *The Back of the Napkin* champions the napkin sketch as a problem-solving language, proving that rough diagrams can untangle complexity without artistic skill. The *Periodic Table of Visualization Methods* is a gem for process designers, categorizing charts by function (data, metaphor, concept) and even flagging whether they suit convergent or divergent thinking. *Visual Aid* demonstrates radical concision, packing facts into colorful graphics that emulate its own advice. And Edward Tufte's *The Visual Display of Quantitative Information* remains the ethical benchmark for honest data presentation. Together, these tools remind us that visualization is not decoration but cognition—a way to think aloud, persuade, and reveal patterns that words obscure. In an age of data overload, such guides are not just useful; they are essential for anyone who seeks to communicate with precision and integrity.",
-    "summary_zh": "Cool Tools 精选四本视觉思考经典，每本都指向清晰表达的不同路径。Roam 的《餐巾纸背面》证明随手涂鸦就能拆解复杂问题，无需绘画功底；《可视化方法周期表》按功能分类图表，甚至标注适合发散还是收敛思维，是流程设计师的灵感库；《Visual Aid》以极简图形传递大量信息，本身就是简洁的典范；Tufte 的《定量信息的视觉展示》则是数据呈现的伦理标杆。这些工具共同揭示：可视化不是装饰，而是认知方式——用图形思考、说服、发现文字掩盖的模式。在信息过载的时代，这些指南不仅是工具，更是精准沟通的必修课。",
-    "best_quote_en": "Any problem can be made clearer with a picture, and any picture can be made using the same simple set of tools and rules.",
-    "best_quote_zh": "任何问题都能用一张图变得更清晰，而任何图都可以用同一套简单的工具和规则画出来。"
-  },
-  {
-    "id": 893,
-    "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
-    "title_zh": "专注、学习与创新 | Dr. Vinod Menon",
-    "title_en": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
-    "tags": [
-      "analyze",
-      "ai-research",
-      "education"
-    ],
-    "tags_zh": [
-      "分析",
-      "AI研究",
-      "教育学习"
-    ],
-    "date": "2026-12-07",
-    "summary_en": "This episode featuring Dr. Vinod Menon from Stanford University offers a fascinating deep dive into the neuroscience of attention, learning, and creativity. Moving beyond generic productivity advice, the discussion explores the neural circuitry—specifically the salience network and default mode network—that underpins our ability to focus and distract. A standout aspect is the exploration of unconventional tools like nicotine and caffeine, not just for focus but in relation to the placebo effect and individual neurobiology. The conversation also thoughtfully bridges clinical topics like autism and ADHD with broader themes of skill development, social cognition, and the creative process. Listeners gain actionable insights into how personal relevance, social media algorithms, and specific stimulants impact cognitive performance, making this a valuable resource for anyone interested in the science of learning and mental optimization.",
-    "summary_zh": "这期节目邀请了斯坦福大学精神行为科学教授Vinod Menon，深入探讨了注意力、学习和创新的神经科学基础。节目超越了普通的生产力建议，剖析了显著性网络和默认模式网络等神经回路在聚焦和分心中的核心作用。值得关注的是，节目探讨了尼古丁和咖啡因等非常规工具，分析了其在安慰剂效应和个体神经生物学中的作用。同时，节目还将自闭症、ADHD等临床话题与技能发展、社交认知和创造性过程巧妙结合。对于关注学习科学和认知优化的人来说，这是一份宝贵的资源，提供了关于个人相关性、社交媒体算法和特定兴趣如何影响认知表现的实用见解。",
-    "best_quote_en": "\"The more you understand about how your brain works, the better you can optimize it,\" Dr. Menon emphasizes, highlighting the importance of neuroscience-informed approaches to focus and learning.",
-    "best_quote_zh": "\"了解得越多关于你的大脑如何运作，你就能越好地优化它\"——Menon博士强调，突出了基于神经科学的方法在注意力和学习中的重要性。"
-  },
-  {
-    "id": 894,
-    "title": "Playing the Long Game",
-    "title_zh": "玩长线游戏",
-    "title_en": "Playing the Long Game",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "Harper’s Magazine",
-    "link": "https://harpers.org/2026/12/general-interest-playing-the-long-game-kent-russell-enhanced-health-parenting/",
-    "tags": [
-      "inspire",
-      "leadership",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "启发",
-      "领导管理",
-      "未来预测"
-    ],
-    "date": "2026-12-06",
-    "summary_en": "This Harper's interview with Kent Russell explores the Enhanced Games—a 'steroid Olympics'—through the lens of middle-aged decay and new fatherhood. Russell's personal biohacking experiments, from fish antibiotics to goldfish medication, frame his openness to human enhancement as a rational response to the responsibility of parenthood. The conversation reveals a subculture where performance-enhancing drugs are normalized, and athletes are driven by economics rather than ideology. Russell's friend's email about HGH use among children exposes a quiet normalization already underway. The piece challenges us to consider whether the desire to enhance is dystopian or deeply human—a parent's wish to stay vital for their child. With wit and self-deprecation, Russell navigates the ethical ambiguity, ultimately suggesting that the real question isn't whether enhancement will spread, but how we'll reconcile its risks with its promises.",
-    "summary_zh": "这篇《哈泼斯》访谈以中年衰败和新手父亲的身份为切入点，探讨了“增强运动会”——一场“类固醇奥运会”。拉塞尔的亲身生物黑客实验（从鱼用抗生素到金鱼药物）使他对人类增强的开放态度显得合情合理，尤其是作为父亲的责任。对话揭示了一个亚文化：兴奋剂正被正常化，运动员受经济驱动而非意识形态。他朋友关于儿童使用生长激素的邮件更暴露了这种悄然蔓延的趋势。文章迫使我们在反乌托邦与人性之间思考：增强的欲望究竟是危险还是深沉的人性——父母希望为孩子保持活力的愿望。拉塞尔以机智和自嘲游走于伦理模糊地带，最终指出真正的问题不是增强是否会扩散，而是我们如何调和其风险与承诺。",
-    "best_quote_en": "Fatherhood is maybe the last truly irrational and transactionless—and thus truly human—relationship available to a guy in this world.",
-    "best_quote_zh": "父职也许是这个世界上一个男人所能拥有的最后一种真正非理性、非交易性——因而真正人性化——的关系。"
-  },
-  {
-    "id": 895,
-    "title": "Wakuya / Last One Laughing UK / Safe Multi-tool",
-    "title_zh": "Wakuya / 英国版《最后一个笑的人》 / 安全多功能工具",
-    "title_en": "Wakuya / Last One Laughing UK / Safe Multi-tool",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/wakuya-last-one-laughing-uk-safe-multi-tool/",
-    "tags": [
-      "guide",
-      "design",
-      "lifestyle"
-    ],
-    "tags_zh": [
-      "指导",
-      "设计创意",
-      "生活方式"
-    ],
-    "date": "2026-12-06",
-    "summary_en": "This eclectic roundup from Recomendo offers a delightful mix of curiosities: a handmade Japanese tabletop fireplace that burns bioethanol for cozy flames, the British comedy competition 'Last One Laughing UK' where comedians try to make each other laugh, a safe oscillating multi-tool for precise cutting, a Qigong breathing practice for nervous system regulation, a strong neodymium magnet for everyday carry, and diaphonized fish specimens that reveal their skeletons. Each item is personally recommended with practical details and a sense of wonder. The through-line is a celebration of small, tangible joys that enhance daily life—whether through warmth, laughter, craftsmanship, mindfulness, or curiosity. It's a reminder that delight can be found in the thoughtfully designed and the unexpectedly useful.",
-    "summary_zh": "本期推荐汇集了各种生活小确幸：手工制作的日本桌面壁炉，燃烧生物乙醇带来温馨火焰；英国喜剧竞赛《最后一个笑的人》，吉米·卡尔让十位喜剧演员互相逗笑；安全振荡多功能工具，精准切割且危险性低；气功六字诀呼吸法，调节神经系统；强磁力钕磁铁，日常携带方便；透明化鱼类标本，展现骨骼之美。每件物品都附带实用细节和个人体验，传递出对生活细节的热爱与好奇。这些推荐不仅是物品，更是提升日常幸福感的小确幸，让人感受到设计、幽默、手艺、正念与好奇心的力量。",
-    "best_quote_en": "The deep, rolling belly laughs that come out of me are sounds I've never heard before, and I want more of them.",
-    "best_quote_zh": "我发出的深沉、翻滚的捧腹大笑是我从未听过的声音，我想要更多。"
-  },
-  {
-    "id": 896,
-    "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
-    "title_zh": "核心要点：如何构建体能与耐力 | 安迪·加尔平博士",
-    "title_en": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
-    "tags": [
-      "solve",
-      "health-wellness"
-    ],
-    "tags_zh": [
-      "解决",
-      "健康养生"
-    ],
-    "date": "2026-12-03",
-    "summary_en": "This Huberman Lab Essentials episode distills Dr. Andy Galpin's exercise physiology expertise into an actionable framework for building endurance. The conversation moves beyond generic 'cardio' advice to reveal a nuanced taxonomy of endurance training: exercise snacks (micro-doses of movement), high-intensity intervals, maximum aerobic output work, and long-duration steady state. What strikes me is Galpin's emphasis on metabolic flexibility—the body's ability to switch fuel sources—as the true marker of fitness, not just VO2 max. The 'Sugarcane' protocol and mixed-modality weekly templates offer concrete periodization strategies that respect recovery. However, the real insight lies in reframing endurance as a skill of energy management rather than mere suffering tolerance. This bridges athletic performance with longevity science in a way that feels both rigorous and immediately applicable.",
-    "summary_zh": "加尔平博士将耐力训练解构为四大支柱：运动零食、高强度间歇、最大有氧输出、长距离稳态。最让我共鸣的是他把代谢灵活性——身体切换燃料的能力——视为体能的真实指标，而非单纯的VO2 max。'甘蔗方案'与混合模态周计划给出了尊重恢复的周期化模板。这期节目将耐力重构为能量管理的技能，而非忍受痛苦的能力，把竞技表现与长寿科学无缝连接，既学术严谨又极具落地性。",
-    "best_quote_en": "Metabolic flexibility is the ability to use fats and carbohydrates at the right time, in the right amounts, for the right activity. That is the definition of fitness.",
-    "best_quote_zh": "代谢灵活性是在正确的时间、以正确的量、为正确的活动使用脂肪和碳水化合物的能力。这就是体能的定义。"
-  },
-  {
     "id": 897,
     "title": "Steve Coogan says he never said “Aha!” in famous Liam Gallagher story",
     "title_zh": "Steve Coogan否认在利亚姆·加拉格尔著名故事中说过’Aha!’",
@@ -2530,5 +2407,134 @@
     "summary_zh": "这篇文章探讨了物理学中形式类比这一迷人现象——不同领域的方程往往具有相同的数学形式。从牛顿的万有引力定律呼应库仑定律，到超导性和希格斯机制的惊人相似性，文章审视了这些‘押韵’是否代表深层的宇宙真理，还是方便的数学巧合。通过采访帕特里夏·帕拉西奥等物理哲学家，文章揭示了虽然形式类比能提供有力的预测见解，但过度外推时存在简化的风险。相变统一性的讨论——关键指数仅取决于空间维度和对称性而非材料细节——提供了一个引人入胜的中间立场。最终，文章暗示我们通过建模选择主动构建这些模式，这引发了深刻的问题：我们是发现自然的底层统一，还是将自己的数学偏好投射到复杂的现实之上？",
     "best_quote_en": "\"Coincidence feels like the right answer,\" said James Weatherall, a philosopher of science at the University of California, Irvine. Weatherall has written about formal analogies between equations in physics and in biology and finance. The key equation for Brownian motion, for instance, which is how dust particles move as they get buffeted about by air molecules, also describes fluctuating stock prices. Such examples suggest the rhyming phenomenon doesn't originate from any kind of fundamental unity.",
     "best_quote_zh": "\"巧合似乎是正确的答案,\" said James Weatherall，加州大学艾rvine分校的科学哲学家。Weatherall曾撰写过物理学方程与生物学、金融学之间形式类比的文章。例如，棕运动的关键方程——空气分子把灰尘颗粒来回摆动的方式——也描述了波动的股价。这样的例子表明，这种押韵现象并非源于任何基本统一性。"
+  },
+  {
+    "id": 992,
+    "title": "Personal chauffeur / Japanese scouring pad/ A billion pixels of stars",
+    "title_zh": "私人司机 / 日本百洁布 / 十亿像素的星辰",
+    "title_en": "Personal chauffeur / Japanese scouring pad / A billion pixels of stars",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/personal-chauffeur-japanese-scouring-pad-a-billion-pixels-of-stars/",
+    "tags": [
+      "inspire",
+      "ai-research",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "启发",
+      "AI研究",
+      "未来预测"
+    ],
+    "date": "2026-12-27",
+    "summary_en": "This eclectic collection of product recommendations and personal discoveries offers a refreshing glimpse into how technology and clever tools can quietly enhance daily life. The standout is Tesla's Full Self-Driving, which has evolved from 'almost good enough' to genuinely transformative, reducing stress and redefining the driving experience. Equally compelling is the Roman Space Telescope's first images—a billion-pixel view of the Carina Nebula captured in just nine hours, showcasing how rapidly astronomical technology is advancing. The piece also highlights practical gadgets like a Japanese scouring pad that effortlessly removes burnt-on residue, a pocket-sized gimbal camera for professional-grade video, and simple solutions like a remote page turner for Kindle. What unites these items is a focus on tangible, actionable improvements—each recommendation is backed by personal experience and clear benefits. The tone is enthusiastic yet grounded, celebrating innovation at all scales, from cosmic exploration to kitchen convenience. It's a reminder that the most impactful technologies are often those that seamlessly integrate into our routines, making life just a little bit easier and more enjoyable.",
+    "summary_zh": "这篇推荐合集以轻松实用的笔触，分享了从特斯拉全自动驾驶到日本百洁布等一系列提升生活品质的发现。最引人注目的是特斯拉FSD已从“几乎够好”进化到真正令人放松的驾驶体验，以及罗曼太空望远镜以十亿像素捕捉船底座星云的震撼画面，展现了科技在宏观与微观层面的双重进步。文章还介绍了口袋稳定器、遥控翻页器等小工具，每项推荐都基于亲身使用体验，强调可操作性和实际效益。整体而言，这些发现共同传递了一个理念：真正有影响力的技术往往能无缝融入日常，让生活更轻松、更愉悦。无论是探索宇宙的壮举还是解决厨房难题的小物件，都体现了创新如何以不同方式改善我们的世界。",
+    "best_quote_en": "When people ask about an unambiguous benefit brought by AI, this is it.",
+    "best_quote_zh": "当人们问起AI带来的明确好处时，这就是答案。"
+  },
+  {
+    "id": 993,
+    "title": "Improve Fascia for Health, Mobility & Pain Relief",
+    "title_zh": "改善筋膜以促进健康、活动能力与缓解疼痛",
+    "title_en": "Improve Fascia for Health, Mobility & Pain Relief",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/improve-fascia-for-health-mobility-and-pain-relief",
+    "tags": [
+      "solve",
+      "health-wellness",
+      "beginner-friendly"
+    ],
+    "tags_zh": [
+      "解决",
+      "健康养生",
+      "新手友好"
+    ],
+    "date": "2026-12-28",
+    "summary_en": "This Huberman Lab episode explores fascia as a dynamic, sensory-rich connective tissue network that fundamentally shapes mobility, posture, and pain perception. The central insight—fascial plasticity—draws a compelling parallel to neuroplasticity, suggesting the body's structural tissue can be remodeled through consistent, intentional input just as neural pathways can. What makes this content particularly valuable is its zero-cost, accessible toolkit: dynamic end-range stretching, self-myofascial release using simple implements like inflatable balls or foam rollers, and long-chain multi-joint movements targeting specific fascial lines. The discussion extends beyond mechanics into hydration, collagen turnover via fibroblasts, and even the intriguing relationship between fascia and trauma. For anyone dealing with lower back pain, plantar fasciitis, or general stiffness, this offers a framework for self-directed tissue care rather than passive treatment. The integration of acupuncture, lymphatic function, and electrical conductivity hints at fascia's underappreciated systemic role, positioning it not merely as structural wrapping but as an active organ of communication and adaptation.",
+    "summary_zh": "这期Huberman Lab节目将筋膜重新定义为一种动态的、富含感觉神经的结缔组织网络，它深刻影响着活动能力、姿势和疼痛感知。核心洞察——筋膜可塑性——与大脑的神经可塑性形成有趣的类比，暗示身体结构组织可以通过持续的有意识输入进行重塑，就像神经通路一样。最有价值的是其零成本、可及的工具箱：动态终极拉伸、使用充气球或泡沫轴等简单工具的自我筋膜释放，以及针对特定筋膜线的长链多关节动作。对于腰痛、足底筋膜炎或一般僵硬的人来说，这提供了一种自我导向的组织护理框架，而非被动治疗。讨论还延伸到水合作用、成纤维细胞的胶原周转，甚至筋膜与创伤之间引人入胜的关系。针灸、淋巴功能和电导率的整合暗示了筋膜被低估的系统性作用，将其定位为不仅仅是结构包裹，而是一种积极的沟通和适应器官。",
+    "best_quote_en": "Improving fascia health can help reduce pain, improve mobility and posture, and overcome recent or longstanding injuries.",
+    "best_quote_zh": "改善筋膜健康有助于减轻疼痛、改善活动能力和姿势，并克服近期或长期存在的损伤。"
+  },
+  {
+    "id": 994,
+    "title": "Weekly Review",
+    "title_zh": "每周回顾",
+    "title_en": "Weekly Review",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Harper’s Magazine",
+    "link": "https://harpers.org/2026/12/weekly-review-russia-front-line-cobalt-mine-radiation-hope-for-britain-manic-murder-cult-ice-crackdown-ai-sign-language-chatbot-christmas-pudding/",
+    "tags": [
+      "analyze",
+      "politics",
+      "deep-dive"
+    ],
+    "tags_zh": [
+      "分析",
+      "政治时事",
+      "深度分析"
+    ],
+    "date": "2026-12-22",
+    "summary_en": "This weekly review presents a dizzying collage of global events from late 2026, weaving together geopolitical conflict, domestic political turmoil, technological absurdity, and human interest stories. The content moves rapidly from Russia's alleged falsification of Ukraine war maps and AI-driven recruitment scams targeting African men, to radiation concerns at Chinese cobalt mines in Congo and a devastating factory explosion in Serbia linked to Russian intelligence. Domestic U.S. news includes congressional override of Trump's Epstein files veto, J.D. Vance being heckled at a political conference, massive arms sales to Israel, and shifting migration patterns. The review concludes with bizarre cultural vignettes: AI chatbot toys advising on knives and sexual kinks, a $200 million Nvidia chip heist, and a 52-year-old Christmas pudding finally consumed. The underlying insight reveals a world where information warfare, economic desperation, technological malfunction, and political theater intersect in unpredictable ways, challenging readers to discern signal from noise in an increasingly fragmented media landscape.",
+    "summary_zh": "这份每周回顾呈现了2026年底全球事件的令人眼花缭乱的拼贴，将地缘政治冲突、国内政治动荡、技术荒诞和人类兴趣故事交织在一起。内容从俄罗斯据称伪造乌克兰战争地图以及利用AI工具诱骗非洲男子参军的招募诈骗，迅速转移到刚果民主共和国中国钴矿的辐射担忧以及与俄罗斯情报机构有关的塞尔维亚工厂爆炸。美国国内新闻包括国会几乎一致推翻特朗普对爱泼斯坦档案法案的否决、J·D·万斯在政治大会上遭到嘘声、对以色列的大规模武器销售以及移民模式的变化。回顾以奇怪的文化小品结束：AI聊天机器人玩具建议如何在家中找到刀具并讨论性癖好、价值2亿美元的英伟达芯片劫案，以及一块52年的圣诞布丁终于被食用。其深层洞察揭示了一个信息战、经济绝望、技术故障和政治戏剧以不可预测的方式交汇的世界，挑战读者在日益碎片化的媒体环境中辨别信号与噪音。",
+    "best_quote_en": "Hope is just a vibe. You cannot run a country on vibes.",
+    "best_quote_zh": "希望只是一种氛围。你不能靠氛围治理国家。"
+  },
+  {
+    "id": 995,
+    "title": "Gar’s Tips & Tools – Issue #218",
+    "title_zh": "Gar 的技巧与工具 – 第 218 期",
+    "title_en": "Bundles o' Joy",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": "recursive/flint-v1.1:free",
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/gars-tips-tools-issue-218/",
+    "tags": [
+      "solve",
+      "ai-research",
+      "design",
+      "beginner-friendly"
+    ],
+    "tags_zh": [
+      "解决",
+      "AI研究",
+      "设计创意",
+      "新手友好"
+    ],
+    "date": "2026-12-26",
+    "summary_en": "This holiday gift guide from Gar's Tips & Tools celebrates the joy of curated tool collections and pocket companions. Moving beyond generic gift lists, Gar frames gift-giving as an act of thoughtful assembly—whether bundling premium tools, selecting mini wonders, or crafting homely utilities that seamlessly integrate into daily life. The essay's core insight lies in its reframing of practical objects as vessels of personal meaning; the suggested bundles (from the Maker's Pocket Companion to the Precision Modeler's Toolkit) aren't just collections of items but extensions of the recipient's passions. A particularly compelling section addresses the often-overlooked aesthetic and functional value of 'homely tools,' arguing that the most meaningful gifts are those seamlessly embedded into everyday routines. The guide also doubles as a masterclass in presentation, offering creative wrapping alternatives via toolboxes and canvas rolls, ultimately transforming the act of unboxing into part of the gift itself.",
+    "summary_zh": "这份节日礼物指南超越了普通的清单，将礼物赋予了个人情感与实用意义。Gar将礼物组装重新定义为对收 recipient 热情的延伸——无论是打包精品工具、挑选迷你奇迹，还是打造嵌入日常生活的‘homely tools’。文章的核心洞察在于将实用物品转化为承载个人情感的容器。从‘Maker's Pocket Companion’到‘Precision Modeler's Toolkit’的各类套装，不仅是物品的集合，更是对爱好者兴致的精准呼应。特别引人注目的是对‘homely tools’的探讨，认为最有意义的礼物是那些无声融入日常流程的实用之选。指南最后还巧妙地将包装提升为礼物的一部分，通过工具箱和画布卷重新定义了拆礼物的体验。",
+    "best_quote_en": "\"There's something particularly cool about diminutive tools that are every bit as high-quality and capable as their bigger-boned brethren.\"",
+    "best_quote_zh": "\"有一种特别酷的地方，就是微型工具与其大型 counterparts 同样高质量、同样有能力。\""
+  },
+  {
+    "id": 996,
+    "title": "Weekly Review",
+    "title_zh": "特别报道",
+    "title_en": "Weekly Review",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Harper’s Magazine",
+    "link": "https://harpers.org/2026/11/weekly-review-trilateral-summit-peace-drone-bombings-anthropic-nvidia-gta-birds-human-agent-oxford-rob-reiner-jfk-assassination/",
+    "tags": [
+      "update",
+      "leadership",
+      "politics",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "动态",
+      "领导管理",
+      "政治时事",
+      "未来预测"
+    ],
+    "date": "2026-11-24",
+    "summary_en": "This extensive weekly review presents a fragmented yet revealing snapshot of global affairs in late 2026, where high-stakes geopolitical summits (the historic APEC trilateral meeting of Trump, Xi, and Putin) coexist with mundane yet telling cultural moments (a pope struck by a rosary, chicken-related incidents). The content demonstrates exceptional value through its juxtaposition of critical events—the first-ever superpower summit, escalating Ukraine war incidents, AI safety breakthroughs (Anthropic's trillion-dollar IPO and alleged Riemann Hypothesis proof), and societal shifts (Cambridge Dictionary's 'human' as word of the year). The analysis reveals a world in transition: traditional power structures are being tested by new technologies and social movements, while daily life remains filled with absurdities. The piece functions as both a diagnostic tool for understanding contemporary global tensions and a guide to navigating the noise of modern information ecosystems.",
+    "summary_zh": "本周回顾以幽默与严肃并存的方式，展现了2026年全球局势的复杂性：三国领导人首次峰会、乌克兰冲突升级、AI安全突破与人文主义回归。文章通过将地缘政治、科技创新与日常荒诞现象（如教皇被玫瑰击中、鸡类事件）并置，揭示了传统权力结构与新兴技术及社会运动的张力。这种独特的视角使其成为诊断当代全球紧张关系的工具，同时也是应对信息噪音的导引。",
+    "best_quote_en": "It’s this renewed interest in the idea of being human that captured the zeitgeist.",
+    "best_quote_zh": "我以为，正是对‘人之为’这一理念的重新关注，捕捉了时代精神。"
   }
 ]
