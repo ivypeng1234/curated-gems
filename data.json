@@ -1,132 +1,5 @@
 [
   {
-    "id": 897,
-    "title": "Steve Coogan says he never said “Aha!” in famous Liam Gallagher story",
-    "title_zh": "Steve Coogan否认在利亚姆·加拉格尔著名故事中说过’Aha!’",
-    "title_en": "Steve Coogan says he never said \"Aha!\" in famous Liam Gallagher story",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "NME",
-    "link": "https://www.nme.com/features/tv-interviews/steve-coogan-interview-liam-gallagher-alan-partridge-rob-brydon-3978123",
-    "tags": [
-      "learn",
-      "music-arts"
-    ],
-    "tags_zh": [
-      "学习",
-      "音乐艺术"
-    ],
-    "date": "2026-12-09",
-    "summary_en": "Steve Coogan's interview with NME reveals the truth behind a famous Liam Gallagher anecdote involving the Alan Partridge catchphrase. Gallagher claimed Coogan unexpectedly shouted \"AHA!\" during their 1997 drinking session at Ashford Castle, but Coogan offers a measured rebuttal, suggesting the moment may have been exaggerated or misremembered. Beyond the celebrity encounter, the interview provides fascinating insights into both comedians' musical tastes and generational perspectives. Coogan reflects on embracing his father's crooner legacy while acknowledging his youthful punk influences, creating a thoughtful meditation on how artistic tastes evolve across lifetimes. The conversation also touches on shared history with the Gallagher brothers and memorable studio moments, offering a rich portrait of British comedy culture and the complex relationships between its key figures.",
-    "summary_zh": "Steve Coogan接受NME专访，揭开了利亚姆·加拉格尔故事中‘Aha!’的真相。加拉格尔声称在1997年的Ashford Castle饮酒时，Coogan突然喊出了Alan Partridge的 catchphrase，但Coogan给出了谨慎的反驳，暗示这一刻可能被夸大或误记。除了名人邂逅，访谈还提供了两位喜剧演员音乐品味和跨代际视角的有趣见解。Coogan反思了在拥抱父亲流行歌手遗产的同时，承认青年朋克影响的过程，这成了一部关于艺术品味如何随生命历程演变的思考。对话还涉及与加拉格尔兄弟的共同历史和工作室中的难忘时刻，为英国喜剧文化提供了丰富的肖像，并复杂地勾勒出其关键人物之间的关系。",
-    "best_quote_en": "\"I probably did a bit of Alan Partridge [at some point] but I probably didn't wake up first thing in the morning and do it. That would be weird.\"",
-    "best_quote_zh": "\"我大概有点Alan Partridge[于某个时候]，但我大概不会第一时间醒来这么做。那会很奇怪吧。\""
-  },
-  {
-    "id": 898,
-    "title": "The Ten Best Films of 2026",
-    "title_zh": "2026年十佳电影",
-    "title_en": "The Ten Best Films of 2026",
-    "model_used": "particle-ai/particle-1:free",
-    "translation_model_used": null,
-    "source": "RogerEbert.com",
-    "link": "https://www.rogerebert.com/features/the-ten-best-films-of-2026",
-    "tags": [
-      "analyze",
-      "design",
-      "music-arts",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "设计创意",
-      "音乐艺术",
-      "未来预测"
-    ],
-    "date": "2026-12-09",
-    "summary_en": "RogerEbert.com's top ten list for 2026 reveals the surprising resurgence of bold, original cinema. The year saw a waning of superhero dominance, making room for young, hungry directors and veteran auteurs alike. The list spans genres: from the hopeful sci-fi of 'Project Hail Mary' to the meta-horror of 'Teenage Sex and Death at Camp Miasma' and the chilling documentary 'You Can See Everything.' Each entry is celebrated for its unique vision and emotional resonance, reflecting a year where adventurous filmmaking thrived. The list is a testament to the enduring power of cinema to surprise, move, and provoke thought, even in a fragmented media landscape.",
-    "summary_zh": "RogerEbert.com的2026年十佳电影榜单揭示了大胆原创电影的惊人复苏。这一年，超级英雄片式微，为年轻新锐导演和资深作者导演提供了空间。榜单涵盖多种类型：从充满希望的科幻片《Project Hail Mary》到元恐怖片《Teenage Sex and Death at Camp Miasma》，再到令人不寒而栗的纪录片《You Can See Everything》。每部作品都因其独特的视野和情感共鸣而备受赞誉，反映了一个冒险电影制作蓬勃发展的年份。这份榜单证明了电影在碎片化媒体环境中依然具有带来惊喜、感动和思考的持久力量。",
-    "best_quote_en": "It's rare for a nonfiction feature to become a box office success on the order of the most popular narrative ones. 'You Can See Everything' pulled off that magic trick, while inspiring arguments about whether it was a magic trick in itself—and, if so, what spells were cast and by whom.",
-    "best_quote_zh": "一部非虚构长片能像最受欢迎的故事片那样取得票房成功，实属罕见。《You Can See Everything》完成了这一魔术，同时引发了关于它本身是否就是一场魔术的争论——如果是，又施了什么咒语，由谁施的。"
-  },
-  {
-    "id": 899,
-    "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
-    "title_zh": "像鸣雀一样生活：关于全然生存的秘密",
-    "title_en": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
-    "model_used": "google/gemma-4-31b-it:free",
-    "translation_model_used": null,
-    "source": "The Marginalian",
-    "link": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
-    "tags": [
-      "inspire",
-      "writing-content",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "启发",
-      "写作内容",
-      "未来预测"
-    ],
-    "date": "2026-12-08",
-    "summary_en": "This profound meditation explores the existential tension between the desire for ultimate meaning and the raw, prosaic reality of existing. By synthesizing Emily Ogden's essays with the poetry of Emily Dickinson and the philosophy of Iris Murdoch, the text argues that the antidote to the 'fear of a wasted life' is not found in intellectual certainty, but in 'unselfing'—the act of shifting focus from one's own ego to the autonomous reality of others. The core insight lies in the distinction between the Romanticized bird (a symbol) and the actual bird (a creature surviving). The author suggests that true liberation comes from abandoning the fantasy of total understanding and embracing a devotion to the 'otherness' of the world, finding relief in the simple, purposeful existence of non-human beings.",
-    "summary_zh": "本文通过探讨 Emily Ogden 的随笔与 Emily Dickinson 的诗歌，深刻剖析了人类对“生命虚度”的恐惧以及对终极意义的执念。作者提出，真正的生存不在于寻找确定的答案，而在于一种“去自我化”（unselfing）的实践——将目光从自我的焦虑移开，去观察并接纳他者（如一只鸣雀或一只狗）那种纯粹且不为他人定义的生存状态。这种从“诠释”到“观察”的转变，将爱定义为承认他者的真实性，从而在承认不可知的同时，获得全然活在当下的解脱感。",
-    "best_quote_en": "The great triumph is to let the fantasy of understanding go and love anyway.",
-    "best_quote_zh": "真正的胜利在于放下那种‘能够理解一切’的幻想，即便如此，依然去爱。"
-  },
-  {
-    "id": 900,
-    "title": "These are Barack Obama’s favourite songs, movies and books of 2026",
-    "title_zh": "这些是巴拉克·奥巴马2026年最爱的歌曲、电影和书籍",
-    "title_en": "These are Barack Obama’s favourite songs, movies and books of 2026",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "NME",
-    "link": "https://www.nme.com/news/music/these-are-barack-obamas-favourite-songs-movies-and-books-of-2026-3978361",
-    "tags": [
-      "analyze",
-      "music-arts",
-      "ai-research",
-      "controversial"
-    ],
-    "tags_zh": [
-      "分析",
-      "音乐艺术",
-      "AI研究",
-      "争议观点"
-    ],
-    "date": "2026-12-09",
-    "summary_en": "This 2026 cultural roundup reveals Obama's eclectic yet purpose-driven curation strategy, blending social commentary with mainstream appeal. His music list features protest anthems (Springsteen), global pop (Beyoncé/Maluma), and emerging artists (Gracie Abrams), suggesting a deliberate balance between cultural relevance and personal taste. The film selections emphasize diverse voices—Nolan, Spielberg, and Hamaguchi—indicating interest in narrative innovation and underrepresented perspectives. Literary choices show deep engagement with social justice (Keefe, Thompson), identity politics (Jones, Gopal), and futurism (Mallaby), positioning Obama as a thoughtful cultural critic rather than passive consumer. This transparency in curation builds trust and positions him as a relatable public intellectual, demonstrating how celebrity tastemaking can drive meaningful cultural dialogue.",
-    "summary_zh": "2026年文化清单显示奥巴马以精心构建的平衡性著称：音乐既包含抗议歌曲（斯普林斯廷）也有全球流行（贝yoncé/马卢马），体现文化相关性与个人喜好；影片选择彰显多元叙事（诺兰、史派堡、哈马구奇），强调边缘视角；文学作品深度参与社会正义（基菲、汤普森）、身份政治（琼斯、戈帕尔）与未来主义（马尔比），塑造其作为思想型文化评论员的形象。这种公开且透明的推荐机制建立信任，使其成为可亲近的公共知识分子，证明名人品味推荐能推动有意义的文化对话。",
-    "best_quote_en": "In a year filled with great music, I had these songs on repeat. Give them a listen, and be sure to send your favorites my way.",
-    "best_quote_zh": "在充满好音乐的一年中，我反复播放这些歌曲。收听它们，并把你的最爱告诉我吧。"
-  },
-  {
-    "id": 901,
-    "title": "“The Odyssey” Leads 2026 Chicago Film Critics Association Nominees",
-    "title_zh": "《奥德赛》领衔2026芝加哥影评家协会提名",
-    "title_en": "The Odyssey Leads 2026 Chicago Film Critics Association Nominees",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "RogerEbert.com",
-    "link": "https://www.rogerebert.com/features/the-odyssey-leads-2026-chicago-film-critics-association-nominees",
-    "tags": [
-      "analyze",
-      "general",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "general",
-      "未来预测"
-    ],
-    "date": "2026-12-08",
-    "summary_en": "The 2026 Chicago Film Critics Association nominations reveal Christopher Nolan's 'The Odyssey' as the dominant contender, earning 12 nominations—the most of any film—and tying the record for most nominations in a single year. The film is nominated across six categories, including Best Picture, Director, and Adapted Screenplay, showcasing its epic scope and narrative ambition. While Nolan leads the pack, other notable entries like 'Mouse,' 'Possible Love,' 'Teenage Sex and Death at Camp Miasma,' and 'You Can See Everything' also received multiple nominations, with Olivia Wilde earning dual Best Director and Best Actress nods for 'The Invite.' The diversity of nominees across genres and formats—including animated features and documentaries—highlights a vibrant cinematic landscape. The winners will be announced on December 10th, making this a highly anticipated event for industry insiders and film enthusiasts alike.",
-    "summary_zh": "《奥德赛》在2026芝加哥影评家协会提名中脱颖而出，以12项提名力压其他作品，刷新单片提名数纪录，涵盖最佳影片、导演等六项核心类别，彰显其宏大叙事与艺术野心。除诺兰之外，《Mouse》《Possible Love》《Teenage Sex and Death at Camp Miasma》《You Can See Everything》等作品亦获多项提名，奥利维亚·艾尔迪在《The Invite》中双提导演与最佳女主角，展现多元化与性别平衡趋势。提名名单覆盖剧情、动画、纪录片等多元体裁，说明当代电影正迈向更广阔的表达边界，12月10日颁奖典礼备受瞩目。",
-    "best_quote_en": "The Odyssey leads 2026 Chicago Film Critics Association nominees with a record-tying 12 nominations, including Best Picture, Director, and Adapted Screenplay.",
-    "best_quote_zh": "《奥德赛》以12项提名力压群雄，刷新单片提名数纪录，涵盖最佳影片、导演及改编剧本等六大类别，彰显其艺术雄心与叙事宏大。"
-  },
-  {
     "id": 902,
     "title": "Are They Dead Yet?",
     "title_zh": "他们死了吗？",
@@ -2536,5 +2409,134 @@
     "summary_zh": "本周回顾以幽默与严肃并存的方式，展现了2026年全球局势的复杂性：三国领导人首次峰会、乌克兰冲突升级、AI安全突破与人文主义回归。文章通过将地缘政治、科技创新与日常荒诞现象（如教皇被玫瑰击中、鸡类事件）并置，揭示了传统权力结构与新兴技术及社会运动的张力。这种独特的视角使其成为诊断当代全球紧张关系的工具，同时也是应对信息噪音的导引。",
     "best_quote_en": "It’s this renewed interest in the idea of being human that captured the zeitgeist.",
     "best_quote_zh": "我以为，正是对‘人之为’这一理念的重新关注，捕捉了时代精神。"
+  },
+  {
+    "id": 997,
+    "title": "Ethel Cain hits back after alleged Lana Del Rey diss track leaks online",
+    "title_zh": "Ethel Cain 在疑似 Lana Del Rey 的 diss 曲目泄露后回击",
+    "title_en": "Ethel Cain hits back after alleged Lana Del Rey diss track leaks online",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "NME",
+    "link": "https://www.nme.com/news/music/ethel-cain-hits-back-after-alleged-lana-del-rey-diss-track-leaks-online-3979987",
+    "tags": [
+      "update",
+      "music-arts",
+      "controversial"
+    ],
+    "tags_zh": [
+      "动态",
+      "音乐艺术",
+      "争议观点"
+    ],
+    "date": "2026-12-29",
+    "summary_en": "The leak of an alleged Lana Del Rey diss track targeting Ethel Cain has ignited a sharp online exchange, revealing deeper tensions in the music industry. Cain's response on Tumblr is a masterclass in defensive wit: she denies the weight-related rumor, asserts her self-produced independence, and dismisses Del Rey as 'boring' while sarcastically crediting her with 'inventing the bicycle.' The feud underscores how authenticity and regional identity—Cain's 'pure fuckin southern' persona versus Del Rey's stylized Americana—become battlegrounds for artistic credibility. Cain's refusal to engage with 'diss tracks for people who have truly nothing better to do' positions her as above the fray, yet her detailed rebuttal ensures the drama persists. This isn't just celebrity gossip; it's a case study in how artists leverage social media to control narratives and reinforce their brand. The incident also highlights the blurred lines between real and AI-generated content, as Cain prays the song is AI—a telling commentary on our times.",
+    "summary_zh": "疑似 Lana Del Rey 针对 Ethel Cain 的 diss 曲目泄露，引发了一场尖锐的线上交锋，揭示了音乐产业内部的深层张力。Cain 在 Tumblr 上的回应堪称防御性机智的典范：她否认体重传闻，强调自己独立制作音乐，并讽刺地“感谢” Del Rey “发明了自行车”。这场争执凸显了真实性与地域身份——Cain 的“纯正南方”人设与 Del Rey 风格化的美国风情——如何成为艺术可信度的战场。Cain 拒绝纠缠于“无所事事之人的 diss 曲目”，却又详细反驳，使 drama 持续发酵。这不仅是名人八卦，更是艺术家利用社交媒体掌控叙事、强化品牌的案例研究。事件还折射出真实与 AI 生成内容的模糊界限，Cain 祈祷歌曲是 AI 的言论，恰是对当下时代的深刻注解。",
+    "best_quote_en": "I pray for her sake this song is AI, because if it isn’t, it’s the most embarrassing thing I’ve ever heard in my life.",
+    "best_quote_zh": "我祈祷这首歌是 AI 生成的，因为如果不是，那是我这辈子听过最尴尬的东西。"
+  },
+  {
+    "id": 998,
+    "title": "The Final Season of Netflix’s “Emily in Paris” is The Fondest of Farewells",
+    "title_zh": "《Emily in Paris》最终季：最温馨的告别",
+    "title_en": "The Final Season of Netflix's \"Emily in Paris\" is The Fondest of Farewells",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "RogerEbert.com",
+    "link": "https://www.rogerebert.com/streaming/emily-in-paris-season-6-netflix-tv-review-2026",
+    "tags": [
+      "update",
+      "startup-funding",
+      "design",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "动态",
+      "创业融资",
+      "设计创意",
+      "未来预测"
+    ],
+    "date": "2026-12-24",
+    "summary_en": "This final season of \"Emily in Paris\" functions as a sophisticated farewell that transcends simple rom-com closure. The series, framed by the French concept of \"reverting to first loves,\" becomes a meditation on stagnant ambition and inverted aspiration—admiring those who achieve much with little effort. Lily Collins' Emily embodies this paradox: emotionally provocative yet fundamentally unchanged, a Mary Sue who wins despite self-centered choices. The review insightfully contrasts Emily's narrative with Sylvie's professional struggles and Mindy's artistic dilemmas, revealing characters trapped in revolving-door storylines. Ultimately, the season posits that boldness without integrity remains compelling television, suggesting our faults may make our dreams possible. The Smithsonian's recognition of the show's costuming elevates it beyond pop culture, acknowledging its visual design as iconic television history.",
+    "summary_zh": "这一最终季的《Emily in Paris》超越了简单的浪漫喜剧收官，成为对停滞野心和倒置向往的深刻探讨。 Lily Collins 饰演的 Emily 体现了这一悖论：情感具有感染力，却始终如故，完美玛丽苏，尽管做出自私选择依然获胜。评论洞察地对比了 Emily 与 Sylvie的职业挣扎以及 Mindy 的艺术困境，揭示了被困在循环剧情中的角色。最终，该季提出了一个大胆但无原则的观点，表明没有原则的大胆依然是引人入胜的电视剧，暗示我们的缺点可能让我们的梦想成为可能。 Smithsonian 对服装设计的认可将该剧提升了 beyond pop culture，承认其视觉设计为标志性电视历史。",
+    "best_quote_en": "\"We always return to our first love\" — the French expression that gives this final season its emotional core, referring to lingering affection for unfulfilled dreams, beloved pets, or giving someone your heart.",
+    "best_quote_zh": "\"我们总是回到我们的初恋\"——赋予这个最终季情感内核的法语表达，指对未了的梦想、心爱的宠物或向某人献出心灵的持久 affection。"
+  },
+  {
+    "id": 999,
+    "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
+    "title_zh": "如何聆听直觉的声音：音乐、完整的和谐以及理性囚笼的钥匙",
+    "title_en": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "The Marginalian",
+    "link": "https://www.themarginalian.org/2026/12/26/alice-parker-music/",
+    "tags": [
+      "solve",
+      "science",
+      "music-arts",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "解决",
+      "科学研究",
+      "音乐艺术",
+      "未来预测"
+    ],
+    "date": "2026-12-26",
+    "summary_en": "This essay weaves together philosophical, scientific, and artistic perspectives to argue that music—through its non-rational, bodily intelligence—offers a vital counterbalance to Cartesian rationalism. Drawing on Alice Parker’s reflections, Richard Powers, and Dacher Keltner, it posits that intuition, accessed via singing, precedes and orders reason rather than being subordinate to it. The piece critiques modern society’s over-analysis of reality, which fractures wholeness, and champions music as a language of the emotions that reconnects us to embodied truth. Its value lies in re-centering intuition as foundational, not derivative, and in framing art not as utility but as sacred, non-instrumental experience. The author’s personal commitment to The Marginalian underscores the essay’s call to preserve spaces where such unquantifiable wisdom can flourish.",
+    "summary_zh": "这篇文章将音乐视为超越理性的身体智慧，是对笛卡尔理性主义的有力回应。引用阿丽·帕克、理查德·帕金斯等思想家的观点，论述音乐作为情感语言，能让人回归整体感知，直觉应优先于理性。文章批判现代社会对现实的过度解构，主张艺术作为神圣、非功利的体验，是滋养人性的必要空间。作者坚持《边缘人》的免费、无广告运作，彰显了守护此类精神空间的重要性。",
+    "best_quote_en": "We don’t think in wholes. And for me, the intuitive mind comes much closer to thinking in wholes than the rational mind because the rational mind erects walls. It defines. And the minute you define, you exclude something as well as include it… The lovely thing with the music is that we don’t have to be limited by the way that words are limited by our rational minds.",
+    "best_quote_zh": "我们不以整体思考。对我们而言，直觉的思维更接近整体思考，而理性的思维则因 erects walls（架起墙）而偏离整体——一旦你定义，就同时包含也排除了一些事物……音乐的美妙之处在于，我们不必受限于理性思维对语言的限制。"
+  },
+  {
+    "id": 1000,
+    "title": "At least 21 people killed in crowd crush ahead of Tiakola concert in Cameroon",
+    "title_zh": "至少21人在喀麦隆Tiakola演唱会前人群踩踏中丧生",
+    "title_en": "At least 21 people killed in crowd crush ahead of Tiakola concert in Cameroon",
+    "model_used": "nvidia/nemotron-3.5-lightning:free",
+    "translation_model_used": null,
+    "source": "NME",
+    "link": "https://www.nme.com/news/music/at-least-21-people-killed-in-crowd-crush-ahead-of-tiakola-concert-in-cameroon-3979978",
+    "tags": [
+      "update",
+      "leadership",
+      "music-arts"
+    ],
+    "tags_zh": [
+      "动态",
+      "领导管理",
+      "音乐艺术"
+    ],
+    "date": "2026-12-28",
+    "summary_en": "This tragic incident reveals the deadly consequences of inadequate crowd management at large-scale music events in regions with limited safety infrastructure. The crowd crush at Yaoundé's Ngoa-Ekélé Military Stadium underscores systemic failures in event planning, particularly regarding unauthorized ticketing operations and tensions between security forces and attendees. Beyond the immediate loss of life, this event raises urgent questions about artist responsibility, venue safety standards, and the need for comprehensive crowd control protocols in rapidly growing African entertainment markets. Tiakola's cancellation of remaining tour dates demonstrates a responsible prioritization of audience well-being over commercial interests, though the broader industry must confront preventable tragedies that continue to mar live music experiences across the continent.",
+    "summary_zh": "这起悲剧性事件揭示了大型音乐会在安全基础设施薄弱地区的致命后果。雅운데Ekélé军事体育场的人群踩踏凸显了活动策划中的系统性失败，特别是关于非法票务运营和安保人员与参与者之间的冲突。除了直接的人员伤亡，此事件急迫提出了艺人责任、场所安全标准以及非洲娱乐市场快速发展中需要全面的人群控制协议的问题。Tiakola取消余下巡演日期展示了其优先考虑观众福祉而非商业利益的责任感，但行业必须正视继续困扰非洲现场音乐体验的可预防悲剧。",
+    "best_quote_en": "\"No one should lose their life going to a concert.\"",
+    "best_quote_zh": "\"没有人应该因为去参加音乐会而丧生。\""
+  },
+  {
+    "id": 1001,
+    "title": "A Man’s Gotta Know His Limitations: Clint Eastwood (1930-2026)",
+    "title_zh": "人总得知道自己的局限：克林特·伊斯特伍德（1930-2026）",
+    "title_en": "A Man’s Gotta Know His Limitations: Clint Eastwood (1930-2026)",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "RogerEbert.com",
+    "link": "https://www.rogerebert.com/tributes/clint-eastwood-tribute",
+    "tags": [
+      "analyze",
+      "music-arts",
+      "controversial"
+    ],
+    "tags_zh": [
+      "分析",
+      "音乐艺术",
+      "争议观点"
+    ],
+    "date": "2026-12-23",
+    "summary_en": "What strikes me most in this retrospective is how the author refuses to resolve Eastwood into a single verdict — and argues that was precisely the point. From the 17-minute arrival of the Man With No Name to a seventy-year career that stretched into the streaming era, Eastwood kept shifting so that cultural sharpshooters could never draw a bead on him. The piece is sharpest on the contradictions: the same films that drew accusations of misogyny and xenophobia also handed large, eccentric roles to women and minorities; the same hero who embodies state violence throws his badge into the mud. Pauline Kael's 'fascist masterpiece' label sits comfortably beside the observation that only Scorsese's filmography holds more images of institutional corruption. The insight worth keeping is that Eastwood's characters are symptoms, not cures — unresolved, often unknowable, and left in limbo even when the audience gets closure. His real legacy may be that ambivalence itself: a star who made discomfort feel like entertainment, and whose longevity proved that contradictions can be a career rather than a liability.",
+    "summary_zh": "伊斯特伍德留下的最大遗产，或许不是那些被反复引用的硬汉台词，而是一种拒绝被归类的姿态。文章敏锐地指出：他的角色究竟是英雄、恶棍还是别的什么，始终没有答案——而这恰恰是他作品的核心。保守派爱他先开枪后提问，进步派也能在暴力的表象下读出自我厌恶与不安。他从西部片一路走到超级英雄时代，用六十年证明：明星真正的权力，是可以不断让自己变得难以被瞄准。这既是艺术上的清醒，也是对美国文化矛盾的一次精准映照。",
+    "best_quote_en": "Is this character a hero, a villain, an antihero, or something else? That’s the question at the heart of most of his work.",
+    "best_quote_zh": "这个角色是英雄、恶棍、反英雄，还是别的什么？这个问题贯穿了他大部分作品的核心。"
   }
 ]
