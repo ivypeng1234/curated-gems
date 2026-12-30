@@ -1,132 +1,5 @@
 [
   {
-    "id": 902,
-    "title": "Are They Dead Yet?",
-    "title_zh": "他们死了吗？",
-    "title_en": "Are They Dead Yet?",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/695-are-they-dead-yet/",
-    "tags": [
-      "update",
-      "writing-content"
-    ],
-    "tags_zh": [
-      "动态",
-      "写作内容"
-    ],
-    "date": "2026-12-08",
-    "summary_en": "This piece profiles Sam Roberts, a veteran journalist who transitioned from high-profile political and urban reporting to the New York Times obituary desk—colloquially known as 'the dead beat.' Having authored over 1,500 obituaries and a book titled 'Are They Dead Yet?: The Art of the Obit,' Roberts reframes obituary writing not as morbid record-keeping but as the profound art of compressing a human life into a few paragraphs. The content explores the editorial decisions behind determining who deserves memorialization, what details merit inclusion, and how to distill an entire existence into a lasting public record. It challenges the cultural stigma around death reporting and reveals how obituaries function as society's collective judgment on legacy and significance.",
-    "summary_zh": "这篇文章讲述了资深记者萨姆·罗伯茨如何从政坛和城市报道转到《纽约时报》讣告编辑部——俗称“死人拍子”。他撰写了1500多篇讣告并出版《他们死了吗？：讣告艺术》。罗伯茨将讣告写作重新定义为将一个生命浓缩为几段文字的深刻艺术，而非单纯的 morbid 记录。文章探讨了谁值得被纪念、哪些细节应被保留，以及如何将整个人生浓缩为公共记录。它挑战了社会对死亡报道的偏见，揭示了讣告如何成为集体对遗产与重要性的评判。",
-    "best_quote_en": "Who deserves a place among the honored dead at the back of the newspaper?",
-    "best_quote_zh": "谁值得在报纸后面的受尊敬死者之列中占有一席之地？"
-  },
-  {
-    "id": 903,
-    "title": "The best British TV of 2026",
-    "title_zh": "2026年最佳英国电视",
-    "title_en": "The best British TV of 2026",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/lists/best-british-tv-2026",
-    "tags": [
-      "update",
-      "writing-content",
-      "startup-funding",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "动态",
-      "写作内容",
-      "创业融资",
-      "未来预测"
-    ],
-    "date": "2026-12-10",
-    "summary_en": "This BFI curatorial roundup offers a nuanced portrait of British television in 2026, revealing a medium in profound tension between institutional reckoning and creative celebration. The analysis moves beyond simple recommendations to examine how TV both reflects and processes societal anxieties—particularly around power, accountability, and celebrity misconduct. What emerges is a compelling ecosystem where documentaries like 'David Walliams: Power and Silence' serve as mechanisms of industry accountability alongside pure entertainment such as 'SNL UK' and 'The Dyers' Caravan Park.' The piece thoughtfully balances generational perspectives, from Attenborough's centenary natural history tribute to Gen Z narratives in 'It Gets Worse,' while exploring representation through Riz Ahmed's 'Bait' and AI companionship in 'Ann Droid.' The curators' selections suggest television's enduring capacity to provoke, comfort, and challenge audiences simultaneously.",
-    "summary_zh": "这份BFI策展人对2026年英国电视的年度盘点，描绘了一个在制度性反思与创意庆典之间张力十足的媒介图景。文章超越简单推荐，审视电视如何反映并处理社会焦虑——尤其在于权力、问责与名人不当行为。从《大卫·沃利姆斯：权力与沉默》这类起到行业问责作用的纪录片，到《SNL英国版》和《戴耶的房车公园》等纯粹娱乐节目，展现了一个复杂的生态系统。策展人兼顾代际视角，从阿滕伯勒百年诞辰的自然史致敬，到《变得更糟》等Z世代叙事，同时通过《诱饵》探讨代表性，通过《安·机器人》审视AI陪伴。这些选择表明，电视依然具有同时挑战、安慰与启发观众的持久能力。",
-    "best_quote_en": "Television has been making headlines less for the quality of what is on screen than for the controversies occurring off it.",
-    "best_quote_zh": "电视登上头条，更多是因为屏幕外的争议，而非屏幕上的质量。"
-  },
-  {
-    "id": 904,
-    "title": "Artist Spotlight: Ilya Kazakov",
-    "title_zh": "艺术家聚焦：伊利亚·卡扎科夫",
-    "title_en": "Artist Spotlight: Ilya Kazakov",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "BOOOOOOOM",
-    "link": "https://www.booooooom.com/2026/12/09/artist-spotlight-ilya-kazakov/",
-    "tags": [
-      "analyze",
-      "design",
-      "writing-content",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "设计创意",
-      "写作内容",
-      "案例研究"
-    ],
-    "date": "2026-12-09",
-    "summary_en": "This Booooooom feature presents a pure visual portfolio of Russian illustrator Ilya Kazakov, whose work occupies a striking intersection of editorial illustration, character design, and surreal narrative. The twenty-eight images reveal an artist fluent in the language of metaphor — disembodied hands arranging domestic scenes, figures merging with furniture, domestic interiors bleeding into dreamscapes. Kazakov's line work carries the precision of mid-century commercial illustration while his compositions evoke the quiet unease of Magritte. There's a recurring motif of transformation: bodies becoming objects, objects acquiring agency, the boundary between subject and environment dissolving. What distinguishes this work from mere technical virtuosity is its emotional restraint — the surrealism never feels performative. Each image suggests a story suspended mid-breath, inviting the viewer to complete the narrative. For illustrators and visual storytellers, this portfolio demonstrates how consistent visual vocabulary can build a recognizable authorial voice without relying on stylistic gimmicks. The work rewards repeated viewing; details missed on first pass — a pattern on wallpaper echoing a character's posture, a shadow contradicting its source — accumulate into a cohesive worldview.",
-    "summary_zh": "Booooooom呈现的俄罗斯插画师伊利亚·卡扎科夫作品集，是一场关于隐喻与日常边界的视觉冥想。二十八幅图像构建出一个身体变物、物获主体性、室内空间渗入梦境的奇异世界。他的线条兼具中世纪商业插画的精准与马格利特式的静默不安。最动人处在于克制：超现实从不表演，每帧都像屏息的故事等待观者补全。对视觉创作者而言，这是如何用连贯视觉词汇建立作者声量的教科书级案例——无需风格噱头，细节经得起反复推敲，墙纸花纹呼应人物姿态，影子背叛光源，碎片汇聚成完整世界观。",
-    "best_quote_en": "Each image suggests a story suspended mid-breath, inviting the viewer to complete the narrative.",
-    "best_quote_zh": "每幅图像都仿佛讲述着一个屏息悬停的故事，邀请观者亲自补全叙事。"
-  },
-  {
-    "id": 905,
-    "title": "Lawyer Up",
-    "title_zh": "找律师",
-    "title_en": "Lawyer Up",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "source": "99% Invisible",
-    "link": "https://99percentinvisible.org/episode/lawyer-up/",
-    "tags": [
-      "guide",
-      "politics"
-    ],
-    "tags_zh": [
-      "指导",
-      "政治时事"
-    ],
-    "date": "2026-12-01",
-    "summary_en": "This episode of 99% Invisible examines how constitutional law intersects with political reality, specifically focusing on congressional oversight powers during the Trump administration. Professor Elizabeth Joh provides expert analysis on the scope of congressional investigation powers, particularly as Democrats prepare to take control of Congress. The discussion moves beyond theoretical constitutional law to practical political implications, exploring both the potential for investigation and the institutional barriers that might limit it. The episode demonstrates how constitutional principles play out in real-world political conflicts, using the Trump presidency as a lens to understand the tension between congressional authority and executive resistance. It's a compelling examination of how foundational legal frameworks adapt—or fail to adapt—to contemporary political crises.",
-    "summary_zh": "这一集99% Invisible探讨宪法法律与政治现实的交汇点，聚焦于特朗普 administration 下国会的监督权力。伊丽莎白·约翰教授提供了专家分析，探讨国会调查权的范围，特别是民主党即将掌控国会后可能采取的行动。讨论超越了理论上的宪法法律，深入到政治现实的层面，既探讨了调查的潜力，也审视了可能限制权力的制度性障碍。这一集展示了宪法原则如何在真实的政治冲突中落实，利用特朗普总统任期作为理解行政权力与国会权力之间张力的透镜。它是一场引人入胜的宪法如何应对当代政治危机的探讨。",
-    "best_quote_en": "\"Congress has broad power to investigate the executive branch. When Democrats take over the House and the Senate in January, expect them to use it,\" Professor Elizabeth Joh states, highlighting the constitutional dynamics at play.",
-    "best_quote_zh": "\"国会拥有广泛的权力去调查行政部门。当民主党人在一月接管众议院和参议院时，就要指望他们会使用这些权力\"，伊丽莎白·约翰教授指出，这凸显了当下的宪法动态。"
-  },
-  {
-    "id": 906,
-    "title": "Sundance 2027 line-up includes 7 BFI-supported films",
-    "title_zh": "Sundance 2027线单包含7部BFI支持影片",
-    "title_en": "Sundance 2027 line-up includes 7 BFI-supported films",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "BFI",
-    "link": "https://www.bfi.org.uk/news/sundance-2027-line-up-bfi-films",
-    "tags": [
-      "analyze",
-      "medicine",
-      "society",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "医学健康",
-      "社会议题",
-      "未来预测"
-    ],
-    "date": "2026-12-10",
-    "summary_en": "The Sundance 2027 festival reveals a compelling slate of 7 BFI-backed UK films premiering in Boulder, Colorado, showcasing a diverse range of narratives from intimate family dramas to urgent social commentaries. Highlights include Bijan Sheibani's The Arrival, a gut-wrenching exploration of brotherhood and familial truth, and Fateme Ahmadi's Daughter of Eden, a tense psychological thriller set against the backdrop of post-war Iraq. The selection also features four documentaries from the BFI Doc Society Fund, including Dempsey Rice's The Animated Mind of Oliver Sacks, which excavates the neurologist's early archives to reframe neurodiversity, and Erin Sayder and Rita Baghdadi's Sidelines, a vital story of Muslim women fighting for the right to play football in hijabs. Antonia Campbell-Hughes's Violence Violence rounds out the dramatic competition with a dark examination of privilege and desire. This lineup not only underscores the UK's robust filmmaking ecosystem but also signals Sundance's continued commitment to amplifying internationally resonant, socially engaged stories.",
-    "summary_zh": "Sundance 2027在科罗拉多博尔德揭幕，带来7部BFI支持的英国影片，涵盖亲密家庭剧到紧迫社会评论等多元叙事。亮点包括比扬·谢巴尼执导的《归来》，深情探访兄弟重逢后的家庭真相；法蒂玛· Ahmadi执导的《伊甸之女》，在伊拉克战争余晖中展开心理悬疑。BFI Doc Society Fund资助的四部纪录片同样引人注目，其中德姆西·莱斯的《奥利弗·萨克斯的有 animated 剧本》通过挖掘档案重新定义神经多样性运动；艾伦·赛德尔和里塔·巴格达迪的《边缘》则讲述穆斯林女性在巴黎争夺踢足球权利的故事。安东尼娅·坎贝尔-赫克斯的《暴力暴力》则以黑色戏剧探讨特权与欲望。这组阵容不仅彰显了英国电影生态的活力，也确认了Sundance持续放大国际引起共鸣、社会参与度高的故事的承诺。",
-    "best_quote_en": "Violence is real. The body and its aliveness, mineral and nature, are real. Nollaig's drive to experience the real, ignited by her jewel thief uncle, inverts body and flesh. She deconstructs to preserve humanity in a symbiotic cycle with nature, time and space by stealing diamonds and shitting them out.",
-    "best_quote_zh": "暴力是真实的。身体的有生命感，矿物和大自然都是真实的。Nollaig对真实的渴望，由她的宝石贩子叔叔点燃，倒置身体和肉体。她通过剥离来在与自然、时间和空间的共生循环中保存人性，通过偷钻和排泄出来。"
-  },
-  {
     "id": 907,
     "title": "Why It's Safe for Founders to Be Nice",
     "title_zh": "为什么创始人做好人是安全的",
@@ -2538,5 +2411,134 @@
     "summary_zh": "伊斯特伍德留下的最大遗产，或许不是那些被反复引用的硬汉台词，而是一种拒绝被归类的姿态。文章敏锐地指出：他的角色究竟是英雄、恶棍还是别的什么，始终没有答案——而这恰恰是他作品的核心。保守派爱他先开枪后提问，进步派也能在暴力的表象下读出自我厌恶与不安。他从西部片一路走到超级英雄时代，用六十年证明：明星真正的权力，是可以不断让自己变得难以被瞄准。这既是艺术上的清醒，也是对美国文化矛盾的一次精准映照。",
     "best_quote_en": "Is this character a hero, a villain, an antihero, or something else? That’s the question at the heart of most of his work.",
     "best_quote_zh": "这个角色是英雄、恶棍、反英雄，还是别的什么？这个问题贯穿了他大部分作品的核心。"
+  },
+  {
+    "id": 1002,
+    "title": "Time Flies",
+    "title_zh": "时间过境",
+    "title_en": "Time Flies",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "99% Invisible",
+    "link": "https://99percentinvisible.org/episode/698-time-flies/",
+    "tags": [
+      "solve",
+      "general",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "解决",
+      "general",
+      "未来预测"
+    ],
+    "date": "2026-12-29",
+    "summary_en": "This episode from Falling Tree reveals a poignant paradox: Cuckooland, the world's largest collection of antique cuckoo clocks maintained by two devoted brothers for over 30 years, now faces existential uncertainty as pandemic closures and lack of successors threaten its future. The content powerfully illustrates how deeply personal labor of love becomes vulnerable when generational continuity breaks down, transforming what seemed like a niche museum into a universal metaphor for time's relentless passage and the fragility of human stewardship. The brothers' unwavering commitment—never marrying or having children to pass the torch—highlights extraordinary dedication, yet their story warns that even the most meticulous preservation cannot overcome the absence of willing successors in our rapidly changing world. This raises critical questions about cultural conservation, legacy, and whether society values sustained human effort as much as technological innovation.",
+    "summary_zh": "这期内容揭示了30年如一日守护世界最大古典钟表收藏「库库兰」的两兄弟面临传承危机：疫情封馆后游客锐减，且无人接班威胁这项爱丁格尔式劳作的延续。钟表滴答的时光隐喻提醒我们——当世俗变迁让专注的生存空间消失，最精密的机械也无法挽留时间之流。这超越了钟表收藏本身，直指当代社会对持续人力投入的忽视，以及文化遗产消逝时的无力感，令人深省当下的快节奏是否正在侵蚀我们最珍贵的传承载体。",
+    "best_quote_en": "And as their clocks' constant ticking reminds them, it's running out.",
+    "best_quote_zh": "当他们钟表滴答的时光提醒他们时，时间已在流逝。"
+  },
+  {
+    "id": 1003,
+    "title": "“The past is incredibly modern”: Lukas Dhont on World War I drama Coward",
+    "title_zh": "“过去是极其现代的”：卢卡斯·唐特谈第一次世界大战电影《懦夫》",
+    "title_en": "“The past is incredibly modern”: Lukas Dhont on World War I drama Coward",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/interviews/lukas-dhont-coward",
+    "tags": [
+      "analyze",
+      "music-arts",
+      "design",
+      "case-study"
+    ],
+    "tags_zh": [
+      "分析",
+      "音乐艺术",
+      "设计创意",
+      "案例研究"
+    ],
+    "date": "2026-12-30",
+    "summary_en": "This interview with director Lukas Dhont reveals how his film Coward emerged from forgotten photographs of WWI soldiers staging drag performances behind the front lines. Dhont’s central insight—that the past can feel more modern than the present—challenges conservative narratives about queer history. By focusing on intimacy, art as resistance, and the complexity of bravery versus cowardice rather than battlefield destruction, he reframes war cinema through a lens of tenderness and hidden love stories. The film’s connection to his earlier work Girl and Close suggests a consistent artistic preoccupation with identity and connection, while the historical specificity of trench life adds depth to universal themes of self-expression and societal constraint.",
+    "summary_zh": "唐特导演透露，《懦夫》源自一战战壕后方士兵表演变装秀的被遗忘照片。他提出“过去比现在更现代”的核心观点，挑战了关于酷儿历史的保守叙事。影片聚焦亲密关系、艺术作为抵抗以及勇气与懦弱的复杂性，而非战场破坏，以温柔的视角重构战争电影。这与他早前作品《少女》和《亲密》一脉相承，持续探讨身份与连接，而一战战壕的历史具体性则为自我表达与社会束缚的普遍主题增添了深度。",
+    "best_quote_en": "“When I understood that, I was like, ‘Wow, the past is incredibly modern.’ And sometimes we tend to forget that when we live in a world where often there is such conservative thinking that is pushed to the forefront… I had a desire to show the modernity of the past.”",
+    "best_quote_zh": "“当我意识到这一点时，我心想：‘哇，过去是如此现代。’有时我们会忘记这一点，因为我们生活在一个保守思想常被推到前面的世界……我想展示过去的现代性。”"
+  },
+  {
+    "id": 1004,
+    "title": "Illustrator Spotlight: Julia Kluge",
+    "title_zh": "插画师聚焦：Julia Kluge",
+    "title_en": "Illustrator Spotlight: Julia Kluge",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "BOOOOOOOM",
+    "link": "https://www.booooooom.com/2026/12/28/illustrator-spotlight-julia-kluge/",
+    "tags": [
+      "update",
+      "design",
+      "music-arts",
+      "beginner-friendly"
+    ],
+    "tags_zh": [
+      "动态",
+      "设计创意",
+      "音乐艺术",
+      "新手友好"
+    ],
+    "date": "2026-12-28",
+    "summary_en": "This content functions as a visual portfolio spotlight for illustrator Julia Kluge, hosted on Booooooom. The article consists almost entirely of a sequential image gallery showcasing her artwork, with minimal textual context beyond her name and links to her website and Instagram. The value lies in aesthetic discovery and artistic inspiration rather than instructional or analytical content. For users interested in contemporary illustration, this serves as a reference point for visual style and creative expression. The lack of accompanying artist statement or process documentation limits deeper engagement, but the image collection itself offers immediate visual impact and potential inspiration for designers and art enthusiasts.",
+    "summary_zh": "这篇内容是 Booooooom 上插画师 Julia Kluge 的视觉作品集聚焦。文章几乎完全由按顺序排列的图片画廊组成，除了她的名字和网站及 Instagram 链接外，几乎没有文字背景。其价值在于美学发现和艺术灵感，而非教学或分析内容。对于对当代插画感兴趣的用户，这可作为视觉风格和创意表达的参考点。缺乏艺术家声明或过程记录限制了更深层次的参与，但图片集本身提供了即时的视觉冲击力，对设计师和艺术爱好者具有潜在的启发价值。",
+    "best_quote_en": "Julia Kluge's Website",
+    "best_quote_zh": "Julia Kluge 的网站"
+  },
+  {
+    "id": 1005,
+    "title": "100 Objects #29: Chop-O-Matic",
+    "title_zh": "100件物品 #29：Chop-O-Matic",
+    "title_en": "100 Objects #29: Chop-O-Matic",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "source": "99% Invisible",
+    "link": "https://99percentinvisible.org/episode/100-objects-029-chop-o-matic/",
+    "tags": [
+      "solve",
+      "ai-research"
+    ],
+    "tags_zh": [
+      "解决",
+      "AI研究"
+    ],
+    "date": "2026-12-18",
+    "summary_en": "This episode of 99% Invisible reveals how the Chop-O-Matic kitchen tool, featured in a classic infomercial, became an unexpected catalyst in the evolution of modern consumer culture. Dan Taberski argues that this simple device exemplifies how infomercials transformed selling from a transactional process into an entertaining spectacle, laying groundwork for today's influencer-driven shopping. The analysis shows how the Chop-O-Matic embodies the shift from need-based to desire-based consumption, where entertainment value became inseparable from product appeal. This reframing challenges viewers to reconsider how marketing shapes not just what we buy, but why we buy at all, exposing the psychological mechanisms that make seemingly useless objects irresistible. The piece serves as both cultural history and critical commentary on the commodification of everyday life.",
+    "summary_zh": "本期99% Invisible深度解析了搅拌器等厨房工具如何成为消费文化演变的关键节点。丹·塔布斯基指出，这类信息商业广告将购物从单纯交易转变为娱乐体验，改变了人们的消费心理。搅拌器的案例揭示了‘欲望驱动’取代‘需求驱动’的消费转变，揭露了营销如何操控人们对‘需要’的认知，使看似无用的物品变得不可抗拒。这不仅是文化史的回溯，更是对现代消费主义心理机制的深刻批判，迫使我们反思当下社交媒体时代的购物本质。",
+    "best_quote_en": "But wait, there's more",
+    "best_quote_zh": "但等等，还有更多"
+  },
+  {
+    "id": 1006,
+    "title": "“I’m only interested in honest stories”: people-watching with Márta Mészáros",
+    "title_zh": "“我只对诚实的故事感兴趣”：与玛塔·梅萨罗什一起观察人类",
+    "title_en": "“I’m only interested in honest stories”: people-watching with Márta Mészáros",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "BFI",
+    "link": "https://www.bfi.org.uk/sight-and-sound/features/im-only-interested-honest-stories-people-watching-with-marta-meszaros",
+    "tags": [
+      "update",
+      "education",
+      "design",
+      "case-study"
+    ],
+    "tags_zh": [
+      "动态",
+      "教育学习",
+      "设计创意",
+      "案例研究"
+    ],
+    "date": "2026-12-21",
+    "summary_en": "This retrospective on Hungarian director Márta Mészáros, who died in December 2026 at 90, reveals a filmmaker whose quiet, observational style belied a radical commitment to emotional truth. Mészáros, the first woman to win the Golden Bear, built her career on documentaries before transitioning seamlessly to fiction, always prioritizing the human face over plot mechanics. Her films—from The Girl (1968) to the Diary trilogy—explore class divides, gender dynamics, and Hungary’s traumatic 20th-century history with unflinching honesty. She rejected the feminist label while creating some of cinema’s most complex female protagonists, insisting she was simply “making films about people.” Her method—no rehearsals, no instructions, just casting interesting people and asking them to be themselves—produced a body of work that feels both timeless and urgently relevant. The article also highlights her struggles with funding and censorship, and her bleak assessment of contemporary Hungarian film culture. Mészáros emerges as a stubborn, clear-eyed artist whose legacy deserves far greater recognition.",
+    "summary_zh": "这篇回顾展文章勾勒了匈牙利导演玛塔·梅萨罗什（2026年12月去世，享年90岁）的艺术人生。作为首位获得金熊奖的女性导演，梅萨罗什从纪录片起步，始终以“人”为核心，用近乎人类学式的观察捕捉面部表情与生活细节，而非依赖戏剧化情节。她的作品横跨阶级、性别与匈牙利动荡的20世纪历史，却拒绝被贴上“女性主义”标签，坚称自己只是“拍关于人的电影”。她的方法——不排练、不指导，只找有趣的人并让他们在镜头前做自己——造就了独特而持久的影像真实。文章也透露了她对当下匈牙利电影环境的失望，以及她与审查制度周旋的智慧。梅萨罗什的遗产远未被充分认识，值得重新发现。",
+    "best_quote_en": "I never give instructions, I never rehearse, I just cast people I’m interested in and ask them to be themselves in front of the camera. I’m only interested in people who can tell their stories honestly, who can open up for me and who can communicate.",
+    "best_quote_zh": "我从不给指示，从不排练，我只选我感兴趣的人，让他们在镜头前做自己。我只对能诚实讲述自己故事、能向我敞开心扉、能沟通的人感兴趣。"
   }
 ]
