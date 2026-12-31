@@ -1,130 +1,5 @@
 [
   {
-    "id": 907,
-    "title": "Why It's Safe for Founders to Be Nice",
-    "title_zh": "为什么创始人做好人是安全的",
-    "title_en": "Why It's Safe for Founders to Be Nice",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "Paul Graham",
-    "link": "http://www.paulgraham.com/safe.html",
-    "tags": [
-      "solve",
-      "startup-strategy"
-    ],
-    "tags_zh": [
-      "解决",
-      "创业策略"
-    ],
-    "date": "2026-12-11",
-    "summary_en": "Paul Graham challenges the stereotypical image of the ruthless, power-wielding businessman by examining startup dynamics through a mathematical lens. His core insight is that growth rate compounds, while extraction efficiency does not. Using concrete examples, he demonstrates that a founder who extracts less value from users but maintains higher growth will quickly overtake a more rapacious competitor. Because startups typically win through word-of-mouth and product excellence rather than aggressive monetization, being nice doesn't hinder success—it may even help by fostering better user relationships. The piece reframes kindness not as a weakness but as a compatible trait with ambitious growth, provided the founder remains obsessive about growth rate. This offers a refreshing alternative to the 'sociopath founder' narrative prevalent in startup culture.",
-    "summary_zh": "保罗·格雷厄姆用数学逻辑颠覆了关于冷酷商人的刻板印象。他的核心洞察在于：增长率具有复利效应，而榨取效率没有。通过具体案例，他证明那些对用户“宽容”但增长更快的创始人，最终会反超更贪婪的竞争对手。因为初创公司通常靠口碑和产品卓越获胜，而不是激进变现，做好人不仅不会妨碍成功，反而可能通过更好的用户关系助力成功。这篇文章将善良重新定义为一种与雄心勃勃增长兼容的特质，只要创始人对增长率保持执着。它为创业文化中流行的“反社会人格创始人”叙事提供了清新的替代视角。",
-    "best_quote_en": "The reason startup founders can safely be nice is that making great things is compounded, and rapacity isn't.",
-    "best_quote_zh": "创始人可以安全地做好人，原因在于制造伟大事物是具有复利效应的，而贪婪则没有。"
-  },
-  {
-    "id": 908,
-    "title": "A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More (#893)",
-    "title_zh": "单日治疗让我的焦虑消失约4个月——Jonathan Downar博士谈治疗（甚至可能预防）抑郁症、焦虑症等的未来（#893）",
-    "title_en": "A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More (#893)",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "Tim Ferriss",
-    "link": "https://tim.blog/2026/12/10/jonathan-downar/",
-    "tags": [
-      "inspire",
-      "medicine",
-      "writing-content",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "启发",
-      "医学健康",
-      "写作内容",
-      "未来预测"
-    ],
-    "date": "2026-12-10",
-    "summary_en": "This Tim Ferriss Show episode features Dr. Jonathan Downar, a leading TMS researcher from the University of Toronto, discussing the revolutionary ONE-D protocol that compresses six weeks of transcranial magnetic stimulation into a single day. The conversation covers the THREE-D study showing 3-minute TMS sessions match standard 38-minute sessions, and ONE-D results where 90% of patients improved significantly and 70% achieved remission after just one day. Tim shares his personal experience as both a patient and investor in Ampa, Downar's portable TMS company. The content bridges cutting-edge neuroscience with practical mental health treatment, raising profound questions about accessibility, prevention, and the future of psychiatric care.",
-    "summary_zh": "这期Tim Ferriss Show采访了多伦多大学的TMS研究者Jonathan Downar博士，探讨ONE-D协议——将六周经颅磁刺激压缩至单日治疗的革命性方法。内容涵盖THREE-D研究（3分钟疗程等效于38分钟标准疗程）和ONE-D结果（90%患者显著改善，70%缓解）。Tim作为患者和Ampa公司投资者分享个人经历。这期节目将前沿神经科学与实际心理健康治疗相连，引发关于可及性、预防和精神病学未来的深层思考。",
-    "best_quote_en": "In their first published group of 32 patients, six weeks after that one day of treatment, nearly 9 out of 10 were significantly better, and about 7 out of 10 were in remission, meaning essentially free of depression.",
-    "best_quote_zh": "在他们首次发表的32名患者群体中，单日治疗后六周，近十分之九患者显著改善，约十分之七达到缓解，意味着基本摆脱抑郁症。"
-  },
-  {
-    "id": 909,
-    "title": "丰田赛那，不下牌桌",
-    "title_zh": "丰田赛那，不下牌桌",
-    "title_en": "Toyota Sienna, Not Leaving the Table",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "虎嗅",
-    "link": "https://www.huxiu.com/article/4912903.html?f=rss",
-    "tags": [
-      "analyze",
-      "general",
-      "data-driven"
-    ],
-    "tags_zh": [
-      "分析",
-      "general",
-      "数据驱动"
-    ],
-    "date": "2026-12-11",
-    "summary_en": "This article presents a compelling analysis of Toyota's Sienna MPV maintaining market leadership in China's shrinking MPV segment despite intense competition from new energy vehicles. The core insight centers on Sienna's cost structure advantage—built on Toyota's global TNGA-K platform with already-amortized R&D costs, giving it a marginal manufacturing advantage over China-specific EV competitors. The author argues that Sienna's survival isn't about technological superiority but strategic cost discipline in a market where competitors must price high to cover development costs. The piece thoughtfully examines how the MPV category itself is evolving, with six-seat SUVs replacing MPVs for many families, yet Sienna persists by focusing on its core functional strengths (sliding doors, low entry, high-capacity seating) rather than chasing electric range or autonomous driving features. The analysis concludes with a sobering assessment of preserving market share versus capturing new categories as Chinese consumer preferences shift decisively toward larger electric SUVs.",
-    "summary_zh": "本文深刻分析了丰田赛那在中国萎缩的MPV市场中如何保持领先地位的核心洞察。文章指出，赛那的生存优势源于其成本结构——基于丰田全球化的TNGA-K平台，研发成本已在全球数百万辆量产车型中摊销完毕，这使得广汽丰田生产赛那的边际成本极低，无需像国产新能源MPV那样通过高售价回收沉重的历史研发折旧。作者论证说，赛那的生存不是技术优势，而是在市场收缩期通过成本纪律实现的战略抉择。文中深入剖析了六座SUV如何替代传统MPV，以及赛那凭借油电混动结构在补能便利性上精准命中无固定充电条件用户的痛点。文章具有前瞻性地指出，丰田面临的真正挑战不再是守住MPV榜首，而是当家庭预算不可逆转地流向大型SUV时，能否在新品类中接住这笔钱。",
-    "best_quote_en": "The Sienna's product choices, precisely serve this low-cost structure. In physical space, large battery plug-in hybrid MPVs often have to compress trunk depth and vertical height to accommodate battery packs while maintaining rear seat posture. But the Sienna, with its oil-hybrid structure not requiring a large battery pack, saves tens of thousands in battery costs and creates space for a recessed trunk.",
-    "best_quote_zh": "赛那的产品取舍，恰好服务于这套低成本结构。在物理空间上，大电池插混MPV为了在底盘塞进电池包，同时保住第二排和第三排的坐姿，往往不得不压缩尾厢的纵深和垂直高度。而赛那油混结构不需要大电池包，不仅省下了数万元的电池成本，还顺势在底盘留出了空间做下沉式尾厢。"
-  },
-  {
-    "id": 910,
-    "title": "人一旦开始阅读，就很难停下来",
-    "title_zh": "人一旦开始阅读，就很难停下来",
-    "title_en": "Once a person starts reading, it is hard to stop",
-    "model_used": "nvidia/nemotron-3.5-lightning:free",
-    "translation_model_used": null,
-    "source": "三联生活周刊",
-    "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E4%BA%BA%E4%B8%80%E6%97%A6%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB%EF%BC%8C%E5%B0%B1%E5%BE%88%E9%9A%BE%E5%81%9C%E4%B8%8B%E6%9D%A5",
-    "tags": [
-      "analyze",
-      "science",
-      "ai-research",
-      "future-prediction"
-    ],
-    "tags_zh": [
-      "分析",
-      "科学研究",
-      "AI研究",
-      "未来预测"
-    ],
-    "date": "2026-12-11",
-    "summary_en": "This reflective essay explores the fragmented nature of adult life and the restorative power of reading. The author masterfully depicts the accelerating pressure of modern adulthood, where time is parcelled into rigid compartments dedicated to children, work, and family, leaving only fragmented moments for the self. Reading emerges not merely as entertainment, but as a rare and legitimate 'pause button'—a sanctuary where one can shed social roles and encounter authentic existence. Through engagements with Camus, Shakespeare, and Angela Carter, the text argues that literature provides permission, companionship in suffering, and the energy for resistance. The piece is a meditation on reclaiming agency in a life that often feels like running on a treadmill toward an unknown destination.",
-    "summary_zh": "这篇文章深刻反思了成年人的时间碎片化与阅读的救赎力量。作者生动描绘了现代成年人被切割成‘孩子时段、工作时段、家庭时段’的加速度过程，如同跑步机上的无止境奔跑。阅读被描述为少有的、光明正大的‘暂停键’，在这段属于自己的时间里，作者可以卸下员工、父母、伴侣的社会角色，回归纯粹的自我。通过阅读《局外人》《李尔王》和《焚舟纪》，文章论证了文学提供的三种价值：获得‘不热情也可以’的许可、在暴风雨中找到共鸣的陪伴，以及反击驯化的力量。这是一篇关于在碎片化生活中重获主体性的深刻沉思。",
-    "best_quote_en": "「You feel like you're running on a treadmill, running faster and faster, not knowing where the finish line is. Sometimes you even wish for a pause button, to catch your breath and see where you're actually running.」",
-    "best_quote_zh": "「人到中年，你会发现时间被切成了无数碎片……有时候甚至想，要是有个暂停键该多好，停下来喘口气，看看自己到底在往哪里跑。」"
-  },
-  {
-    "id": 911,
-    "title": "Change Your Name",
-    "title_zh": "更改你的名字",
-    "title_en": "Change Your Name",
-    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-    "translation_model_used": null,
-    "source": "Paul Graham",
-    "link": "http://www.paulgraham.com/name.html",
-    "tags": [
-      "solve",
-      "startup-strategy"
-    ],
-    "tags_zh": [
-      "解决",
-      "创业策略"
-    ],
-    "date": "2026-12-11",
-    "summary_en": "This essay argues that a startup's domain name is a critical signal of credibility, with having the matching .com version serving as evidence of strength and professionalism. The author contends that founder attachment to their name stems from identity bias and limited imagination rather than intrinsic value, noting that 100% of top 20 YC companies by valuation own their .com domains. Practical solutions include acknowledging naming limitations, consulting external experts, or systematically exploring alternative domain options. The piece highlights that while some companies succeed without ideal domains, this particular oversight is particularly avoidable and reveals deeper issues in self-assessment among founders.",
-    "summary_zh": "这篇文章深刻剖析了创业者对公司名的执着如何因身份认同和想象力不足而产生认知偏差，指出拥有匹配的.com域名是企业可信度的重要信号。作者强调即使成功个体也可能陷入自我欺骗，而Stripe等公司的实践证明系统性寻找替代域名比依赖身份认同更有效。数据显示顶级YC公司几乎100%拥有理想域名，这揭示了创始人对自身认知局限的深层启示。",
-    "best_quote_en": "Having x.com signals strength even if it has no relation to what you do.",
-    "best_quote_zh": "拥有 x.com 即使与你所做的事无关，也能传递出力量感。"
-  },
-  {
     "id": 912,
     "title": "The AI Avalanche Continues to Sweep Over Math",
     "title_zh": "AI雪崩持续席卷数学界",
@@ -2540,5 +2415,136 @@
     "summary_zh": "这篇回顾展文章勾勒了匈牙利导演玛塔·梅萨罗什（2026年12月去世，享年90岁）的艺术人生。作为首位获得金熊奖的女性导演，梅萨罗什从纪录片起步，始终以“人”为核心，用近乎人类学式的观察捕捉面部表情与生活细节，而非依赖戏剧化情节。她的作品横跨阶级、性别与匈牙利动荡的20世纪历史，却拒绝被贴上“女性主义”标签，坚称自己只是“拍关于人的电影”。她的方法——不排练、不指导，只找有趣的人并让他们在镜头前做自己——造就了独特而持久的影像真实。文章也透露了她对当下匈牙利电影环境的失望，以及她与审查制度周旋的智慧。梅萨罗什的遗产远未被充分认识，值得重新发现。",
     "best_quote_en": "I never give instructions, I never rehearse, I just cast people I’m interested in and ask them to be themselves in front of the camera. I’m only interested in people who can tell their stories honestly, who can open up for me and who can communicate.",
     "best_quote_zh": "我从不给指示，从不排练，我只选我感兴趣的人，让他们在镜头前做自己。我只对能诚实讲述自己故事、能向我敞开心扉、能沟通的人感兴趣。"
+  },
+  {
+    "id": 1007,
+    "title": "How You Know",
+    "title_zh": "你如何知道",
+    "title_en": "How You Know",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/know.html",
+    "tags": [
+      "solve",
+      "general",
+      "case-study"
+    ],
+    "tags_zh": [
+      "解决",
+      "general",
+      "案例研究"
+    ],
+    "date": "2026-12-31",
+    "summary_en": "Paul Graham's essay reframes the anxiety of forgetting what we read into a profound insight about how learning actually works. The core revelation—that reading and experience 'compile' into our mental models of the world, persisting long after source memories fade—transforms forgetting from a bug into a feature of cognition. Graham's analogy of the mind as a compiled program without accessible source code is both elegant and computationally precise. The implications cascade: rereading becomes not redundancy but recompilation with an updated brain; technology may soon let us 'recompile' lived experiences deliberately. What strikes me most is how this reframes intellectual humility: we are all running code we didn't write, on hardware we don't fully understand, producing outputs we can't always trace. The essay doesn't just comfort—it invites a new relationship with knowledge, where the goal isn't retention but model refinement.",
+    "summary_zh": "保罗·格雷厄姆将\"读完即忘\"的焦虑重构为认知的深层机制：阅读与经验像编译代码一样融入心智模型，源代码虽遗忘，编译后的程序仍在运行。这个隐喻极其精准——大脑是丢失源码的编译程序，虽不知为何运作，却能产出正确输出。由此衍生的启示层层递进：重读非重复，而是用升级后的大脑重新编译；技术未来或允许我们主动\"重编译\"人生经验。最触动我的是对知识谦卑的重新定义：我们皆在运行未亲手编写的代码，于不完全理解的硬件上，产出无法完全追溯的结果。这不只是安慰，更是一种全新的知识观——目标非保留，而是模型的持续精进。",
+    "best_quote_en": "Reading and experience train your model of the world. And even if you forget the experience or what you read, its effect on your model of the world persists. Your mind is like a compiled program you've lost the source of. It works, but you don't know why.",
+    "best_quote_zh": "阅读和经验训练你的世界模型。即使你忘记了经历或读过的内容，它们对你世界模型的影响依然存在。你的大脑就像一个丢失了源代码的编译程序。它能运行，但你不知道为什么。"
+  },
+  {
+    "id": 1008,
+    "title": "The Tim Ferriss Show Transcripts: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep (#894)",
+    "title_zh": "Tim Ferriss Show 文字稿：大脑健康特辑——Rhonda Patrick 博士与 Tim 对谈：如何通过饮食、补充剂、禁食、运动和睡眠降低阿尔茨海默症和帕金森症风险 (#894)",
+    "title_en": "The Tim Ferriss Show Transcripts: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Lowering Alzheimer's and Parkinson's Risk with Food, Supplements, Fasting, Exercise, and Sleep (#894)",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Tim Ferriss",
+    "link": "https://tim.blog/2026/12/19/rhonda-patrick-brain-health-transcript/",
+    "tags": [
+      "solve",
+      "medicine",
+      "health-wellness",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "解决",
+      "医学健康",
+      "健康养生",
+      "未来预测"
+    ],
+    "date": "2026-12-19",
+    "summary_en": "This episode transcends typical health optimization content by framing brain health as a deeply personal, systems-level challenge. Both Ferriss and Patrick have familial neurodegenerative risk, transforming abstract science into urgent praxis. Patrick's 'dark matter of nutrition' concept—thousands of unmeasured bioactive compounds in whole foods—elegantly explains why reductionist supplementation fails. Their discussion of the shingles vaccine's 20-30% dementia risk reduction reveals how peripheral immune challenges accelerate brain aging. The mitochondrial perspective reframes exercise not as calorie-burning but as mitophagy induction, while sauna use emerges as a hormetic mimic of cardiovascular exercise. Most striking is their rejection of cognitive enhancers: Patrick avoids stimulants precisely because 'there's rarely a biological free lunch'—short-term performance gains may borrow against long-term neural capital. This conversation models how to think about prevention: not as a checklist but as an integrated investment in cellular infrastructure decades before symptoms appear.",
+    "summary_zh": "这期对谈超越了典型的健康优化内容，将大脑健康定位为深度个人化的系统级挑战。两人都有神经退行性家族史，让抽象科学变成迫切实践。Patrick 的'营养暗物质'概念——全食物中数千种未被测量的生物活性化合物——优雅地解释了为何还原论式补充剂会失效。带状疱疹疫苗降低 20-30% 痴呆风险的发现，揭示了外周免疫挑战如何加速脑衰老。线粒体视角重构了运动意义：非燃脂而是诱导线粒体自噬；桑拿则作为心血管运动的激素调节模拟。最动人的是他们拒绝认知增强剂：Patrick 避免兴奋剂正是因为'生物学很少有免费午餐'——短期表现获益可能透支长期神经资本。这对话展示了如何思考预防：非清单勾选，而是在症状出现前几十年对细胞基础设施的整合性投资。",
+    "best_quote_en": "There is rarely a biological free lunch. So, in other words, you can really gun the engine of performance but actually sacrifice long-term brain health. So don't, I suppose, win in the short term and lose in the long term.",
+    "best_quote_zh": "生物学很少有免费午餐。换句话说，你可以全力榨取短期表现，却实际上在牺牲长期大脑健康。所以不要，我想，赢在短期却输在长期。"
+  },
+  {
+    "id": 1009,
+    "title": "2026港股年终盘点：跌幅最大的行业，走出了一只翻倍牛股",
+    "title_zh": "2026港股年终盘点：跌幅最大的行业，走出了一只翻倍牛股",
+    "title_en": "2026 Hong Kong Stock Market Year-End Review: The Worst-Performing Sector Produced a Doubling Stock",
+    "model_used": "particle-ai/particle-1:free",
+    "translation_model_used": null,
+    "source": "虎嗅",
+    "link": "https://www.huxiu.com/article/4918868.html?f=rss",
+    "tags": [
+      "analyze",
+      "startup-funding",
+      "economics",
+      "data-driven"
+    ],
+    "tags_zh": [
+      "分析",
+      "创业融资",
+      "经济金融",
+      "数据驱动"
+    ],
+    "date": "2026-12-31",
+    "summary_en": "This year-end review of the 2026 Hong Kong stock market reveals a year of stark divergence. While the Hang Seng Index fell 11.15% and the tech sector plummeted 35.88%, Lenovo Group emerged as a standout, surging 110.15% to lead both the Hang Seng and Hang Seng Tech indices. The article traces this paradox: as AI investment shifted from chips to infrastructure, Lenovo's server business (ISG) became a profit engine, driving a re-rating from 12x to 15.7x forward P/E. Meanwhile, the market's focus moved toward high-dividend assets and shareholder returns, with banks and utilities outperforming. The analysis highlights four investment themes—dividend yield, AI agent commercialization, AI infrastructure expansion, and smart device upgrades—with Lenovo intersecting three. It also notes the global AI trade's rotation from memory chips to server makers, with Dell, AMD, and HPE also doubling. The piece offers a nuanced view of how capital allocation and profitability are reshaping Hong Kong's core assets, questioning whether AI capex can be sustained without commensurate revenue growth. It's a compelling case study of value rediscovery amid sector-wide headwinds.",
+    "summary_zh": "2026年港股深度调整，恒指跌11.15%，科技板块重挫35.88%，但联想集团却逆势翻倍，成为恒指与恒科双料涨幅冠军。文章剖析了这一反差：AI投资从芯片转向基础设施，联想服务器业务盈利爆发，估值从12倍修复至15.7倍。同时，市场风格转向高股息与股东回报，银行、公用事业领涨。文章提炼出四条投资主线——股息回报、AI智能体商业化、AI基建扩张、智能终端升级，联想交汇其中三条。全球AI交易也从存储芯片轮动至服务器厂商，戴尔、AMD、慧与均翻倍。这篇盘点不仅复盘了港股核心资产的定价逻辑变化，更引发思考：AI资本开支能否被收入增长覆盖？在分化中，价值重估的机会悄然浮现。",
+    "best_quote_en": "The same AI investment is capital expenditure for internet platforms, but orders for server manufacturers—once delivered and conditions met, revenue can be recognized.",
+    "best_quote_zh": "同一笔AI投资，对互联网平台而言是资本开支，对服务器厂商而言则是订单，完成交付并满足相应条件后就能确认收入。"
+  },
+  {
+    "id": 1010,
+    "title": "“投了400份简历后，我开始讨好AI面试官”",
+    "title_zh": "投了400份简历后，我开始讨好AI面试官",
+    "title_en": "After submitting 400 resumes, I started flattering AI interviewers",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "三联生活周刊",
+    "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E2%80%9C%E6%8A%95%E4%BA%86400%E4%BB%BD%E7%AE%80%E5%8E%86%E5%90%8E%EF%BC%8C%E6%88%91%E5%BC%80%E5%A7%8B%E8%AE%A8%E5%A5%BDAI%E9%9D%A2%E8%AF%95%E5%AE%98%E2%80%9D",
+    "tags": [
+      "analyze",
+      "ai-research",
+      "science",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "分析",
+      "AI研究",
+      "科学研究",
+      "未来预测"
+    ],
+    "date": "2026-12-31",
+    "summary_en": "This article explores how AI-driven interviews are transforming China's 2026 autumn recruitment landscape, creating a paradox where job seekers must 'flatter' algorithmic interviewers to pass standardized assessments. The author documents her experience applying to nearly 400 positions across diverse sectors like biopharma, manufacturing, and tech, revealing that AI interviews have become the sole gateway to human evaluation. Through interviews with candidates like Xiao Yun and HR professional Fang Cui, the piece highlights AI's rigidity—limiting conversational flexibility, enforcing strict time limits, and obscuring evaluation criteria—while also noting its value in reducing human bias during initial screening. The tension between algorithmic efficiency and human nuance emerges as the central theme, with candidates forced to strategically manipulate responses to navigate systems that prioritize quantifiable metrics over authentic interpersonal skills.",
+    "summary_zh": "这篇深度报道揭示了2026年秋招中AI面试的普及爆发式进程：求职者必须通过算法化面试的严苛标准才能进入人面，而'讨好AI'已成新生存技能。作者通过400份海投经历，揭示出讽刺性矛盾——AI面试在减少人工偏见的同时，通过时间限制和标准化提问制约了人与人之间难以量化的信任与潜力评估。HR与求职者的困境浮现：企业渴望精准筛选，却因AI缺乏对人性化沟通的理解而陷入效率与人性的张力，这场技术变革正在重构职场公平与人才发展逻辑。",
+    "best_quote_en": "When the interview becomes a script you must memorize, the real conversation—the human connection—gets lost.",
+    "best_quote_zh": "当面试变成必须死记硬背的剧本，真正的对话——人与人之间的连接——就消失了。"
+  },
+  {
+    "id": 1011,
+    "title": "The Fatal Pinch",
+    "title_zh": "致命夹缝",
+    "title_en": "The Fatal Pinch",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Paul Graham",
+    "link": "http://www.paulgraham.com/pinch.html",
+    "tags": [
+      "solve",
+      "startup-strategy",
+      "case-study"
+    ],
+    "tags_zh": [
+      "解决",
+      "创业策略",
+      "案例研究"
+    ],
+    "date": "2026-12-31",
+    "summary_en": "This essay identifies a critical, self-reinforcing crisis startups face: the 'fatal pinch'—a phase where a company has sufficient runway but is hemorrhaging cash with stagnant revenue, creating a false sense of security while investor skepticism intensifies. Founders mistakenly believe additional funding will resolve the crisis, yet three converging pressures—rising burn rate, elevated investor standards, and a perception of failure—make further investment unlikely. The author argues this cycle is self-perpetuating, as founders' overconfidence in fundraising delays profitability efforts, deepening the pinch. Solutions include ruthless prioritization: re-evaluate fundraising chances (often zero), shut down if failure is certain, or pivot to increasing revenue (e.g., shifting from product to consulting) and reducing costs (e.g., headcount). The core insight is that survival hinges on recognizing the pinch early and acting decisively rather than clinging to delusional growth expectations.",
+    "summary_zh": "这篇文章揭示了创业公司面临的“致命夹缝”——一种自杀式危机：虽有足够现金但月度亏损巨大、收入停滞，创始人误以为融资可救公司，实则三重压力（烧钱加剧、投资人标准抬高、失败形象定型）使融资难度激增。这种局面具有自传性特质，因创始人过度乐观导致对盈利的忽视，进一步削弱生存可能。应对策略包括果断重估融资概率（往往为零）、若确定必死则清盘回收资金，否则聚焦增收（如转向咨询式销售）与减支（裁员）。核心启示是：及时识别危机并果断行动，而非沉溺于虚假希望，方能避免毁灭性失败。",
+    "best_quote_en": "It's hard to convince investors the first time too, but founders expect that. What bites them the second time is a confluence of three forces:",
+    "best_quote_zh": "创始人总以为第二次融资更容易，但实际是三股力量的交织：花费更高、投资人要求更严、公司开始显得失败。"
   }
 ]
