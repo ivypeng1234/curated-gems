@@ -1,134 +1,5 @@
 [
   {
-    "id": 917,
-    "title": "Quiet coffee grinder / M+ Museum / Who owns the word",
-    "title_zh": "安静的咖啡研磨机 / M+ 博物馆 / 谁拥有这个词",
-    "title_en": "Quiet coffee grinder / M+ Museum / Who owns the word",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/quiet-coffee-grinder-m-museum-who-owns-the-word/",
-    "tags": [
-      "guide",
-      "lifestyle",
-      "music-arts",
-      "case-study"
-    ],
-    "tags_zh": [
-      "指导",
-      "生活方式",
-      "音乐艺术",
-      "案例研究"
-    ],
-    "date": "2026-12-13",
-    "summary_en": "This Recomendo issue curates six distinct recommendations spanning product reviews, cultural destinations, linguistic analysis, film appreciation, culinary discovery, and creative tools. The common thread is thoughtful curation of things that elevate daily life — whether through superior craftsmanship (the Geimori grinder), cultural immersion (M+ Museum's contemporary Chinese art), intellectual playfulness (Deduplication.tech's word ownership tracking), artistic dedication (Wildwood's 16-year stop-motion labor), accessible authenticity (Japanese sesame dressing recipe), or creative empowerment (Dirty Little Zine's browser-based zine maker). Each recommendation reflects a deep appreciation for craft, intentionality, and the quiet joy of discovering something that simply works better or means more. The issue demonstrates how diverse interests can coexist under a unifying philosophy of mindful consumption and creative engagement.",
-    "summary_zh": "这一期 Recomendo 精选了六个跨领域的推荐：从产品测评到文化地标、语言学分析、电影艺术、烹饪复刻到创意工具。共同点在于对提升日常生活品质的深思熟虑 —— 无论是工艺卓越的研磨机、沉浸式的当代中式艺术馆、充满智趣的词义归属追踪、耗时16年的定格动画匠心、还原地道的日式芝麻酱，还是赋能创作的微型杂志工具。每个推荐都折射出对匠心、意图性和发现之乐的珍视。这期内容展示了多元兴趣如何在「有意识的消费与创造」哲学下和谐共存。",
-    "best_quote_en": "When a word has to carry too many meanings, it loses some of its power, and I think that loss is worth grieving and remembering.",
-    "best_quote_zh": "当一个词必须承载太多含义时，它会失去部分力量，我认为这种失落值得哀悼和铭记。"
-  },
-  {
-    "id": 918,
-    "title": "Essentials: How Meditation Works & Science-Based Effective Meditations",
-    "title_zh": "要点：冥想如何运作及科学有效的冥想",
-    "title_en": "Essentials: How Meditation Works & Science-Based Effective Meditations",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
-    "tags": [
-      "guide",
-      "psychology",
-      "health-wellness"
-    ],
-    "tags_zh": [
-      "指导",
-      "心理学",
-      "健康养生"
-    ],
-    "date": "2026-12-10",
-    "summary_en": "This Huberman Lab Essentials episode provides a neuroscientific framework for understanding meditation as a tool for regulating attention and emotional states. Dr. Huberman distinguishes between interoceptive and exteroceptive awareness, explaining how different meditation practices target specific brain networks like the Default Mode Network. The content offers actionable protocols including breathwork, Yoga Nidra, NSDR, and Space-Time Bridging, allowing users to select practices based on goals such as focus, sleep, or mood regulation. The value lies in translating complex neuroscience into practical, evidence-based tools that can be immediately implemented for mental and physical well-being.",
-    "summary_zh": "这期Huberman Lab精要节目从神经科学角度解析冥想如何调节注意力与情绪状态。Huberman博士区分了内感受与外感受意识，解释不同冥想练习如何作用于大脑默认模式网络等特定网络。内容提供了包括呼吸法、瑜伽睡眠、NSDR和空间-时间桥接在内的可操作方案，使用户可根据专注、睡眠或情绪调节等目标选择练习。其价值在于将复杂神经科学转化为可立即实践的循证工具，助力身心健康。",
-    "best_quote_en": "Different meditation practices serve different goals—selecting the right practice depends on whether you want to increase alertness, promote relaxation, improve focus, or enhance sleep.",
-    "best_quote_zh": "不同的冥想练习服务于不同目标——选择合适的练习取决于你是想提高警觉性、促进放松、改善专注力还是增强睡眠。"
-  },
-  {
-    "id": 919,
-    "title": "Rosanna Warren with Sigrid Nunez: The Fair Fields",
-    "title_zh": "Rosanna Warren 与 Sigrid Nunez：《美丽的田野》",
-    "title_en": "Rosanna Warren with Sigrid Nunez: The Fair Fields",
-    "model_used": "nvidia/nemotron-3.5-super-vl:free",
-    "translation_model_used": null,
-    "source": "Harper’s Magazine",
-    "link": "https://harpers.org/2026/12/rosanna-warren-with-sigrid-nunez-the-fair-fields/",
-    "tags": [
-      "analyze",
-      "writing-content",
-      "music-arts",
-      "case-study"
-    ],
-    "tags_zh": [
-      "分析",
-      "写作内容",
-      "音乐艺术",
-      "案例研究"
-    ],
-    "date": "2026-12-08",
-    "summary_en": "This content announces a literary event featuring poet Rosanna Warren and novelist Sigrid Nunez discussing Warren's memoir The Fair Fields. The analysis reveals a rich exploration of postwar American intellectual life through the lens of a literary family legacy. Warren, daughter of Robert Penn Warren and Eleanor Clark, transforms her inheritance into original work blending philosophy, history, and visual arts with memory. The conversation centers on poetry's relationship to memory and inheritance, and the lifelong process of becoming an artist. Beyond mere promotion, the piece offers insight into how artistic identity forms within influential literary circles, suggesting value for readers interested in creative development, artistic mentorship, and the intergenerational transmission of cultural capital.",
-    "summary_zh": "这则内容宣布诗人Rosanna Warren与小说家Sigrid Nunez就Warren的回忆录《美丽的田野》进行对谈的文学活动。文本揭示了通过文学世家视角对战后美国知识生活的丰富探索。Warren是Robert Penn Warren和Eleanor Clark的女儿，她将哲学、历史与视觉艺术融入记忆，将文学遗产转化为独创性作品。对谈聚焦诗歌与记忆、继承的关系，以及成为艺术家的终身过程。这不仅是活动宣传，更提供了关于艺术身份如何在有影响力的文学圈中形成的洞见，对创意发展、艺术指导及文化资本代际传递感兴趣的读者具有参考价值。",
-    "best_quote_en": "Among the best portraits of an artist coming of age I have ever read.",
-    "best_quote_zh": "我读过的关于艺术家成长过程的最佳肖像之一。"
-  },
-  {
-    "id": 920,
-    "title": "Reader Recomendo: Making and Tinkering",
-    "title_zh": "读者推荐：制作与摆弄",
-    "title_en": "Reader Recomendo: Making and Tinkering",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Kevin Kelly",
-    "link": "https://kk.org/cooltools/reader-recomendo-making-and-tinkering/",
-    "tags": [
-      "analyze",
-      "general",
-      "beginner-friendly"
-    ],
-    "tags_zh": [
-      "分析",
-      "general",
-      "新手友好"
-    ],
-    "date": "2026-12-11",
-    "summary_en": "This crowdsourced collection from Recomendo readers reveals a quiet revolution in personal fabrication. The standout insight isn't just that 3D printing has become accessible—it's that the barrier to entry has collapsed to near-zero. A $249 Bambu Lab A1 Mini, combined with free community knowledge on Reddit and YouTube, enables complete novices to design and produce functional household objects within days. This mirrors the DJI moment for drones: a complex technology suddenly made reliable enough for mainstream adoption. The Ryobi Speed Bench recommendation reinforces a parallel trend—space-efficient tooling for urban makers. What's compelling is how these readers aren't just consuming; they're solving specific, personal problems (classroom aids, flowerpot transport) with custom solutions. The assembly challenges mentioned (overtightened nuts, YouTube-guided builds) highlight that the learning curve has shifted from 'can I make this work?' to 'can I follow community wisdom?' This democratization of manufacturing capability at the desktop level may prove as transformative as personal computing was decades ago.",
-    "summary_zh": "这份读者众包清单揭示了个人制造的静默革命：3D打印门槛已降至近零。249美元的Bambu Lab A1 Mini加上Reddit/YouTube的免费社区知识，让零基础新手几天内就能设计制作实用物品——这如同当年的DJI让无人机走向大众。折叠工作台推荐则呼应了都市制造者对空间效率的需求。最动人的是读者们解决具体私人问题（教具、搬花盆）的定制方案，学习曲线已从“能不能跑通”转向“能不能跟上社区智慧”。桌面级制造能力的普及，或将如同当年的个人计算机般改变世界。",
-    "best_quote_en": "3D printing has never been easier to get into, and it's not as expensive as people think.",
-    "best_quote_zh": "3D打印从未如此容易上手，而且没人们想象的那么贵。"
-  },
-  {
-    "id": 921,
-    "title": "Essentials: Diet & Nutrition for Mental Health | Dr. Chris Palmer",
-    "title_zh": "核心要点：饮食与营养对心理健康的影响 | 克里斯·帕尔默博士",
-    "title_en": "Essentials: Diet & Nutrition for Mental Health | Dr. Chris Palmer",
-    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "translation_model_used": null,
-    "source": "Huberman Lab",
-    "link": "https://www.hubermanlab.com/episode/essentials-diet-and-nutrition-for-mental-health-chris-palmer",
-    "tags": [
-      "solve",
-      "health-wellness",
-      "medicine"
-    ],
-    "tags_zh": [
-      "解决",
-      "健康养生",
-      "医学健康"
-    ],
-    "date": "2026-08-27",
-    "summary_en": "This Huberman Lab Essentials episode features Harvard psychiatrist Dr. Chris Palmer presenting a paradigm-shifting framework: mental disorders are fundamentally metabolic disorders of the brain. The conversation traces a compelling arc from a single patient's dramatic recovery from treatment-resistant schizoaffective disorder on a ketogenic diet, to the deep mitochondrial mechanisms linking energy metabolism to psychiatric symptoms. Palmer's 'brain energy theory' reframes conditions like depression, bipolar, and schizophrenia not as neurotransmitter imbalances but as mitochondrial dysfunction impairing neurons' ability to meet metabolic demands. What makes this particularly striking is the clinical pragmatism—ketogenic diets, originally developed for epilepsy, are being repurposed as metabolic therapy for psychiatry. The discussion of mitophagy and mitochondrial biogenesis as mechanisms for how fasting and carb restriction 'clean up' cellular energetics offers a rare bridge between molecular biology and clinical psychiatry. However, the episode wisely acknowledges this isn't a universal cure—medication interactions, individual variation, and the need for medical supervision are emphasized. For anyone frustrated by the stagnation in psychiatric treatment outcomes over decades, this represents a genuinely novel therapeutic avenue worth serious investigation.",
-    "summary_zh": "哈佛精神科医生帕尔默提出颠覆性观点：精神疾病本质是大脑的代谢障碍。从一位顽固性分裂情感性障碍患者靠生酮饮食康复，到线粒体功能障碍如何导致抑郁、双相、精神分裂症状——这套'大脑能量理论'将精神病学从神经递质失衡重构为能量危机。最震撼的是临床实用性：原为癫痫设计的生酮饮食，正被重新定位为精神科的代谢疗法。自噬与线粒体新生机制解释了断食和低碳如何'清理'细胞能量。但节目诚实提醒：这非万能药，需医疗监督、注意药物相互作用。对几十年精神科疗效停滞感到失望者，这开辟了值得严肃探索的新路径。",
-    "best_quote_en": "Mental disorders are metabolic disorders of the brain. When you understand that, you realize that diet and nutrition aren't just 'lifestyle factors'—they are direct metabolic interventions that can change the trajectory of psychiatric illness.",
-    "best_quote_zh": "精神疾病是大脑的代谢障碍。一旦理解这一点，你就会意识到饮食营养不仅仅是'生活方式因素'——它们是能直接改变精神疾病轨迹的代谢干预。"
-  },
-  {
     "id": 922,
     "title": "Even the Small Things Affect the Whole: Ryusuke Hamaguchi and Tao Okamoto on “All of a Sudden”",
     "title_zh": "即使是最小的事物也影响整体：龟冈达和桃井未来关于《突然之间》的对话",
@@ -2540,5 +2411,138 @@
     "summary_zh": "文章以霍诺德徒手攀岩为切入点，精准拆解了风险的两个维度：脆弱性决定风险等级，概率决定风险深度。这个区分极具治愈力——它解释了为何某些看似疯狂的选择（创业、转行、追梦）在本质上必然高风险，却不等于愚蠢。关键不在于消除脆弱性（那是不可能的），而在于通过准备和判力降低深度。作者将此推演至真实性风险：为了活出真实的自己而冒的险。这让我想起每个深夜权衡辞职创业时的恐惧，原来那不是胆怯，而是在直面脆弱性。成熟的冒险不是无畏，而是明知不可为而为之时的严谨与克制。",
     "best_quote_en": "We flourish not by avoiding authenticity risks or by taking them in a slapdash fashion, but by treating them with the seriousness that they deserve. Like Honnold on that mountain, we must adroitly trace our steps with care, as the success of our endeavour is inevitably fragile.",
     "best_quote_zh": "我们繁荣不在于回避真实性风险，也不在于草率地冒险，而在于以它们应得的严肃性对待它们。就像霍诺德在那座山上，我们必须熟练而小心地迈出每一步，因为我们事业的成功注定是脆弱的。"
+  },
+  {
+    "id": 1017,
+    "title": "Reader Recomendo: Kids and Family",
+    "title_zh": "Readers Recomendo: 家庭与儿童",
+    "title_en": "Reader Recomendo: Kids and Family",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/reader-recomendo-kids-and-family/",
+    "tags": [
+      "solve",
+      "startup-strategy",
+      "design"
+    ],
+    "tags_zh": [
+      "解决",
+      "创业策略",
+      "设计创意"
+    ],
+    "date": "2027-01-01",
+    "summary_en": "This Recomendo reader submission showcases practical, emotionally resonant product recommendations for families, revealing how everyday objects become vessels for connection, problem-solving, and cultural tradition. The stroller that defies airline constraints solves a universal travel pain point with remarkable durability, while zip-on crib sheets transform chaotic parenting moments into seamless experiences. These aren't mere product endorsements — they're testimonials to how design can alleviate real-life friction. The geography puzzle app and Santa Mouse tradition highlight how objects foster learning and ritual across generations, proving that the most valuable recommendations address both practical needs and emotional resonance. The collection demonstrates that family-focused innovation thrives when it blends utility with meaning, creating touchpoints that endure beyond the product's physical life.",
+    "summary_zh": "这则Readernomando的读者推荐揭示了家庭生活中物品如何成为连接、解决问题和文化传统的媒介。折叠推车解决航空行李限制痛点，可拆卸式襁褓单简化夜间护理，地图拼图App和圣诞老鼠传统则展现学习与仪式感。这些推荐超越商品本身，证明实用设计与情感价值的结合才造就真正持久的家庭触点。",
+    "best_quote_en": "This one doesn't. — Jason",
+    "best_quote_zh": "其他产品都有合理替代品。这个没有。 — Jason"
+  },
+  {
+    "id": 1018,
+    "title": "Essentials: Fitness Toolkit for Improved Physical Health",
+    "title_zh": "要点：改善身体健康的健身工具包",
+    "title_en": "Essentials: Fitness Toolkit for Improved Physical Health",
+    "model_used": "nvidia/nemotron-3.5-super-vl:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/essentials-fitness-toolkit-for-improved-physical-health",
+    "tags": [
+      "solve",
+      "health-wellness",
+      "lifestyle",
+      "beginner-friendly"
+    ],
+    "tags_zh": [
+      "解决",
+      "健康养生",
+      "生活方式",
+      "新手友好"
+    ],
+    "date": "2026-12-31",
+    "summary_en": "Andrew Huberman presents a comprehensive weekly fitness protocol that systematically addresses strength, hypertrophy, endurance, and cardiovascular health through structured daily training. The protocol's strength lies in its periodized approach—varying sets, repetitions, and rest periods monthly while distributing workouts across seven days with specific focus areas from Zone 2 cardio to HIIT. What makes this particularly valuable is the integration of recovery protocols including heat-cold contrast and deliberate slow breathing, acknowledging that adaptation occurs during rest, not just training. The content bridges exercise science with practical application, offering modifications for different schedules and fitness levels. This evidence-based framework transforms complex physiological principles into an actionable template that users can implement immediately while maintaining flexibility for individual needs.",
+    "summary_zh": "Huberman 提供了一套系统的每周健身方案，涵盖力量、肌肉增长、耐力和心血管健康。其价值在于周期化训练方法——每月调整组数、次数和休息时间，并将训练分布在七天中，每天侧重不同领域。特别值得关注的是将恢复协议（冷热对比和缓慢呼吸）纳入其中，认识到适应发生在休息期间而非仅训练时。该内容将运动科学与实际应用相结合，提供可根据不同时间安排和健身水平进行调整的修改方案。这一基于证据的框架将复杂的生理学原理转化为可立即实施的可行模板，同时保持针对个人需求的灵活性。",
+    "best_quote_en": "I explain a foundational weekly fitness protocol designed to build strength, hypertrophy, endurance and overall cardiovascular health.",
+    "best_quote_zh": "我解释了一套旨在增强力量、肌肉增长、耐力和整体心血管健康的基础每周健身协议。"
+  },
+  {
+    "id": 1019,
+    "title": "Effective Devices",
+    "title_zh": "有效装置",
+    "title_en": "Effective Devices",
+    "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "translation_model_used": null,
+    "source": "Harper’s Magazine",
+    "link": "https://harpers.org/2026/11/general-interest-effective-devices-interview-jasmine-liu-jasper-nathaniel-west-bank-florida-men/",
+    "tags": [
+      "update",
+      "politics",
+      "society",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "动态",
+      "政治时事",
+      "社会议题",
+      "未来预测"
+    ],
+    "date": "2026-11-22",
+    "summary_en": "This interview with Harper's Magazine reporter Jasper Nathaniel reveals how Palestinian-American residents of al-Mazra’a ash-Sharqiya, once shielded by U.S. citizenship, now face escalating violence and rights erosion since October 7, 2023. Nathaniel documents the loss of protective status through harrowing accounts of settler attacks, including the killing of Muhammad Musallet and threats to olive harvests. He describes his journalistic preparation as akin to military operations, emphasizing the dangerous, unpredictable nature of reporting in areas with active settler outposts. The piece critically examines U.S. abandonment of its citizens abroad, the shifting political landscape in Israel with potential for increased settlement expansion under Netanyahu's return, and the moral dissonance of American liberals condemning settler violence while hesitating to advocate for Palestinian self-defense. Nathaniel's commitment to rigorous verification and on-the-ground presence underscores the urgent need for accountability in a conflict where civilian lives are increasingly contingent on geopolitical convenience rather than inherent human dignity.",
+    "summary_zh": "这篇采访揭示了巴勒斯坦裔美国人村民原本因美国公民身份而获得的保护正在瓦解，自2023年10月7日以来，他们面临定居者暴力、任意拘留和被驱逐农田的威胁。记者珍斯珀·纳撒尼尔将采访过程比作军事行动，强调了在定居者据点活动的危险性，以及美国对本国公民在国外缺乏保护的严重问题。文章批判了美国自由派对以色列定居者恐怖主义的沉默态度，指出这种认知失调驱动了对巴勒斯坦人自我保护权的犹豫。纳撒尼尔坚持严谨验证和现场报道，凸显了在政治便利而非人性尊严决定下，平民生命的脆弱处境，呼吁更广泛的问责。",
+    "best_quote_en": "It’s about the U.S. government’s responsibility to protect its own citizens, which is a fundamentally different question from the U.S. government’s responsibility to stop funding the murder of people who are not citizens of our country.",
+    "best_quote_zh": "我的希望是从而让聚光灯产生 halo 效应，超越这一地点。"
+  },
+  {
+    "id": 1020,
+    "title": "A 1930 hospital memoir that could have been written today",
+    "title_zh": "一部仿佛写于当下的1930年医院回忆录",
+    "title_en": "A 1930 hospital memoir that could have been written today",
+    "model_used": "google/gemma-4-26b-a4b-it:free",
+    "translation_model_used": null,
+    "source": "Kevin Kelly",
+    "link": "https://kk.org/cooltools/a-1930-hospital-memoir-that-could-have-been-written-today/",
+    "tags": [
+      "solve",
+      "medicine",
+      "psychology",
+      "case-study"
+    ],
+    "tags_zh": [
+      "解决",
+      "医学健康",
+      "心理学",
+      "案例研究"
+    ],
+    "date": "2027-01-01",
+    "summary_en": "This profound reflection on Henry Howard Harper's 1930 memoir, 'Merely the Patient,' uncovers a chilling continuity between historical and modern medical experiences. The text transcends a mere book review, delving into the ontological crisis of the patient: the dehumanization inherent in bureaucratic medical systems where individuals are reduced to room numbers and data points. Harper’s struggle against being ignored by specialists—despite his intuitive knowledge of his own deteriorating health—serves as a powerful critique of institutional arrogance and the 'scientific fact' that often overrides human lived experience. It forces a critical evaluation of whether modern medical advancements have truly solved the fundamental problem of patient agency or if we have simply traded 1930s bureaucracy for 21st-century systemic opacity. The insight is haunting: the gap between clinical data and human suffering remains a dangerous chasm.",
+    "summary_zh": "这篇文章通过对亨利·霍华德·哈珀1930年回忆录《仅仅是病人》的解读，揭示了一个令人不安的真相：医疗体系中的人性缺失跨越了近一个世纪。作者不仅是在介绍一本旧书，更是在探讨一种深层的存在主义危机——当患者被简化为病房号和化验数据时，个体的自主权是如何被制度化的傲慢所剥夺的。哈珀在面对败血症征兆时被医生忽视的经历，是对“科学事实”凌驾于“生命感受”之上的深刻批判。读罢不禁令人反思：尽管医疗技术日新月异，但那种让患者感到无力、被异化的系统性疏离感，是否依然根植于现代医疗的基因之中？",
+    "best_quote_en": "You hire the doctor, suffer all the torments, and pay all the bills; yet you are given but little occasion to feel that you are in any other respect regarded as a human entity.",
+    "best_quote_zh": "你雇佣医生，承受所有的痛苦，支付所有的账单；然而，你几乎没有机会感受到自己被当作一个有尊严的人来对待。"
+  },
+  {
+    "id": 1021,
+    "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+    "title_zh": "要点：驾驭激情、驱动力与坚持，成就终身成功 | 托尼·霍克",
+    "title_en": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+    "model_used": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "translation_model_used": null,
+    "source": "Huberman Lab",
+    "link": "https://www.hubermanlab.com/episode/essentials-harnessing-passion-drive-and-persistence-for-lifelong-success-tony-hawk",
+    "tags": [
+      "inspire",
+      "ai-research",
+      "psychology",
+      "future-prediction"
+    ],
+    "tags_zh": [
+      "启发",
+      "AI研究",
+      "心理学",
+      "未来预测"
+    ],
+    "date": "2026-12-24",
+    "summary_en": "This conversation transcends a typical athlete interview, offering a masterclass in the psychology of mastery. Tony Hawk reveals that his legendary status stems not from genetic gifts but from an almost obsessive intrinsic drive—he skated because the act itself was the reward, not the accolades. The discussion on developing new tricks illuminates a universal creative process: visualization, iterative failure, and the distinct somatic 'click' when neural pathways finally align. His femur recovery at 52 is a case study in aging resilience, emphasizing sleep, nutrition, and the humility to accept non-linear healing. Most compelling is his pivot from personal dominance to systemic impact via The Skatepark Project—reframing success as expanding access for others. This reframes 'drive' not as relentless self-optimization but as a force that eventually turns outward. A rare glimpse into how sustained excellence evolves into lasting significance.",
+    "summary_zh": "这不仅是运动员访谈，更是精通心理学的大师课。托尼·霍克揭示：传奇源于近乎偏执的内驱力——滑板本身即奖赏，而非荣誉。开发新动作的过程普适性极强：可视化、迭代失败、神经通路对齐的躯体「咔哒」感。52岁股骨骨折康复是抗衰老韧性的案例：睡眠、营养、接纳非线性愈合的谦卑。最动人的是他从个人统治转向系统性影响——The Skatepark Project 让成功定义为扩大他人的准入。这重塑了「驱动力」：非无尽自我优化，最终转向外部。窥见持续卓越如何演变为持久意义。",
+    "best_quote_en": "The feeling of learning a new trick... it's like a click. You can't really describe it to someone who hasn't felt it. It's this moment where your brain and your body finally agree on something.",
+    "best_quote_zh": "学会新动作的感觉……像「咔哒」一声。你无法向没感受过的人描述。那是大脑与身体终于就某件事达成一致的瞬间。"
   }
 ]
